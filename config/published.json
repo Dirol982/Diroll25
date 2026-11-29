@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-11-29T03:43:29.341767+00:00",
+  "builtAt": "2026-11-29T13:19:13.058146+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -92,7 +92,7 @@
         "query": "Fetisov Arena ice hockey"
       },
       "imageSearchedAt": "2026-11-26T12:41:05.576Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-8d8c09e2a00232b93c50",
@@ -178,7 +178,7 @@
         "query": "seabird over ocean"
       },
       "imageSearchedAt": "2026-11-26T12:38:56.356Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "feed-f67b71a286f653e9ff2d",
@@ -3002,7 +3002,7 @@
     {
       "id": "feed-23365a63a13825669125",
       "title": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "error": "Release page does not corroborate feed date"
+      "error": "Old entry not eligible for fresh automatic publication"
     },
     {
       "id": "feed-0d79bc3054a6a580fcdc",
