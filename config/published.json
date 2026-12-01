@@ -1,8 +1,110 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-11-30T15:20:23.387051+00:00",
+  "builtAt": "2026-12-01T06:49:39.292040+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
+    {
+      "id": "feed-6d165b03f458f87ab73e",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Node.js: опубликован выпуск v24.23.0",
+        "en": "Node.js: release v24.23.0 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Node.js опубликовано объявление о выпуске v24.23.0. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Node.js repository published a release announcement for v24.23.0. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Node.js — official releases",
+        "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
+        "language": "en"
+      },
+      "originalTitle": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+      "publishedAt": "2026-11-30T23:07:40Z",
+      "updatedAt": "2026-11-30T23:07:40Z",
+      "collectedAt": "2026-12-01T06:49:38.958264+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-01T06:49:39.292040+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-01T06:49:39.292040+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-01T06:49:39.292040+00:00",
+          "evidenceSha256": "ab5ccb721b46d8ee3bc9e2f31c8ae48dc68bb8711eeb1cfde700dc3f6de0638c"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
+    {
+      "id": "feed-0f341b9a40a310019187",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Node.js: опубликован выпуск v26.14.0",
+        "en": "Node.js: release v26.14.0 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Node.js опубликовано объявление о выпуске v26.14.0. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Node.js repository published a release announcement for v26.14.0. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Node.js — official releases",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+        "language": "en"
+      },
+      "originalTitle": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+      "publishedAt": "2026-11-30T23:07:33Z",
+      "updatedAt": "2026-11-30T23:07:33Z",
+      "collectedAt": "2026-12-01T06:49:38.958201+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-01T06:49:39.292040+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-01T06:49:39.292040+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-01T06:49:39.292040+00:00",
+          "evidenceSha256": "41a5eb613806259568050ea244757d4c82367eacd9c392e94b0236974aee8719"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
     {
       "id": "agent-b2a965ad160b9d4bd70b",
       "category": "sport",
@@ -3027,16 +3129,6 @@
     {
       "id": "feed-acaa1c5bcac971a0c6cc",
       "title": "2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-c99e237d5d0c56f7b33d",
-      "title": "2026-10-29, Version 27.0.0-alpha.0.0.0 (Alpha), @RafaelGSS",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-9d1b76e3ad8e736802b9",
-      "title": "2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
       "error": "Old entry not eligible for fresh automatic publication"
     },
     {
