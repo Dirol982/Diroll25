@@ -1,8 +1,59 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-02T04:24:10.370883+00:00",
+  "builtAt": "2026-12-03T04:56:56.844445+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
+    {
+      "id": "feed-260dadcd13f9b2ac7f04",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Visual Studio Code: опубликован выпуск 1.149.0",
+        "en": "Visual Studio Code: release 1.149.0 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Visual Studio Code опубликовано объявление о выпуске 1.149.0. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Visual Studio Code repository published a release announcement for 1.149.0. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Visual Studio Code — official releases",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
+        "language": "en"
+      },
+      "originalTitle": "1.149.0",
+      "publishedAt": "2026-12-02T14:32:49Z",
+      "updatedAt": "2026-12-02T14:32:49Z",
+      "collectedAt": "2026-12-03T04:56:56.844326+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-03T04:56:56.844445+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00",
+          "evidenceSha256": "f5b312ae1c7b34f0c2bf91a86f4007eeab4c0f5af08a71b585538ff944222a09"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
     {
       "id": "feed-6d165b03f458f87ab73e",
       "category": "technology",
@@ -25,7 +76,7 @@
       "originalTitle": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
       "publishedAt": "2026-11-30T23:07:40Z",
       "updatedAt": "2026-11-30T23:07:40Z",
-      "collectedAt": "2026-12-02T04:24:10.041732+00:00",
+      "collectedAt": "2026-12-03T04:56:56.550437+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +89,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-02T04:24:10.370883+00:00",
+      "sitePublishedAt": "2026-12-03T04:56:56.844445+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-02T04:24:10.370883+00:00"
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-02T04:24:10.370883+00:00",
-          "evidenceSha256": "43c26b06b36bfb66adfd638b4039f8cbc4e14e960b526d556cac5cfdd80656e3"
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00",
+          "evidenceSha256": "a5ab7654d6559d3d31684ace3be1efcbed0c3533d4e2b490550481dd971a80c4"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -76,7 +127,7 @@
       "originalTitle": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
       "publishedAt": "2026-11-30T23:07:33Z",
       "updatedAt": "2026-11-30T23:07:33Z",
-      "collectedAt": "2026-12-02T04:24:10.041670+00:00",
+      "collectedAt": "2026-12-03T04:56:56.550381+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -89,18 +140,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-02T04:24:10.370883+00:00",
+      "sitePublishedAt": "2026-12-03T04:56:56.844445+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-02T04:24:10.370883+00:00"
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-02T04:24:10.370883+00:00",
-          "evidenceSha256": "7347bd8f8f1b659391602a78a76c97fa5d58bd3303df7bc9044279e583e33e37"
+          "checkedAt": "2026-12-03T04:56:56.844445+00:00",
+          "evidenceSha256": "e9c800fa71f767c2ebd2e4a7a7708a057e5674d673f8e1c9119cd8cdee1cb26f"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -3164,11 +3215,6 @@
     {
       "id": "feed-a2917a9266a8967f91f4",
       "title": "1.145.0",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-073bc027b25d4ba6cfbd",
-      "title": "1.144.0",
       "error": "Old entry not eligible for fresh automatic publication"
     }
   ]
