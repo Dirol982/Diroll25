@@ -1,8 +1,59 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-08T16:38:57.351698+00:00",
+  "builtAt": "2026-12-09T02:33:43.141209+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
+    {
+      "id": "feed-5a1c73bedd871c36f9a9",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Visual Studio Code: опубликован выпуск 1.149.1",
+        "en": "Visual Studio Code: release 1.149.1 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Visual Studio Code опубликовано объявление о выпуске 1.149.1. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Visual Studio Code repository published a release announcement for 1.149.1. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Visual Studio Code — official releases",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.149.1",
+        "language": "en"
+      },
+      "originalTitle": "1.149.1",
+      "publishedAt": "2026-12-08T18:25:41Z",
+      "updatedAt": "2026-12-08T18:25:41Z",
+      "collectedAt": "2026-12-09T02:33:43.141090+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-09T02:33:43.141209+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-09T02:33:43.141209+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-09T02:33:43.141209+00:00",
+          "evidenceSha256": "c6de961dad35ff00077f8280ea81e164acefab695d3ca644f149e57b983c67a8"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
     {
       "id": "feed-260dadcd13f9b2ac7f04",
       "category": "technology",
@@ -3225,11 +3276,6 @@
     {
       "id": "feed-a7196f7530f2b901a53e",
       "title": "1.145.1",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-a2917a9266a8967f91f4",
-      "title": "1.145.0",
       "error": "Old entry not eligible for fresh automatic publication"
     }
   ]
