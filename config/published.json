@@ -1,8 +1,283 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-10T06:49:20.022554+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-11T00:07:39.717Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-1ffbe991278770501b55",
+      "category": "culture",
+      "country": "US",
+      "title": {
+        "ru": "Умер автор и исполнитель песни American Pie Дон Маклин",
+        "en": "Don McLean, Singer-Songwriter of 'American Pie', Dies at 81"
+      },
+      "body": {
+        "ru": "Американский фолк-музыкант Дон Маклин, получивший всемирную известность благодаря хиту American Pie, скончался в возрасте 81 года в Калифорнии.",
+        "en": "Don McLean, the American folk singer-songwriter whose 1971 ballad 'American Pie' became a defining cultural anthem, has died at the age of 81."
+      },
+      "content": {
+        "ru": [
+          "Музыкант ушел из жизни в четверг в региональном медицинском центре Desert в Палм-Спрингс, штат Калифорния. Причиной смерти стала остановка сердца, вызванная осложнениями заболевания сердечно-сосудистой системы. О кончине исполнителя сообщил его бренд-менеджер Керт Вебстер, передает The Guardian.",
+          "Дон Маклин прославился в начале 1970-х годов. Его композиция American Pie, выпущенная в 1971 году, стала одним из самых обсуждаемых и долговечных произведений американской музыки. Текст песни содержал фразу о «дне, когда умерла музыка», и нашел отклик у нескольких поколений слушателей.",
+          "Помимо American Pie, в репертуар фолк-певца входила еще одна получившая широкое признание композиция — песня Vincent, также выпущенная в 1971 году."
+        ],
+        "en": [
+          "McLean died on Thursday at Desert Regional Medical Center in Palm Springs, California. His death was caused by cardiac arrest resulting from complications of heart disease, his brand manager, Kirt Webster, confirmed to media outlets.",
+          "The musician earned worldwide recognition with his 1971 classic 'American Pie', an enigmatic track that memorialized 'the day the music died' and became one of the most scrutinized and enduring songs in American popular music.",
+          "In addition to 'American Pie', the singer-songwriter was widely celebrated for his hit ballad 'Vincent', cementing his legacy in folk and rock music across multiple generations."
+        ]
+      },
+      "importance": {
+        "ru": "Композиция American Pie стала культурным феноменом 1970-х годов и закрепила за Доном Маклином статус одного из ключевых авторов-исполнителей в истории американского фолк-рока.",
+        "en": "'American Pie' transformed McLean into a central figure of 1970s American folk music, producing a song whose lyrical themes resonated with generations of listeners and remained a cultural touchstone for decades."
+      },
+      "next": {
+        "ru": "Официальные представители музыканта пока не раскрывали деталей касательно проведения церемонии прощания и похорон.",
+        "en": "Representatives for the musician have not yet announced arrangements for memorial services or public tributes."
+      },
+      "telegramText": {
+        "ru": "В Калифорнии на 82-м году жизни умер американский фолк-музыкант Дон Маклин, автор и исполнитель знаменитого хита American Pie.\n\nКак сообщил его представитель Керт Вебстер, музыкант скончался в медицинском центре Палм-Спрингс из-за остановки сердца на фоне сердечного заболевания. Маклин получил мировую известность в 1971 году благодаря песням American Pie и Vincent, ставшим классикой американской музыки.",
+        "en": "Folk singer-songwriter Don McLean, best known for his 1971 hit 'American Pie', has died at the age of 81.\n\nAccording to his brand manager, Kirt Webster, McLean died of cardiac arrest brought on by complications of heart disease at Desert Regional Medical Center in Palm Springs, California. Beyond 'American Pie', which famously chronicled 'the day the music died', McLean was also acclaimed for his classic track 'Vincent'."
+      },
+      "imageQuery": "Don McLean singer",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Don McLean, Singer-Songwriter of 'American Pie', Dies at 81",
+      "source": {
+        "name": "Лента.ру",
+        "url": "https://lenta.ru/news/2026/12/11/umer-ispolnitel-hita-american-pie/",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/11/umer-ispolnitel-hita-american-pie/",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+          "confirms": true
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+          "confirms": true
+        },
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-10T21:43:47.000Z",
+      "updatedAt": "2026-12-10T21:43:47.000Z",
+      "collectedAt": "2026-12-11T00:03:09.459Z",
+      "sitePublishedAt": "2026-12-11T00:03:09.459Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 4,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-11T00:03:09.459Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Don_McLean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "title": "Don McLean",
+        "creator": "Alan Howard",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don_McLean.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Don McLean singer"
+      },
+      "imageSearchedAt": "2026-12-11T00:04:36.285Z"
+    },
+    {
+      "id": "agent-8be4736b2e66c48d29a4",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Дженсен Хуанг пообещал изменить модель продаж чипов Nvidia для борьбы с контрабандой",
+        "en": "Jensen Huang Pledges to Overhaul Nvidia Chip Sales to Curb Smuggling"
+      },
+      "body": {
+        "ru": "Глава компании Nvidia Дженсен Хуанг объявил о пересмотре принципов поставок оборудования зарубежным клиентам, признав ошибки на фоне нелегального ввоза чипов в Китай.",
+        "en": "Nvidia Chief Executive Jensen Huang has pledged to revamp the company's business model and admitted to security missteps after AI chips were smuggled into China."
+      },
+      "content": {
+        "ru": [
+          "Руководитель Nvidia Дженсен Хуанг извинился за допущенные упущения в сфере безопасности и признал факт контрабанды передовых ускорителей искусственного интеллекта в Китай. Соответствующее заявление было подготовлено в преддверии его выступления в комитете по разведке Палаты представителей Конгресса США.",
+          "В рамках новой политики соблюдения регуляторных требований компания намерена кардинально пересмотреть модель дистрибуции. В частности, Nvidia планирует сохранять за собой право собственности на вычислительные системы, предоставляемые региональным облачным провайдерам, вместо их прямой продажи.",
+          "Заявление прозвучало спустя несколько дней после того, как глава полупроводникового гиганта подтвердил утечку чипов в Китай, что вызвало обеспокоенность американских властей вопросами национальной безопасности."
+        ],
+        "en": [
+          "In prepared remarks released ahead of an appearance before the US House Intelligence Committee, Nvidia CEO Jensen Huang apologized for serious security errors and outlined measures to prevent illicit chip shipments. The move follows his recent acknowledgment that the firm's advanced artificial intelligence chips were smuggled into China, raising national security concerns.",
+          "To counter illegal diversions, Huang announced a new compliance strategy. Under the updated approach, Nvidia plans to retain ownership of the computing systems it delivers to regional cloud service providers rather than relinquishing control through traditional sales models.",
+          "The commitments come as lawmakers intensify oversight of high-tech exports, seeking tighter safeguards around critical hardware that powers next-generation artificial intelligence applications."
+        ]
+      },
+      "importance": {
+        "ru": "Усиление контроля над поставками отражает растущее давление конгрессменов на технологический сектор с целью пресечь доступ Китая к передовым аппаратным решениям для сферы искусственного интеллекта.",
+        "en": "Retaining ownership of cloud hardware marks a major shift in how Nvidia manages international supply chains under heightened regulatory scrutiny over technology transfers."
+      },
+      "next": {
+        "ru": "Дженсен Хуанг должен выступить перед членами комитета по разведке Палаты представителей США в рамках закрытых слушаний, где ожидается обсуждение засекреченных вопросов.",
+        "en": "Huang is scheduled to address members of the House Intelligence Committee behind closed doors, where he is expected to discuss classified matters."
+      },
+      "telegramText": {
+        "ru": "Глава Nvidia Дженсен Хуанг пообещал кардинально изменить систему продаж чипов и извинился за ошибки в сфере безопасности, из-за которых ИИ-ускорители нелегально попадали в Китай. \n\nВ подготовленном для комитета по разведке Палаты представителей США заявлении он сообщил, что теперь компания планирует сохранять право собственности на вычислительные системы, передаваемые региональным облачным провайдерам. Слушания с участием Хуанга пройдут в закрытом режиме.",
+        "en": "Nvidia CEO Jensen Huang has apologized for security lapses and pledged to overhaul the company's sales model after admitting that AI chips were smuggled into China.\n\nIn remarks prepared for a US House panel, Huang revealed that Nvidia will adopt a new policy and retain ownership of computer systems supplied to regional cloud providers. Lawmakers will question the executive in a closed-door hearing regarding classified matters."
+      },
+      "imageQuery": "Jensen Huang Nvidia",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Jensen Huang Pledges to Overhaul Nvidia's AI Chip Sales to Combat Smuggling",
+      "source": {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+          "confirms": true
+        },
+        {
+          "publisher": "3DNews",
+          "url": "https://3dnews.ru/1152483",
+          "confirms": true
+        },
+        {
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "confirms": true
+        },
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-10T21:17:19.000Z",
+      "updatedAt": "2026-12-10T21:17:19.000Z",
+      "collectedAt": "2026-12-11T00:03:09.459Z",
+      "sitePublishedAt": "2026-12-11T00:03:09.459Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 4,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-11T00:03:09.459Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nvidia_CEO_Jensen_Huang_gestikuliert.jpg/1920px-Nvidia_CEO_Jensen_Huang_gestikuliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Nvidia CEO Jensen Huang gestikuliert",
+        "creator": "Maurizio Pesce",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_CEO_Jensen_Huang_gestikuliert.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Jensen Huang Nvidia"
+      },
+      "imageSearchedAt": "2026-12-11T00:06:39.647Z"
+    },
+    {
+      "id": "agent-f0a2226117d5410fc680",
+      "category": "culture",
+      "country": "GB",
+      "title": {
+        "ru": "Художник Симеон Баркли получил премию Тернера за поэтический перформанс",
+        "en": "Simeon Barclay Wins Turner Prize for Spoken-Word Performance"
+      },
+      "body": {
+        "ru": "Британский художник Симеон Баркли стал лауреатом премии Тернера за часовой поэтический перформанс The Ruin.",
+        "en": "British artist Simeon Barclay has won the Turner Prize for \"The Ruin,\" an hour-long spoken-word performance."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает BBC News, работа Баркли стала первым произведением в жанре перформанса, удостоенным престижной британской художественной награды. Произведение The Ruin представляет собой оду автотрассе M62 и часовую поэму, сюжет которой разворачивается вокруг ночной поездки из родного города автора — Хаддерсфилда.",
+          "По данным The New York Times, выступление художника включало повествование о поездке по Англии и посещении «ночных клубов с названиями, источающими экзотическую претенциозность».",
+          "Присуждение награды за художественную декламацию создало прецедент в истории премии Тернера, в рамках которой ранее побеждали представители других направлений современного искусства."
+        ],
+        "en": [
+          "Barclay's winning entry is an ode to the M62 motorway and an hour-long poem based on a night drive from his hometown of Huddersfield, BBC News reported. With this victory, the piece became the first performance artwork to win the prestigious British art award.",
+          "According to The New York Times, the spoken-word performance narrated a journey across England that visited \"nightclubs with names spouting exotic pretension.\"",
+          "The recognition of Barclay's spoken-word piece marks a new milestone for the Turner Prize, expanding the range of disciplines honored by the contemporary art award."
+        ]
+      },
+      "importance": {
+        "ru": "Победа Баркли знаменует исторический прецедент для премии Тернера: награда впервые присуждена работе в жанре перформанса.",
+        "en": "The decision marks the first time in the history of the Turner Prize that a work of performance art has taken the top honor."
+      },
+      "next": {
+        "ru": "Организаторы и автор пока не объявили о дальнейших показах работы The Ruin широкой аудитории.",
+        "en": "Information regarding upcoming presentations or future exhibitions of the winning piece has not yet been announced."
+      },
+      "telegramText": {
+        "ru": "Британский художник Симеон Баркли стал лауреатом премии Тернера за поэтический перформанс The Ruin. \n\nПо данным BBC News, это первая работа в жанре перформанса, победившая за всю историю престижной награды. Произведение представляет собой часовую поэму-оду трассе M62, посвященную ночной поездке из родного города художника — Хаддерсфилда. \n\nВ ходе выступления Баркли рассказал о путешествии по Англии и клубах «с названиями, источающими экзотическую претенциозность», пишет The New York Times.",
+        "en": "British artist Simeon Barclay has won the Turner Prize for \"The Ruin,\" an hour-long spoken-word performance set around a night drive along the M62 from his hometown of Huddersfield.\n\nAccording to BBC News, the piece made history as the first performance artwork to claim the prestigious British honor. The New York Times reported that Barclay's performance included the narration of a journey across England visiting nightclubs with pretentious names."
+      },
+      "imageQuery": "Simeon Barclay artist",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Simeon Barclay Wins Turner Prize for Spoken-Word Performance",
+      "source": {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html",
+          "confirms": true
+        },
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-10T19:57:46.000Z",
+      "updatedAt": "2026-12-10T19:57:46.000Z",
+      "collectedAt": "2026-12-11T00:03:09.459Z",
+      "sitePublishedAt": "2026-12-11T00:03:09.459Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-11T00:03:09.459Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Key_to_the_Fellows_of_the_Royal_College_of_Surgeons._Print_b_Wellcome_V0028636.jpg/1920px-Key_to_the_Fellows_of_the_Royal_College_of_Surgeons._Print_b_Wellcome_V0028636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Key to the Fellows of the Royal College of Surgeons. Print b Wellcome V0028636",
+        "creator": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Key_to_the_Fellows_of_the_Royal_College_of_Surgeons._Print_b_Wellcome_V0028636.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Simeon Barclay"
+      },
+      "imageSearchedAt": "2026-12-11T00:07:39.717Z"
+    },
     {
       "id": "feed-6fce267fe6040f8a624f",
       "category": "technology",
@@ -25,7 +300,7 @@
       "originalTitle": "1.150.0",
       "publishedAt": "2026-12-09T10:54:01Z",
       "updatedAt": "2026-12-09T10:54:01Z",
-      "collectedAt": "2026-12-10T06:49:20.022359+00:00",
+      "collectedAt": "2026-12-11T00:03:07.635694+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +313,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-10T06:49:20.022554+00:00",
+      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00",
-          "evidenceSha256": "b36d7b4aed0dbfbf2c41a780f4ec29cc95dfb16fca9e9282b00dd10b9debbb4b"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
+          "evidenceSha256": "c9bf0e7395b24f32b40e73810a735b093f63cddb0309258de203d298278ad19b"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -76,7 +351,7 @@
       "originalTitle": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:45Z",
       "updatedAt": "2026-12-09T08:56:45Z",
-      "collectedAt": "2026-12-10T06:49:19.575103+00:00",
+      "collectedAt": "2026-12-11T00:03:07.144531+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -89,18 +364,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-10T06:49:20.022554+00:00",
+      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00",
-          "evidenceSha256": "13debea5786c289b8f7379d07c67fa705667de4efa1d94d546ae5b63ec33f81d"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
+          "evidenceSha256": "04353a09455c3dcf85ab36853811d230761e7adb6bd21ccae33be4f5a3e2e6d3"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -127,7 +402,7 @@
       "originalTitle": "2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:39Z",
       "updatedAt": "2026-12-09T08:56:39Z",
-      "collectedAt": "2026-12-10T06:49:19.575145+00:00",
+      "collectedAt": "2026-12-11T00:03:07.144567+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -140,18 +415,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-10T06:49:20.022554+00:00",
+      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00",
-          "evidenceSha256": "970858070047b23c9ff9b8ebea40b77e8c6ff1a052f384c0aaa1114994044126"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
+          "evidenceSha256": "ae2365e9972918883fb0ab46775084679c18b45788949ee7ba8db44aabe80028"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -178,7 +453,7 @@
       "originalTitle": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:33Z",
       "updatedAt": "2026-12-09T08:56:33Z",
-      "collectedAt": "2026-12-10T06:49:19.575175+00:00",
+      "collectedAt": "2026-12-11T00:03:07.144602+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -191,18 +466,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-10T06:49:20.022554+00:00",
+      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00",
-          "evidenceSha256": "768852a6ec5cb9c436552124ea3139a3b4dcad41ac4a397ce222b2962767ebf1"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
+          "evidenceSha256": "8b00f92bea878dcfdca24171943cafe39e819279bfea96e9fa058be69f4a7e04"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -229,7 +504,7 @@
       "originalTitle": "1.149.1",
       "publishedAt": "2026-12-08T18:25:41Z",
       "updatedAt": "2026-12-08T18:25:41Z",
-      "collectedAt": "2026-12-10T06:49:20.022397+00:00",
+      "collectedAt": "2026-12-11T00:03:07.635740+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -242,18 +517,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-10T06:49:20.022554+00:00",
+      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-10T06:49:20.022554+00:00",
-          "evidenceSha256": "619f0030a68d1dd7b59d35c99dfcdfc696474e13659253b8817152b21e978e68"
+          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
+          "evidenceSha256": "17582b88ca3c1cfb9c14586286661e24214618fb6e54935cb66526aa6ebc8572"
         }
       ],
       "verificationScope": "release-announcement-only"

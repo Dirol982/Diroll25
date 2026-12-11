@@ -1,6 +1,276 @@
 [
   {
     "mode": "feeds",
+    "startedAt": "2026-12-11T00:03:09.459Z",
+    "published": [
+      {
+        "id": "agent-1ffbe991278770501b55",
+        "title": "Don McLean, Singer-Songwriter of 'American Pie', Dies at 81",
+        "outlets": [
+          "lenta.ru",
+          "nytimes.com",
+          "theguardian.com",
+          "bbc.co.uk"
+        ]
+      },
+      {
+        "id": "agent-8be4736b2e66c48d29a4",
+        "title": "Jensen Huang Pledges to Overhaul Nvidia Chip Sales to Curb Smuggling",
+        "outlets": [
+          "nytimes.com",
+          "3dnews.ru",
+          "theverge.com",
+          "bbc.co.uk"
+        ]
+      },
+      {
+        "id": "agent-f0a2226117d5410fc680",
+        "title": "Simeon Barclay Wins Turner Prize for Spoken-Word Performance",
+        "outlets": [
+          "nytimes.com",
+          "bbc.co.uk"
+        ]
+      }
+    ],
+    "held": [],
+    "rejected": [],
+    "errors": [],
+    "usage": {
+      "input_tokens": 9938,
+      "output_tokens": 4639
+    },
+    "feeds": [
+      {
+        "feed": "BBC News / technology",
+        "ok": true,
+        "items": 21
+      },
+      {
+        "feed": "The Guardian / technology",
+        "ok": true,
+        "items": 36
+      },
+      {
+        "feed": "The New York Times / technology",
+        "ok": true,
+        "items": 32
+      },
+      {
+        "feed": "Ars Technica / technology",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The Verge / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "NPR / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Хабр / technology",
+        "ok": true,
+        "items": 40
+      },
+      {
+        "feed": "3DNews / technology",
+        "ok": true,
+        "items": 64
+      },
+      {
+        "feed": "iXBT / technology",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "BBC News / science",
+        "ok": true,
+        "items": 42
+      },
+      {
+        "feed": "The Guardian / science",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / science",
+        "ok": true,
+        "items": 33
+      },
+      {
+        "feed": "NPR / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "ScienceDaily / science",
+        "ok": true,
+        "items": 60
+      },
+      {
+        "feed": "N + 1 / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Naked Science / science",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "BBC News / economy",
+        "ok": true,
+        "items": 51
+      },
+      {
+        "feed": "The Guardian / economy",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The New York Times / economy",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "NPR / economy",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "CNBC / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Коммерсантъ / economy",
+        "ok": true,
+        "items": 23
+      },
+      {
+        "feed": "РБК / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Интерфакс / economy",
+        "ok": true,
+        "items": 25
+      },
+      {
+        "feed": "BBC News / culture",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The Guardian / culture",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / culture",
+        "ok": true,
+        "items": 62
+      },
+      {
+        "feed": "NPR / culture",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Коммерсантъ / culture",
+        "ok": true,
+        "items": 8
+      },
+      {
+        "feed": "BBC Sport / sport",
+        "ok": true,
+        "items": 68
+      },
+      {
+        "feed": "The Guardian / sport",
+        "ok": true,
+        "items": 25
+      },
+      {
+        "feed": "The New York Times / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "ESPN / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "Чемпионат / sport",
+        "ok": true,
+        "items": 31
+      },
+      {
+        "feed": "Sports.ru / sport",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Спорт-Экспресс / sport",
+        "ok": true,
+        "items": 607
+      },
+      {
+        "feed": "The Guardian / travel",
+        "ok": true,
+        "items": 35
+      },
+      {
+        "feed": "The New York Times / travel",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "Skift / travel",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Лента.ру / travel",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "РИА Новости / travel",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Лента.ру / culture",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / economy",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / science",
+        "ok": true,
+        "items": 200
+      }
+    ],
+    "candidates": 237,
+    "finishedAt": "2026-12-11T00:07:39.721Z",
+    "imagesBackfilled": 0,
+    "status": "ok",
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "skippedModels": []
+  },
+  {
+    "mode": "feeds",
     "startedAt": "2026-12-10T06:49:21.726Z",
     "published": [],
     "held": [],
