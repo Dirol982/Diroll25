@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-11T00:07:39.717Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-11T14:58:22.065778+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-1ffbe991278770501b55",
@@ -96,7 +96,8 @@
         "provider": "Wikimedia Commons",
         "query": "Don McLean singer"
       },
-      "imageSearchedAt": "2026-12-11T00:04:36.285Z"
+      "imageSearchedAt": "2026-12-11T00:04:36.285Z",
+      "archive": false
     },
     {
       "id": "agent-8be4736b2e66c48d29a4",
@@ -191,7 +192,8 @@
         "provider": "Wikimedia Commons",
         "query": "Jensen Huang Nvidia"
       },
-      "imageSearchedAt": "2026-12-11T00:06:39.647Z"
+      "imageSearchedAt": "2026-12-11T00:06:39.647Z",
+      "archive": false
     },
     {
       "id": "agent-f0a2226117d5410fc680",
@@ -276,7 +278,8 @@
         "provider": "Wikimedia Commons",
         "query": "Simeon Barclay"
       },
-      "imageSearchedAt": "2026-12-11T00:07:39.717Z"
+      "imageSearchedAt": "2026-12-11T00:07:39.717Z",
+      "archive": false
     },
     {
       "id": "feed-6fce267fe6040f8a624f",
@@ -300,7 +303,7 @@
       "originalTitle": "1.150.0",
       "publishedAt": "2026-12-09T10:54:01Z",
       "updatedAt": "2026-12-09T10:54:01Z",
-      "collectedAt": "2026-12-11T00:03:07.635694+00:00",
+      "collectedAt": "2026-12-11T14:58:22.065593+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -313,18 +316,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
+      "sitePublishedAt": "2026-12-11T14:58:22.065778+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
-          "evidenceSha256": "c9bf0e7395b24f32b40e73810a735b093f63cddb0309258de203d298278ad19b"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00",
+          "evidenceSha256": "7343a7d7b86cde9a2ef79afdddb0193531a04e1d71511a53b9ef068026485954"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -351,7 +354,7 @@
       "originalTitle": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:45Z",
       "updatedAt": "2026-12-09T08:56:45Z",
-      "collectedAt": "2026-12-11T00:03:07.144531+00:00",
+      "collectedAt": "2026-12-11T14:58:21.731585+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -364,18 +367,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
+      "sitePublishedAt": "2026-12-11T14:58:22.065778+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
-          "evidenceSha256": "04353a09455c3dcf85ab36853811d230761e7adb6bd21ccae33be4f5a3e2e6d3"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00",
+          "evidenceSha256": "b4a7fa08f6542c0b45de38b8ac6314bb26745ffeb6600e1366b887a931bccc17"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -402,7 +405,7 @@
       "originalTitle": "2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:39Z",
       "updatedAt": "2026-12-09T08:56:39Z",
-      "collectedAt": "2026-12-11T00:03:07.144567+00:00",
+      "collectedAt": "2026-12-11T14:58:21.731620+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -415,18 +418,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
+      "sitePublishedAt": "2026-12-11T14:58:22.065778+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
-          "evidenceSha256": "ae2365e9972918883fb0ab46775084679c18b45788949ee7ba8db44aabe80028"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00",
+          "evidenceSha256": "e3d2044ffde55dcb898e0f83e894f9392b8049dfbac80fd5701b5e6da9b90ece"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -453,7 +456,7 @@
       "originalTitle": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
       "publishedAt": "2026-12-09T08:56:33Z",
       "updatedAt": "2026-12-09T08:56:33Z",
-      "collectedAt": "2026-12-11T00:03:07.144602+00:00",
+      "collectedAt": "2026-12-11T14:58:21.731650+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -466,18 +469,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
+      "sitePublishedAt": "2026-12-11T14:58:22.065778+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
-          "evidenceSha256": "8b00f92bea878dcfdca24171943cafe39e819279bfea96e9fa058be69f4a7e04"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00",
+          "evidenceSha256": "b9a247d779b29f7489ab040270607a405c99a70b904307bca41ef1112995cb6c"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -504,7 +507,7 @@
       "originalTitle": "1.149.1",
       "publishedAt": "2026-12-08T18:25:41Z",
       "updatedAt": "2026-12-08T18:25:41Z",
-      "collectedAt": "2026-12-11T00:03:07.635740+00:00",
+      "collectedAt": "2026-12-11T14:58:22.065638+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -517,18 +520,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-11T00:03:07.635928+00:00",
+      "sitePublishedAt": "2026-12-11T14:58:22.065778+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-11T00:03:07.635928+00:00",
-          "evidenceSha256": "17582b88ca3c1cfb9c14586286661e24214618fb6e54935cb66526aa6ebc8572"
+          "checkedAt": "2026-12-11T14:58:22.065778+00:00",
+          "evidenceSha256": "6faed5dba2773ec2583c4b61fc9b2bc5617813b0857bf3e7dd6b336eca60c6d4"
         }
       ],
       "verificationScope": "release-announcement-only"
