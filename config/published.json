@@ -1,8 +1,273 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-12T07:40:37.286130+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-13T00:03:54.984Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-e7beef18f5703cc7345f",
+      "category": "economy",
+      "country": "RU",
+      "title": {
+        "ru": "При взрыве газа в бане на Ставрополье пострадали 12 человек",
+        "en": "Twelve Injured in Gas Explosion at Stavropol Krai Bathhouse"
+      },
+      "body": {
+        "ru": "В поселке Новокумском Ставропольского края произошел взрыв газовоздушной смеси в частной бане, в результате чего травмы получили 12 человек, включая шестерых детей.",
+        "en": "A gas-air mixture explosion inside a private bathhouse in Russia's Stavropol Krai injured 12 people, including six children."
+      },
+      "content": {
+        "ru": [
+          "Инцидент произошел на территории частного домовладения в поселке Новокумском Левокумского округа. Как сообщили в региональном главке МЧС и прокуратуре Ставропольского края, при взрыве пострадали 12 человек: шестеро взрослых и шестеро детей.",
+          "По данным экстренных служб, четверо пострадавших — двое детей и двое взрослых — находятся в тяжелом состоянии. Первоначально ведомства сообщали о десяти пострадавших, однако позднее число обратившихся за помощью возросло.",
+          "Следственный комитет начал процессуальную проверку по факту происшествия. По предварительным данным ведомства, причиной детонации послужили нарушения правил безопасности при эксплуатации газового баллона."
+        ],
+        "en": [
+          "The blast occurred at a residential property in the settlement of Novokumsky, located in the Levokumsky district. According to regional emergency officials and the prosecutor's office, the incident left 12 people injured, evenly divided between six adults and six children.",
+          "Four victims, consisting of two children and two adults, were reported to be in serious condition, the regional branch of the Ministry of Emergency Situations stated. Earlier official assessments had put the number of casualties at ten before being revised upward.",
+          "The Investigative Committee has initiated a preliminary inquiry into the blast. Investigators reported that the incident was tentatively caused by safety violations during the operation of a gas cylinder."
+        ]
+      },
+      "importance": {
+        "ru": "Бытовые инциденты при эксплуатации автономного газового оборудования регулярно приводят к групповому травматизму, подчеркивая риски использования баллонного газа в жилом секторе.",
+        "en": "Mishandling of portable gas equipment in private households remains a significant cause of serious domestic accidents and severe burns."
+      },
+      "next": {
+        "ru": "Следственные органы продолжают проверочные мероприятия для выяснения всех обстоятельств случившегося, медики оказывают помощь пострадавшим.",
+        "en": "Investigators are continuing to inspect the scene and establish the circumstances of the explosion as medical teams treat those hospitalised."
+      },
+      "telegramText": {
+        "ru": "В поселке Новокумском Ставропольского края в частной бане произошел взрыв газовоздушной смеси. По данным регионального главка МЧС и прокуратуры, пострадали 12 человек — шестеро взрослых и шестеро детей.\n\nЧетверо пострадавших, включая двоих детей и двоих взрослых, находятся в тяжелом состоянии.\n\nСледственный комитет начал проверку. Предварительной причиной инцидента названы нарушения при использовании газового баллона.",
+        "en": "A gas explosion in a private bathhouse in the settlement of Novokumsky, Stavropol Krai, has injured 12 people, including six children, according to emergency services and regional prosecutors.\n\nFour victims, comprising two children and two adults, are in serious condition.\n\nThe Investigative Committee has launched a preliminary inquiry. Officials stated that violations in the operation of a gas cylinder are suspected to have caused the blast."
+      },
+      "imageQuery": "Russian emergency ambulance",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Gas Explosion in Stavropol Krai Bathhouse Leaves Multiple People Injured",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b1dafdb412ec62fd6c6dd00",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b1dafdb412ec62fd6c6dd00",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1135241",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-12T20:45:00.000Z",
+      "updatedAt": "2026-12-12T20:45:00.000Z",
+      "collectedAt": "2026-12-13T00:02:04.946Z",
+      "sitePublishedAt": "2026-12-13T00:02:04.946Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-13T00:02:04.946Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%D0%91%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0_%E2%84%96_3._%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%BD%D1%81%D0%BA._%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D1%81%D1%82%D0%B0%D0%BA%D0%B0%D0%B4%D0%B0.jpg/1920px-%D0%91%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0_%E2%84%96_3._%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%BD%D1%81%D0%BA._%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D1%81%D1%82%D0%B0%D0%BA%D0%B0%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Больница № 3. Северодвинск. Новая эстакада",
+        "creator": "Schekinov Alexey Victorovich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0_%E2%84%96_3._%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%BD%D1%81%D0%BA._%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D1%8D%D1%81%D1%82%D0%B0%D0%BA%D0%B0%D0%B4%D0%B0.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Russian emergency ambulance"
+      },
+      "imageSearchedAt": "2026-12-13T00:03:42.015Z"
+    },
+    {
+      "id": "agent-6ccdf5fb07bcbe6eec03",
+      "category": "economy",
+      "country": "US",
+      "title": {
+        "ru": "Дональд Трамп подписал закон о временном финансировании правительства США до 19 марта",
+        "en": "President Trump Signs Stopgap Spending Bill to Avert US Government Shutdown"
+      },
+      "body": {
+        "ru": "Президент США Дональд Трамп подписал одобренный Конгрессом законопроект о временном продлении финансирования федеральных ведомств, что позволило избежать приостановки работы правительства.",
+        "en": "US President Donald Trump has signed a stopgap spending measure approved by Congress, preventing a shutdown of the federal government."
+      },
+      "content": {
+        "ru": [
+          "Принятый документ обеспечивает продолжение работы федеральных структур до 19 марта. Ранее законопроект о краткосрочных расходах прошел согласование и утверждение в обеих палатах американского Конгресса.",
+          "Комментируя подписание документа представителям средств массовой информации, Дональд Трамп заверил, что шатдауна не произойдет, сообщает Associated Press.",
+          "Подписание закона предотвратило наступление шатдауна — вынужденного прекращения деятельности федеральных агентств и служб из-за отсутствия утвержденного финансирования."
+        ],
+        "en": [
+          "The newly enacted law extends federal government funding through March 19, allowing agencies to continue operations without interruption.",
+          "The legislation had previously been approved by both chambers of the US Congress before arriving on the president's desk for signature.",
+          "Speaking to reporters following the signing, Trump stated that there would be no shutdown, according to the Associated Press."
+        ]
+      },
+      "importance": {
+        "ru": "Одобрение временного бюджета позволило американским государственным институтам избежать остановки деятельности и сбоев в предоставлении услуг населению.",
+        "en": "The signing of the temporary measure keeps federal agencies functioning and avoids the economic disruptions associated with a government shutdown."
+      },
+      "next": {
+        "ru": "Утвержденные временные ассигнования будут действовать до 19 марта, к этому сроку законодателям потребуется принять очередные бюджетные решения для дальнейшей работы правительства.",
+        "en": "With the stopgap bill set to expire on March 19, US lawmakers will need to address federal funding again before the deadline."
+      },
+      "telegramText": {
+        "ru": "Президент США Дональд Трамп подписал принятый Конгрессом закон о временном финансировании федерального правительства до 19 марта. Это решение позволило предотвратить приостановку работы госучреждений — так называемый шатдаун. «Шатдауна не будет», — заявил американский лидер журналистам.",
+        "en": "US President Donald Trump has signed a stopgap spending bill to fund the federal government through March 19, averting an impending government shutdown. \"There will be no shutdown,\" Trump told reporters after enacting the measure previously passed by Congress."
+      },
+      "imageQuery": "Donald Trump",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "President Trump Signs Stopgap Spending Bill to Avert US Government Shutdown",
+      "source": {
+        "name": "Интерфакс",
+        "url": "https://www.interfax.ru/world/1135242",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/world/1135242",
+          "confirms": true
+        },
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/12/ssha-izbezhali-shatdauna/",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b1d9c907a1dae7e1eaa4c40",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-12T19:31:25.000Z",
+      "updatedAt": "2026-12-12T19:31:25.000Z",
+      "collectedAt": "2026-12-13T00:02:04.946Z",
+      "sitePublishedAt": "2026-12-13T00:02:04.946Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-13T00:02:04.946Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kim_Jong-un_and_Donald_Trump_impersonators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "title": "Kim Jong-un and Donald Trump impersonators",
+        "creator": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Donald_Trump_impersonators.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Donald Trump"
+      },
+      "imageSearchedAt": "2026-12-13T00:02:46.529Z"
+    },
+    {
+      "id": "agent-4665da1fa1c3f2a80787",
+      "category": "culture",
+      "country": "US",
+      "title": {
+        "ru": "Умер актер боевиков и мастер боевых искусств Эл Леонг",
+        "en": "Martial Artist and Action Actor Al Leong Dies at 74"
+      },
+      "body": {
+        "ru": "В возрасте 74 лет скончался американский актер и мастер боевых искусств Эл Леонг, получивший известность благодаря ролям антагонистов в культовых голливудских боевиках.",
+        "en": "Martial artist and Hollywood character actor Al Leong, renowned for playing memorable villains in classic blockbusters, has died at the age of 74."
+      },
+      "content": {
+        "ru": [
+          "О смерти 74-летнего артиста сообщили американские и российские издания, включая The New York Times и РБК. Леонг получил широкую известность среди поклонников жанра экшен как один из самых узнаваемых исполнителей ролей злодеев второго плана.",
+          "Зрители помнят его по запоминающимся появлениям в таких картинах, как «Крепкий орешек» и «Смертельное оружие». В боевиках мастер боевых искусств регулярно демонстрировал физическую подготовку в схватках с главными героями.",
+          "В кинематографической среде Леонг также закрепил за собой репутацию актера, чьих персонажей чаще всего экранно убивали в голливудских блокбастерах."
+        ],
+        "en": [
+          "The death of the 74-year-old performer was reported by publications including The New York Times and RBC. Leong built a distinct screen legacy through his martial arts expertise and appearances across prominent action cinema.",
+          "He was best known for his roles as adversaries in hit films such as \"Die Hard\" and \"Lethal Weapon,\" where his characters regularly engaged in intense combat sequences with the lead heroes.",
+          "Throughout his career, Leong earned a widespread reputation for his on-screen demises, becoming celebrated as one of the actors most frequently killed off in Hollywood action blockbusters."
+        ]
+      },
+      "importance": {
+        "ru": "Эл Леонг стал знаковой фигурой классической эпохи голливудского экшена 1980-х годов, сформировав характерный и мгновенно узнаваемый образ экранного противника главных героев.",
+        "en": "Leong was a defining screen presence during the golden era of 1980s action cinema, leaving a lasting mark as an iconic henchman and combat performer."
+      },
+      "next": {
+        "ru": "Информация о церемонии прощания и памятных мероприятиях на данный момент не приводится.",
+        "en": "Details regarding memorial arrangements have not yet been announced."
+      },
+      "telegramText": {
+        "ru": "В возрасте 74 лет умер актер и мастер боевых искусств Эл Леонг. Зрители помнят его по ролям харизматичных антагонистов в боевиках «Крепкий орешек» и «Смертельное оружие». Благодаря регулярным экранным поединкам и частой гибели своих персонажей в блокбастерах он снискал известность как актер, которого чаще всего «убивали» в Голливуде.",
+        "en": "Martial artist and action movie veteran Al Leong has died at the age of 74. Known for his villainous roles in blockbuster hits like \"Die Hard\" and \"Lethal Weapon,\" he became widely celebrated for his memorable martial arts choreography and his distinction of meeting fatal screen exits across major Hollywood films."
+      },
+      "imageQuery": "Al Leong actor",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Martial Artist and Action Movie Actor Al Leong Dies",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b1db7da00955949039a8b73",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b1db7da00955949039a8b73",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html",
+          "confirms": true
+        },
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/12/umer-zvezda-filmov-krepkiy-oreshek-i-smertelnoe-oruzhie/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-12T18:40:00.000Z",
+      "updatedAt": "2026-12-12T18:40:00.000Z",
+      "collectedAt": "2026-12-13T00:02:04.946Z",
+      "sitePublishedAt": "2026-12-13T00:02:04.946Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-13T00:02:04.946Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Airbus_A330-200F_%28Hong_Kong_AL%29_%286037800743%29.jpg/1920px-Airbus_A330-200F_%28Hong_Kong_AL%29_%286037800743%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Airbus A330-200F (Hong Kong AL) (6037800743)",
+        "creator": "Edwin Leong",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330-200F_(Hong_Kong_AL)_(6037800743).jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Al Leong"
+      },
+      "imageSearchedAt": "2026-12-13T00:03:54.984Z"
+    },
     {
       "id": "agent-1ffbe991278770501b55",
       "category": "culture",
@@ -315,7 +580,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-12T07:40:37.286130+00:00",
       "autoChecks": [
         {
@@ -366,7 +631,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-12T07:40:37.286130+00:00",
       "autoChecks": [
         {
@@ -417,7 +682,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-12T07:40:37.286130+00:00",
       "autoChecks": [
         {
@@ -468,7 +733,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-12T07:40:37.286130+00:00",
       "autoChecks": [
         {
@@ -3688,7 +3953,22 @@
     {
       "id": "feed-46382fd9f353641d33cf",
       "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
-      "error": "Release page does not corroborate feed date"
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
+    {
+      "id": "feed-c2fcaa43defb31c76f8f",
+      "title": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
+    {
+      "id": "feed-448c610aafce416c1376",
+      "title": "2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95",
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
+    {
+      "id": "feed-f4bbb83375a1b39fe562",
+      "title": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+      "error": "Old entry not eligible for fresh automatic publication"
     },
     {
       "id": "feed-0f341b9a40a310019187",
@@ -3708,6 +3988,11 @@
     {
       "id": "feed-0d79bc3054a6a580fcdc",
       "title": "2026-11-16, Version 27.0.0-alpha.0.1.1 (Alpha), @aduh95",
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
+    {
+      "id": "feed-6fce267fe6040f8a624f",
+      "title": "1.150.0",
       "error": "Old entry not eligible for fresh automatic publication"
     },
     {
