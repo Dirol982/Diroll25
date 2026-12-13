@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-13T00:03:54.984Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-13T13:20:39.435401+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-e7beef18f5703cc7345f",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia Commons",
         "query": "Russian emergency ambulance"
       },
-      "imageSearchedAt": "2026-12-13T00:03:42.015Z"
+      "imageSearchedAt": "2026-12-13T00:03:42.015Z",
+      "archive": false
     },
     {
       "id": "agent-6ccdf5fb07bcbe6eec03",
@@ -176,7 +177,8 @@
         "provider": "Wikimedia Commons",
         "query": "Donald Trump"
       },
-      "imageSearchedAt": "2026-12-13T00:02:46.529Z"
+      "imageSearchedAt": "2026-12-13T00:02:46.529Z",
+      "archive": false
     },
     {
       "id": "agent-4665da1fa1c3f2a80787",
@@ -266,7 +268,8 @@
         "provider": "Wikimedia Commons",
         "query": "Al Leong"
       },
-      "imageSearchedAt": "2026-12-13T00:03:54.984Z"
+      "imageSearchedAt": "2026-12-13T00:03:54.984Z",
+      "archive": false
     },
     {
       "id": "agent-1ffbe991278770501b55",
