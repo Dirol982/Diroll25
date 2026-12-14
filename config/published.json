@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-13T13:20:39.435401+00:00",
+  "builtAt": "2026-12-14T05:00:35.984232+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -365,7 +365,7 @@
         "query": "Don McLean singer"
       },
       "imageSearchedAt": "2026-12-11T00:04:36.285Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-8be4736b2e66c48d29a4",
@@ -461,7 +461,7 @@
         "query": "Jensen Huang Nvidia"
       },
       "imageSearchedAt": "2026-12-11T00:06:39.647Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-f0a2226117d5410fc680",
@@ -547,7 +547,7 @@
         "query": "Simeon Barclay"
       },
       "imageSearchedAt": "2026-12-11T00:07:39.717Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "feed-6fce267fe6040f8a624f",
