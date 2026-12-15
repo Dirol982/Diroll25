@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-14T22:28:40.770101+00:00",
+  "builtAt": "2026-12-15T16:45:20.041596+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -3994,6 +3994,11 @@
       "error": "Old entry not eligible for fresh automatic publication"
     },
     {
+      "id": "feed-a860d66ac699a64c7e0a",
+      "title": "1.151",
+      "error": "Feed title does not identify the version"
+    },
+    {
       "id": "feed-6fce267fe6040f8a624f",
       "title": "1.150.0",
       "error": "Old entry not eligible for fresh automatic publication"
@@ -4026,11 +4031,6 @@
     {
       "id": "feed-79e3d50eb075ae8a9e55",
       "title": "1.145.3",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-a76c24326316a39d11a4",
-      "title": "1.145.2",
       "error": "Old entry not eligible for fresh automatic publication"
     }
   ]
