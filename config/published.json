@@ -1,8 +1,269 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-16T08:01:27.557860+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-16T18:57:16.850Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-9c9abbfd68df88ebe406",
+      "category": "sport",
+      "country": "QA",
+      "title": {
+        "ru": "Матвей Сафонов завоевал десятый трофей с «Пари Сен-Жермен»",
+        "en": "Matvey Safonov Wins Tenth Trophy With PSG in Intercontinental Cup"
+      },
+      "body": {
+        "ru": "Французский «Пари Сен-Жермен» второй год подряд стал победителем Межконтинентального кубка ФИФА, обыграв в финальном матче южноафриканский клуб «Мамелоди Сандаунз».",
+        "en": "Paris Saint-Germain secured the FIFA Intercontinental Cup for the second consecutive year, defeating South Africa's Mamelodi Sundowns 2-0 in the final."
+      },
+      "content": {
+        "ru": [
+          "Финальная встреча турнира завершилась со счетом 2:0 в пользу парижской команды. Ворота французского клуба в этом матче защищал российский голкипер Матвей Сафонов.",
+          "Как отмечает РБК, для «Пари Сен-Жермен» эта игра стала первой официальной встречей с соперником из Южно-Африканской Республики.",
+          "Завоеванный титул стал уже десятым трофеем для Сафонова за время его выступлений в составе французского гранда."
+        ],
+        "en": [
+          "Russian goalkeeper Matvey Safonov started in goal for Paris Saint-Germain as the French champions kept a clean sheet to take the victory.",
+          "According to RBC, the final marked the first time Paris Saint-Germain had ever faced a South African club in an official match.",
+          "The triumph marks the tenth piece of silverware Safonov has collected during his tenure with Paris Saint-Germain."
+        ]
+      },
+      "importance": {
+        "ru": "Победа подтверждает статус ПСЖ на международной арене и закрепляет рекордную серию трофеев российского голкипера во французском клубе.",
+        "en": "The victory solidifies PSG's global standing while adding a significant personal milestone of ten titles for goalkeeper Matvey Safonov with the club."
+      },
+      "next": {
+        "ru": "Команда продолжит выступления во внутренних и международных турнирах текущего сезона.",
+        "en": "Paris Saint-Germain will return to their regular domestic and continental campaign following the tournament in pursuit of further honours."
+      },
+      "telegramText": {
+        "ru": "«Пари Сен-Жермен» второй год подряд выиграл Межконтинентальный кубок ФИФА. В финале парижане со счетом 2:0 обыграли клуб «Мамелоди Сандаунз» из ЮАР. Ворота французской команды защищал Матвей Сафонов. Для ПСЖ это был первый официальный матч против соперника из ЮАР, а для российского вратаря завоеванный титул стал уже десятым трофеем в составе парижского клуба.",
+        "en": "Paris Saint-Germain have won the FIFA Intercontinental Cup for the second year in a row, defeating South Africa's Mamelodi Sundowns 2-0 in the final. Russian goalkeeper Matvey Safonov kept a clean sheet in goal, securing his tenth trophy with the Parisian side. The match also marked PSG's first official encounter against a club from South Africa."
+      },
+      "imageQuery": "Matvey Safonov",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Matvey Safonov Wins FIFA Intercontinental Cup With Paris Saint-Germain",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/sport/16/12/2026/6b22c45c55a02375d0da748a",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/sport/16/12/2026/6b22c45c55a02375d0da748a",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.sport-interfax.ru/1136103",
+          "confirms": true
+        },
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/football/news-6743124-matvej-safonov-vyigral-svoj-10-j-trofej-v-sostave-pszh.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T17:55:51.000Z",
+      "updatedAt": "2026-12-16T17:55:51.000Z",
+      "collectedAt": "2026-12-16T18:54:40.375Z",
+      "sitePublishedAt": "2026-12-16T18:54:40.375Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-16T18:54:40.375Z"
+      },
+      "imageSearchedAt": "2026-12-16T18:57:16.849Z",
+      "imageAttempts": 1
+    },
+    {
+      "id": "agent-4f754e2a41a9af21f566",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Google выплатит 1 млрд долларов в рамках сделки с FTC по ИИ в школьном поиске",
+        "en": "Google Agrees to Pay $1 Billion to Settle FTC Dispute Over AI Search in Schools"
+      },
+      "body": {
+        "ru": "Компания Google согласилась выплатить 1 миллиард долларов и разрешить школьникам пользоваться поиском без функций искусственного интеллекта в рамках соглашения с Федеральной торговой комиссией США.",
+        "en": "Google has agreed to pay $1 billion and permit students to use its search engine without artificial intelligence features under a settlement with the Federal Trade Commission."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает The New York Times, договоренность с Федеральной торговой комиссией США (FTC) обязывает компанию разрешить учащимся использовать поисковые инструменты без интеграции технологий искусственного интеллекта. По данным Ars Technica, регулятор вынудил Google пойти на уступки на фоне требований родителей, протестовавших против обязательного присутствия ИИ-функций в школах.",
+          "В рамках мирового соглашения Google пересмотрела свою политику, которая ранее обязывала образовательные учреждения использовать обзорные сводки на базе ИИ и сопутствующие функции при работе с продуктами компании, передает The Verge.",
+          "Вице-президент и генеральный менеджер образовательного направления Google Крис Филлипс написал в корпоративном блоге в среду, что в ближайшее время администраторы школ получат возможность выбирать версию поиска, в которой данные функции искусственного интеллекта отключены."
+        ],
+        "en": [
+          "The agreement resolves federal scrutiny after the FTC pushed the tech giant to address objections from parents regarding AI-driven search tools in schools, Ars Technica reported. Under the terms of the settlement, Google will pay $1 billion to conclude the matter, according to The New York Times.",
+          "As part of the resolution, the company is reversing a previous policy that mandated the use of AI-generated overviews and related functionality across its school-oriented products, according to The Verge.",
+          "In a blog post published on Wednesday, Chris Phillips, Google's vice president and general manager of education, stated that the company will soon provide school administrators with the ability to choose a version of Search that operates without those features."
+        ]
+      },
+      "importance": {
+        "ru": "Соглашение создает прецедент ограничения автоматического внедрения искусственного интеллекта в школьные программы и демонстрирует готовность регуляторов штрафовать IT-гигантов за навязывание технологий несовершеннолетним.",
+        "en": "The $1 billion agreement signals increasing regulatory pressure on technology companies over the mandatory integration of generative artificial intelligence into educational settings."
+      },
+      "next": {
+        "ru": "Google предстоит выпустить анонсированное обновление панели управления для учебных заведений, которое позволит школьным администраторам официально отключать ИИ-сводки в поисковике.",
+        "en": "Google is expected to deploy the administrative controls that will allow participating schools to formally switch off AI-generated search overviews for their students."
+      },
+      "telegramText": {
+        "ru": "Google выплатит 1 миллиард долларов в рамках соглашения с Федеральной торговой комиссией США (FTC) и позволит школам использовать поиск без функций искусственного интеллекта. Ранее компания настаивала на обязательном внедрении ИИ-сводок в образовательные сервисы, однако пошла на уступки из-за претензий регулятора и родителей. По словам вице-президента подразделения образования Google Криса Филлипса, администраторы школ вскоре смогут сами выбирать версию поиска без ИИ.",
+        "en": "Google will pay $1 billion under a settlement with the US Federal Trade Commission, agreeing to let students search the web without artificial intelligence tools. The decision reverses Google's prior policy requiring school products to feature AI overviews. Google VP of Education Chris Phillips announced that administrators will soon be offered an option to select a version of Search without the AI features, following demands raised by parents."
+      },
+      "imageQuery": "Google headquarters building",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Google Agrees to $1 Billion Deal to Allow Students to Search Without AI Summaries",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "confirms": true
+        },
+        {
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "updatedAt": "2026-12-16T17:49:10.000Z",
+      "collectedAt": "2026-12-16T18:54:40.375Z",
+      "sitePublishedAt": "2026-12-16T18:54:40.375Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-16T18:54:40.375Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Google_Headquarters_in_Ireland_Building_Sign.jpg/1920px-Google_Headquarters_in_Ireland_Building_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Google Headquarters in Ireland Building Sign",
+        "creator": "OutreachPete",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Sign.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Google headquarters building"
+      },
+      "imageSearchedAt": "2026-12-16T18:56:51.004Z"
+    },
+    {
+      "id": "agent-f02a0e17cbe22369c3ce",
+      "category": "culture",
+      "country": "GB",
+      "title": {
+        "ru": "Бэнкси подтвердил авторство граффити с желтым шаром в Уэльсе",
+        "en": "Banksy Confirms New Artwork in Wales Titled 'The Office Party'"
+      },
+      "body": {
+        "ru": "Уличный художник Бэнкси подтвердил, что является автором нового граффити, появившегося в городе Ньюпорт в Уэльсе.",
+        "en": "Street artist Banksy has confirmed that he created a new mural featuring a smiley yellow balloon in Newport, Wales."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает BBC News, произведение с изображением улыбающегося желтого воздушного шара было создано на Скиннер-стрит в Ньюпорте.",
+          "Художник подтвердил свое авторство, опубликовав фотографию работы в Instagram. Граффити получило официальное название «Корпоративная вечеринка» (the office party).",
+          "По данным газеты «Коммерсантъ», рисунок на стене в Уэльсе жители заметили еще 20 ноября, однако подтверждение от самого автора появилось позже."
+        ],
+        "en": [
+          "According to BBC News, the artwork appeared on Skinner Street in the Welsh city of Newport.",
+          "Banksy revealed his authorship by posting a photograph of the piece on his Instagram account, giving it the title \"the office party.\"",
+          "As reported by Kommersant, the graffiti was first noticed on November 20 before the artist officially claimed it."
+        ]
+      },
+      "importance": {
+        "ru": "Официальное подтверждение подлинности работ Бэнкси традиционно привлекает к локациям повышенное внимание публики, прессы и ценителей современного уличного искусства.",
+        "en": "Confirmations of new street pieces by Banksy consistently draw broad international attention and public interest to the urban locations where they appear."
+      },
+      "next": {
+        "ru": "О дальнейших действиях местных властей или владельцев здания по сохранению граффити на Скиннер-стрит пока не сообщается.",
+        "en": "It remains to be seen what steps property owners or local authorities in Newport will take regarding the protection of the mural on Skinner Street."
+      },
+      "telegramText": {
+        "ru": "Бэнкси подтвердил авторство нового граффити, созданного в Уэльсе. Работа под названием «Корпоративная вечеринка» (the office party) с улыбающимся желтым воздушным шаром появилась на Скиннер-стрит в городе Ньюпорт.\n\nПо данным СМИ, изображение заметили еще 20 ноября, однако официальное подтверждение художник опубликовал на своей странице только сейчас.",
+        "en": "Street artist Banksy has confirmed he created a new mural in Newport, Wales. The artwork, titled \"the office party,\" features a smiley yellow balloon and appeared on Skinner Street.\n\nThe piece was first spotted on November 20, and the artist has now officially claimed authorship by publishing a photograph of the work on Instagram."
+      },
+      "imageQuery": "Skinner Street Newport",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Banksy Confirms Artwork Featuring Yellow Balloon in Wales",
+      "source": {
+        "name": "Лента.ру",
+        "url": "https://lenta.ru/news/2026/12/16/benksi-predstavil-svoyu-novuyu-rabotu/",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/16/benksi-predstavil-svoyu-novuyu-rabotu/",
+          "confirms": true
+        },
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9186644",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T13:59:40.000Z",
+      "updatedAt": "2026-12-16T13:59:40.000Z",
+      "collectedAt": "2026-12-16T18:54:40.375Z",
+      "sitePublishedAt": "2026-12-16T18:54:40.375Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-16T18:54:40.375Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Skinner_Street_sign%2C_Newport_-_geograph.org.uk_-_8139912.jpg/1920px-Skinner_Street_sign%2C_Newport_-_geograph.org.uk_-_8139912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Skinner Street sign, Newport - geograph.org.uk - 8139912",
+        "creator": "Meirion",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skinner_Street_sign,_Newport_-_geograph.org.uk_-_8139912.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Skinner Street Newport"
+      },
+      "imageSearchedAt": "2026-12-16T18:57:16.695Z"
+    },
     {
       "id": "agent-e7beef18f5703cc7345f",
       "category": "economy",
