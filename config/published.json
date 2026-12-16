@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-15T16:45:20.041596+00:00",
+  "builtAt": "2026-12-16T08:01:27.557860+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -87,7 +87,7 @@
         "query": "Russian emergency ambulance"
       },
       "imageSearchedAt": "2026-12-13T00:03:42.015Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-6ccdf5fb07bcbe6eec03",
@@ -178,7 +178,7 @@
         "query": "Donald Trump"
       },
       "imageSearchedAt": "2026-12-13T00:02:46.529Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-4665da1fa1c3f2a80787",
@@ -269,7 +269,7 @@
         "query": "Al Leong"
       },
       "imageSearchedAt": "2026-12-13T00:03:54.984Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-1ffbe991278770501b55",
