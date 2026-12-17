@@ -1,8 +1,268 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-16T18:57:16.850Z",
+  "builtAt": "2026-12-17T00:56:57.861Z",
   "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-f1d2b2c13c092fcffd25",
+      "category": "economy",
+      "country": null,
+      "title": {
+        "ru": "Европейский совет назначил Пабло Эрнандеса де Коса главой ЕЦБ",
+        "en": "European Council Appoints Pablo Hernández de Cos as ECB President"
+      },
+      "body": {
+        "ru": "Европейский совет утвердил Пабло Эрнандеса де Коса на должность председателя Европейского центрального банка.",
+        "en": "The European Council has officially appointed Pablo Hernández de Cos as the new president of the European Central Bank."
+      },
+      "content": {
+        "ru": [
+          "Решение о назначении нового президента финансового регулятора еврозоны было принято Европейским советом в ночь на четверг. Об этом сообщили российские информационные агентства со ссылкой на официальное заявление организации.",
+          "Новым руководителем Европейского центрального банка стал Пабло Эрнандес де Кос. Соответствующая информация приводится в официальном пресс-релизе Совета ЕС.",
+          "ЕЦБ отвечает за денежно-кредитную политику стран зоны евро. Назначение высшего руководства банка традиционно утверждается лидерами государств и правительств стран Евросоюза на уровне Европейского совета."
+        ],
+        "en": [
+          "The decision to name Hernández de Cos to lead the eurozone's central banking authority was finalized by the European Council overnight into Thursday, according to an official press release from the Council.",
+          "Hernández de Cos takes the helm of the European Central Bank, which oversees monetary policy across the euro area.",
+          "The formal appointment concludes the selection process conducted at the level of European Union leadership."
+        ]
+      },
+      "importance": {
+        "ru": "Смена руководства Европейского центрального банка определяет дальнейший вектор денежно-кредитной политики еврозоны и взаимодействие финансового регулятора с институтами Европейского союза.",
+        "en": "The leadership of the European Central Bank shapes monetary policy and financial stability across the entire eurozone."
+      },
+      "next": {
+        "ru": "Ожидается дальнейшая передача полномочий новому президенту банка и начало его официальной работы во главе регулятора.",
+        "en": "Hernández de Cos will formally assume office to lead the European Central Bank's governing body."
+      },
+      "telegramText": {
+        "ru": "Европейский совет утвердил назначение Пабло Эрнандеса де Коса президентом Европейского центрального банка (ЕЦБ).\n\nРешение было принято в ночь на четверг, говорится в официальном пресс-релизе Совета ЕС. Де Кос займет пост руководителя главного финансового регулятора зоны евро.",
+        "en": "The European Council has appointed Pablo Hernández de Cos as the new president of the European Central Bank (ECB).\n\nThe formal decision was finalized overnight into Thursday, according to an official Council press release. Hernández de Cos will now take charge of the eurozone's primary monetary policy institution."
+      },
+      "imageQuery": "Pablo Hernandez de Cos",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "European Council Appoints New President of the European Central Bank",
+      "source": {
+        "name": "Интерфакс",
+        "url": "https://www.interfax.ru/business/1136123",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/business/1136123",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/economics/17/12/2026/6b230de9a8b3a0411614920f",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T22:22:28.000Z",
+      "updatedAt": "2026-12-16T22:22:28.000Z",
+      "collectedAt": "2026-12-17T00:54:58.345Z",
+      "sitePublishedAt": "2026-12-17T00:54:58.345Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-17T00:54:58.345Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Rally_de_Ourense_2016_-_Pablo_REY_y_Luis_HERNANDEZ_-_TC7_%281%29.jpg",
+        "title": "Rally de Ourense 2016 - Pablo REY y Luis HERNANDEZ - TC7 (1)",
+        "creator": "Harpagornis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=49751096",
+        "provider": "Wikimedia",
+        "query": "Pablo Hernandez de"
+      },
+      "imageSearchedAt": "2026-12-17T00:56:57.583Z"
+    },
+    {
+      "id": "agent-391b910545288542d9cd",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Google выплатит рекордный $1 млрд из-за интеграции ИИ в поиск для детей",
+        "en": "Google Agrees to Record $1B FTC Settlement Over Child AI Search Features"
+      },
+      "body": {
+        "ru": "Корпорация Google согласилась выплатить Федеральной торговой комиссии США (FTC) рекордный $1 млрд для урегулирования обвинений в нарушении правил защиты конфиденциальности детей.",
+        "en": "Google has agreed to pay a record-breaking $1 billion to settle Federal Trade Commission charges regarding alleged violations of children's privacy law."
+      },
+      "content": {
+        "ru": [
+          "Как утверждала американская комиссия, технологическая компания вводила пользователей в заблуждение при внедрении инструментов искусственного интеллекта в программное обеспечение. В частности, Google не предоставила родителям и образовательным организациям технической возможности отключить режим генеративного ИИ в поисковике для несовершеннолетних.",
+          "По условиям мирового соглашения, Google обязуется открыть школам и родителям доступ к отключению функций ИИ в своей поисковой системе. Кроме того, компания должна разработать и предоставить пользователям младше 13 лет отдельную версию поиска без встроенного чат-бота.",
+          "По данным BBC News, школы также получат возможность продолжать использовать поисковую систему Google, даже если в учебном заведении действует полный запрет на технологии искусственного интеллекта. Это решение стало кардинальным изменением позиции компании по сравнению с ее заявлением в ноябре."
+        ],
+        "en": [
+          "According to NPR and BBC News, the FTC accused the technology giant of deceptively integrating artificial intelligence into software. The commission stated that Google failed to provide parents and educational institutions with the ability to turn off AI search features for young users.",
+          "Under the terms of the settlement, Google will permit parents and schools to disable AI tools in its search engine. The company must also roll out a version of Search without an AI chatbot for users under the age of 13.",
+          "Google additionally confirmed that schools will be allowed to use its search engine even if they ban artificial intelligence entirely. The move marks a major reversal from an earlier stance announced by the company in November."
+        ]
+      },
+      "importance": {
+        "ru": "Выплата в $1 млрд является рекордной суммой в рамках дел о защите детской конфиденциальности и обязывает технологического гиганта отказаться от принудительного навязывания ИИ-функций в образовательной среде.",
+        "en": "The $1 billion penalty is the largest fine yet in an FTC child privacy settlement, forcing one of the world's leading tech platforms to decouple generative AI tools from core services used by children and educators."
+      },
+      "next": {
+        "ru": "Google предстоит внедрить переключатели для отключения ИИ в поисковике по запросу родителей и школ, а также запустить адаптированную версию системы без чат-бота для детей моложе 13 лет.",
+        "en": "Google must implement technical controls allowing schools and parents to deactivate search AI and deliver a bot-free search experience for users under 13."
+      },
+      "telegramText": {
+        "ru": "Google выплатит рекордный $1 млрд Федеральной торговой комиссии США (FTC) для урегулирования претензий о нарушении конфиденциальности детей.\n\nРегулятор обвинил компанию в навязывании искусственного интеллекта: Google не давала школам и родителям отключить ИИ-режим в поиске. По итогам сделки Google внедрит опцию отключения ИИ-функций, создаст версию поисковика без чат-бота для детей младше 13 лет и разрешит школам пользоваться поиском даже при полном запрете ИИ в учреждении.",
+        "en": "Google has agreed to pay a record $1 billion to settle FTC charges over children's privacy violations and the deceptive integration of AI into its software.\n\nUnder the deal, Google will allow parents and schools to turn off AI in Search and must create a version of its search engine without an AI chatbot for users under 13. Google also confirmed that schools may continue using Search even if they ban AI entirely, reversing a policy announced in November."
+      },
+      "imageQuery": "Google headquarters building",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Google Agrees to $1 Billion FTC Deal Over School and Child AI Features",
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/technology_and_media/17/12/2026/6b230113b0cc8819f71d3345",
+          "confirms": true
+        },
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T21:15:58.000Z",
+      "updatedAt": "2026-12-16T21:15:58.000Z",
+      "collectedAt": "2026-12-17T00:54:58.345Z",
+      "sitePublishedAt": "2026-12-17T00:54:58.345Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-17T00:54:58.345Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg/1920px-Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Google Headquarters in Ireland Building Front Entrance",
+        "creator": "OutreachPete",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Google headquarters building"
+      },
+      "imageSearchedAt": "2026-12-17T00:56:25.429Z"
+    },
+    {
+      "id": "agent-348fdf9a46ec5fe16684",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Apple Vision Pro практически исчезла из розничных магазинов в США",
+        "en": "Apple Vision Pro Stock Dries Up Across US Retail Stores"
+      },
+      "body": {
+        "ru": "Гарнитура смешанной реальности Apple Vision Pro стала почти недоступна для покупки в розничных магазинах Apple на территории США на фоне сообщений о сворачивании разработки преемника устройства.",
+        "en": "Apple’s Vision Pro mixed-reality headset is now almost entirely unavailable for in-store pickup across US retail locations, amid reports that the company is scaling back the project."
+      },
+      "content": {
+        "ru": [
+          "По данным Bloomberg, забрать Vision Pro самовывозом сейчас можно только в трех из 269 американских магазинов Apple. В остальных 99% торговых точек гаджет недоступен для выдачи, а в тех магазинах, где самовывоз еще числится доступным, ближайшие даты получения заказов приходятся на февраль.",
+          "Покупателям, оформляющим заказ через интернет-магазин, также предлагается ждать отправки устройства стоимостью 3499 долларов до конца января или февраля.",
+          "Как отмечает Bloomberg, резкое падение доступности указывает на то, что компания может сворачивать масштабы проекта и переключать внимание на разработку смарт-очков. Сообщается, что Apple практически остановила разработку прямого преемника Vision Pro, а предполагаемая более доступная модель вряд ли появится в продаже в ближайшее время."
+        ],
+        "en": [
+          "According to Bloomberg, pickup for the device is currently offered at just three of Apple's 269 retail stores in the United States, leaving it unavailable for collection in roughly 99% of locations. Even at the few stores where pickup remains an option, available dates have slipped to February.",
+          "Customers purchasing the $3,499 headset through Apple's online store are also facing significant delays, with delivery windows pushed back to late January or February.",
+          "Bloomberg reports that the depleted inventory signals Apple may be scaling back its headset efforts and shifting focus toward smart glasses. Development of a direct successor to the Vision Pro has reportedly been practically halted, and a previously rumored lower-cost version is unlikely to launch anytime soon."
+        ]
+      },
+      "importance": {
+        "ru": "Vision Pro стоимостью 3499 долларов задумывалась как новая ключевая аппаратная платформа Apple, однако отсутствие складских запасов и заморозка разработки следующего поколения сигнализируют о смене приоритетов компании в области носимых устройств.",
+        "en": "The $3,499 headset was introduced as Apple's next major computing platform, but drying retail supplies and the pause on successor development suggest a reassessment of the company's mixed-reality roadmap."
+      },
+      "next": {
+        "ru": "Остается неизвестным, продолжит ли Apple регулярные поставки текущей версии гарнитуры или производство окончательно уступит место проектам умных очков.",
+        "en": "It remains to be seen whether Apple will restock retail inventory or proceed with pivoting its hardware engineering resources toward smart glasses."
+      },
+      "telegramText": {
+        "ru": "Гарнитура смешанной реальности Apple Vision Pro практически исчезла из американской розницы. По данным Bloomberg, забрать устройство стоимостью 3499 долларов самовывозом можно лишь в 3 из 269 фирменных магазинов Apple в США, причем даже там выдача сдвинута на февраль. При онлайн-заказе доставку придется ждать до конца января или февраля. Сообщается, что компания практически остановила разработку прямого преемника Vision Pro и может перенаправить ресурсы на создание смарт-очков.",
+        "en": "Apple Vision Pro availability has dried up across nearly all Apple retail stores in the United States. According to Bloomberg, pickup for the $3,499 mixed-reality headset is currently possible at only three of the company's 269 US stores, with pickup dates delayed until February. Online orders are also delayed into late January or February. The shortages come alongside reports that Apple has practically halted development of a successor model and may be shifting its focus toward smart glasses."
+      },
+      "imageQuery": "Apple Vision Pro headset",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Apple Vision Pro Stock Depleted in Retail Stores Amid Slowdown",
+      "source": {
+        "name": "3DNews",
+        "url": "https://3dnews.ru/1152746",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "3DNews",
+          "url": "https://3dnews.ru/1152746",
+          "confirms": true
+        },
+        {
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T20:21:56.000Z",
+      "updatedAt": "2026-12-16T20:21:56.000Z",
+      "collectedAt": "2026-12-17T00:54:58.345Z",
+      "sitePublishedAt": "2026-12-17T00:54:58.345Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-17T00:54:58.345Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Vision_Pro_-_Vision_Pro_-_Light_seal_2.jpg/1920px-Vision_Pro_-_Vision_Pro_-_Light_seal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Vision Pro - Vision Pro - Light seal 2",
+        "creator": "Hay Kranen",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Vision_Pro_-_Light_seal_2.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Apple Vision Pro headset"
+      },
+      "imageSearchedAt": "2026-12-17T00:56:48.771Z"
+    },
     {
       "id": "agent-9c9abbfd68df88ebe406",
       "category": "sport",
@@ -81,8 +341,19 @@
         "notes": "Reported by several outlets in their own feeds",
         "checkedAt": "2026-12-16T18:54:40.375Z"
       },
-      "imageSearchedAt": "2026-12-16T18:57:16.849Z",
-      "imageAttempts": 1
+      "imageSearchedAt": "2026-12-17T00:56:57.861Z",
+      "imageAttempts": 2,
+      "archive": false,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2834%29.jpg/1920px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (34)",
+        "creator": "Like tears in rain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Germain_-_Manchester_City_FC,_22_January_2025_(34).jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Matvey Safonov"
+      }
     },
     {
       "id": "agent-4f754e2a41a9af21f566",
@@ -172,7 +443,8 @@
         "provider": "Wikimedia Commons",
         "query": "Google headquarters building"
       },
-      "imageSearchedAt": "2026-12-16T18:56:51.004Z"
+      "imageSearchedAt": "2026-12-16T18:56:51.004Z",
+      "archive": false
     },
     {
       "id": "agent-f02a0e17cbe22369c3ce",
@@ -262,7 +534,8 @@
         "provider": "Wikimedia Commons",
         "query": "Skinner Street Newport"
       },
-      "imageSearchedAt": "2026-12-16T18:57:16.695Z"
+      "imageSearchedAt": "2026-12-16T18:57:16.695Z",
+      "archive": false
     },
     {
       "id": "agent-e7beef18f5703cc7345f",
