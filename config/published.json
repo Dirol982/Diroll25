@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-17T07:14:03.127444+00:00",
+  "builtAt": "2026-12-17T14:20:42.708826+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -4491,6 +4491,11 @@
   ],
   "held": [
     {
+      "id": "feed-848ae32963dcd7707771",
+      "title": "2026-12-17 Node.js v26.15.1 Lithium (LTS) Release",
+      "error": "Release page heading differs from feed title"
+    },
+    {
       "id": "feed-46382fd9f353641d33cf",
       "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
       "error": "Old entry not eligible for fresh automatic publication"
@@ -4523,11 +4528,6 @@
     {
       "id": "feed-23365a63a13825669125",
       "title": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-0d79bc3054a6a580fcdc",
-      "title": "2026-11-16, Version 27.0.0-alpha.0.1.1 (Alpha), @aduh95",
       "error": "Old entry not eligible for fresh automatic publication"
     },
     {
