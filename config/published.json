@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-17T00:56:57.861Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-17T07:14:03.127444+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-f1d2b2c13c092fcffd25",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia",
         "query": "Pablo Hernandez de"
       },
-      "imageSearchedAt": "2026-12-17T00:56:57.583Z"
+      "imageSearchedAt": "2026-12-17T00:56:57.583Z",
+      "archive": false
     },
     {
       "id": "agent-391b910545288542d9cd",
@@ -176,7 +177,8 @@
         "provider": "Wikimedia Commons",
         "query": "Google headquarters building"
       },
-      "imageSearchedAt": "2026-12-17T00:56:25.429Z"
+      "imageSearchedAt": "2026-12-17T00:56:25.429Z",
+      "archive": false
     },
     {
       "id": "agent-348fdf9a46ec5fe16684",
@@ -261,7 +263,8 @@
         "provider": "Wikimedia Commons",
         "query": "Apple Vision Pro headset"
       },
-      "imageSearchedAt": "2026-12-17T00:56:48.771Z"
+      "imageSearchedAt": "2026-12-17T00:56:48.771Z",
+      "archive": false
     },
     {
       "id": "agent-9c9abbfd68df88ebe406",
