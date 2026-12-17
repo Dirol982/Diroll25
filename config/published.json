@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-17T19:42:42.246694+00:00",
+  "builtAt": "2026-12-17T23:36:36.634441+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-17T19:42:41.948795+00:00",
+      "collectedAt": "2026-12-17T23:36:36.393944+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-17T19:42:42.246694+00:00",
+      "sitePublishedAt": "2026-12-17T23:36:36.634441+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-17T19:42:42.246694+00:00"
+          "checkedAt": "2026-12-17T23:36:36.634441+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-17T19:42:42.246694+00:00",
-          "evidenceSha256": "d2803506f453daccfaa1729ad70750f733c56985f8586daf67efe482489c4eb3"
+          "checkedAt": "2026-12-17T23:36:36.634441+00:00",
+          "evidenceSha256": "082d8ab458fbaafd2b4bcfdeda38c1e5cfaed25b63b639bdd8613ddd1418a325"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -76,7 +76,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-17T19:42:41.948847+00:00",
+      "collectedAt": "2026-12-17T23:36:36.394000+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -89,18 +89,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-17T19:42:42.246694+00:00",
+      "sitePublishedAt": "2026-12-17T23:36:36.634441+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-17T19:42:42.246694+00:00"
+          "checkedAt": "2026-12-17T23:36:36.634441+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-17T19:42:42.246694+00:00",
-          "evidenceSha256": "f52f383214217b9772ea8582cafaf3a17802574ca346213682228e10b7405490"
+          "checkedAt": "2026-12-17T23:36:36.634441+00:00",
+          "evidenceSha256": "0f5aa8b15a106a7cad05ae47a0eec0c4f5d1a36ae47a9d04dad30cdb6b4389e1"
         }
       ],
       "verificationScope": "release-announcement-only"
