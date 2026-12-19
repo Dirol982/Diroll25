@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-19T16:58:45.646472+00:00",
+  "builtAt": "2026-12-19T20:14:29.405833+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-19T16:58:45.646307+00:00",
+      "collectedAt": "2026-12-19T20:14:29.405713+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
+      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
-          "evidenceSha256": "eb4d742f8c4acb45bbbf7eba8d4a628463c2dfdaa11fe39e0de332136929f025"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
+          "evidenceSha256": "bbafaadaaef56f3c15ca1fe4b8229d46c8b762c5cca30cb3336daae30f620c91"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -335,7 +335,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-19T16:58:45.402813+00:00",
+      "collectedAt": "2026-12-19T20:14:29.052640+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -348,18 +348,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
+      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
-          "evidenceSha256": "c271e1e58370cfb282dd42524c2713f2df0ba02f5244e142add92878072b62e9"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
+          "evidenceSha256": "35cb0c3c3144369af93837680824ca95683016f807657636cee0db22aa4371c7"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -386,7 +386,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-19T16:58:45.402872+00:00",
+      "collectedAt": "2026-12-19T20:14:29.052691+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -399,18 +399,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
+      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
-          "evidenceSha256": "25e81ba09ca762570b31a24c01f4af5e25ac6cf45f24027f72f1e371d08e39b4"
+          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
+          "evidenceSha256": "1e7ccf0a0864ad0442afac2dd187fa9d7b4715c426385edef4692a8c6fdaa7f6"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -758,7 +758,7 @@
       },
       "imageSearchedAt": "2026-12-17T00:56:57.861Z",
       "imageAttempts": 2,
-      "archive": false,
+      "archive": true,
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2834%29.jpg/1920px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "title": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (34)",
@@ -859,7 +859,7 @@
         "query": "Google headquarters building"
       },
       "imageSearchedAt": "2026-12-16T18:56:51.004Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-f02a0e17cbe22369c3ce",
