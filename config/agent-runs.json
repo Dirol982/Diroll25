@@ -1,6 +1,272 @@
 [
   {
     "mode": "feeds",
+    "startedAt": "2026-12-19T06:12:29.965Z",
+    "published": [
+      {
+        "id": "agent-5efc1d489e8474849612",
+        "title": "New York Islanders defeat Vegas Golden Knights 3-2 in overtime",
+        "outlets": [
+          "championat.com",
+          "sport-express.ru"
+        ]
+      },
+      {
+        "id": "agent-3cf0c812645ce1caf0f4",
+        "title": "Carolina Hurricanes defeat Colorado Avalanche 4-3 in overtime",
+        "outlets": [
+          "sport-express.ru",
+          "championat.com"
+        ]
+      },
+      {
+        "id": "agent-37c42c21f6ceff83d2aa",
+        "title": "Evgeni Malkin misses Pittsburgh's game against Seattle with upper-body injury",
+        "outlets": [
+          "sport-express.ru",
+          "championat.com"
+        ]
+      }
+    ],
+    "held": [],
+    "rejected": [],
+    "errors": [],
+    "usage": {
+      "input_tokens": 9821,
+      "output_tokens": 4924
+    },
+    "feeds": [
+      {
+        "feed": "BBC News / technology",
+        "ok": true,
+        "items": 21
+      },
+      {
+        "feed": "The Guardian / technology",
+        "ok": true,
+        "items": 36
+      },
+      {
+        "feed": "The New York Times / technology",
+        "ok": true,
+        "items": 39
+      },
+      {
+        "feed": "Ars Technica / technology",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The Verge / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "NPR / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Хабр / technology",
+        "ok": true,
+        "items": 40
+      },
+      {
+        "feed": "3DNews / technology",
+        "ok": true,
+        "items": 62
+      },
+      {
+        "feed": "iXBT / technology",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "BBC News / science",
+        "ok": true,
+        "items": 42
+      },
+      {
+        "feed": "The Guardian / science",
+        "ok": true,
+        "items": 27
+      },
+      {
+        "feed": "The New York Times / science",
+        "ok": true,
+        "items": 29
+      },
+      {
+        "feed": "NPR / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "ScienceDaily / science",
+        "ok": true,
+        "items": 60
+      },
+      {
+        "feed": "N + 1 / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Naked Science / science",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "BBC News / economy",
+        "ok": true,
+        "items": 49
+      },
+      {
+        "feed": "The Guardian / economy",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The New York Times / economy",
+        "ok": true,
+        "items": 49
+      },
+      {
+        "feed": "NPR / economy",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "CNBC / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Коммерсантъ / economy",
+        "ok": true,
+        "items": 38
+      },
+      {
+        "feed": "РБК / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Интерфакс / economy",
+        "ok": true,
+        "items": 25
+      },
+      {
+        "feed": "BBC News / culture",
+        "ok": true,
+        "items": 21
+      },
+      {
+        "feed": "The Guardian / culture",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / culture",
+        "ok": true,
+        "items": 63
+      },
+      {
+        "feed": "NPR / culture",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Коммерсантъ / culture",
+        "ok": true,
+        "items": 15
+      },
+      {
+        "feed": "BBC Sport / sport",
+        "ok": true,
+        "items": 60
+      },
+      {
+        "feed": "The Guardian / sport",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "ESPN / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "Чемпионат / sport",
+        "ok": true,
+        "items": 31
+      },
+      {
+        "feed": "Sports.ru / sport",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Спорт-Экспресс / sport",
+        "ok": true,
+        "items": 593
+      },
+      {
+        "feed": "The Guardian / travel",
+        "ok": true,
+        "items": 35
+      },
+      {
+        "feed": "The New York Times / travel",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "Skift / travel",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Лента.ру / travel",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "РИА Новости / travel",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Лента.ру / culture",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / economy",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / science",
+        "ok": true,
+        "items": 200
+      }
+    ],
+    "candidates": 232,
+    "finishedAt": "2026-12-19T06:20:06.987Z",
+    "imagesBackfilled": 1,
+    "status": "ok",
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "skippedModels": []
+  },
+  {
+    "mode": "feeds",
     "startedAt": "2026-12-17T00:54:58.345Z",
     "published": [
       {
@@ -7130,51 +7396,5 @@
       "gemini-3.1-flash-lite",
       "gemini-2.5-flash-lite"
     ]
-  },
-  {
-    "startedAt": "2026-10-29T11:37:47.413Z",
-    "published": [],
-    "held": [],
-    "rejected": [],
-    "errors": [
-      {
-        "topic": "technology",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      },
-      {
-        "topic": "science",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      },
-      {
-        "topic": "economy",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      },
-      {
-        "topic": "culture",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      },
-      {
-        "topic": "sport",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      },
-      {
-        "topic": "travel",
-        "stage": "search",
-        "error": "Gemini 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. "
-      }
-    ],
-    "usage": {
-      "input_tokens": 0,
-      "output_tokens": 0
-    },
-    "finishedAt": "2026-10-29T11:53:20.464Z",
-    "status": "failed",
-    "provider": "gemini",
-    "model": "gemini-3.8-flash"
   }
 ]

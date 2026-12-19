@@ -1,8 +1,264 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-19T01:15:07.312641+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-19T06:20:07.183Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-5efc1d489e8474849612",
+      "category": "sport",
+      "country": "US",
+      "title": {
+        "ru": "«Айлендерс» в овертайме победили «Вегас», Сорокин отразил 36 бросков",
+        "en": "New York Islanders defeat Vegas Golden Knights 3-2 in overtime"
+      },
+      "body": {
+        "ru": "Клуб «Нью-Йорк Айлендерс» обыграл «Вегас Голден Найтс» в выездном матче регулярного чемпионата НХЛ со счетом 3:2 по итогам овертайма.",
+        "en": "The New York Islanders claimed a 3-2 overtime road victory over the Vegas Golden Knights in NHL regular-season action."
+      },
+      "content": {
+        "ru": [
+          "Встреча регулярного первенства Национальной хоккейной лиги состоялась в Парадайсе на льду «Ти-Мобайл Арены», где «Вегас» принимал команду из Нью-Йорка.",
+          "Матч завершился победой гостей в дополнительное время со счетом 3:2. Весомый вклад в успех ньюйоркцев внес вратарь Илья Сорокин, который за игру справился с 36 бросками по своим воротам.",
+          "Среди других зафиксированных результатов игрового дня в регулярном чемпионате НХЛ «Питтсбург» также одержал победу над «Сиэтлом»."
+        ],
+        "en": [
+          "The game took place at T-Mobile Arena in Paradise, where the Vegas Golden Knights hosted the New York Islanders in a regular-season NHL matchup.",
+          "The contest was decided in overtime, with the visiting Islanders securing a 3-2 win. New York goaltender Ilya Sorokin stopped 36 shots to help anchor his team's defensive effort throughout the night.",
+          "Elsewhere on the NHL schedule during the same slate of games, the Pittsburgh Penguins defeated the Seattle Kraken."
+        ]
+      },
+      "importance": {
+        "ru": "Успешная игра Ильи Сорокина помогла «Айлендерс» добыть выездную победу над одним из соперников по регулярному чемпионату за пределами основного времени.",
+        "en": "The performance in net by Ilya Sorokin secured the extra point for New York in a tightly contested road game decided beyond regulation."
+      },
+      "next": {
+        "ru": "Обе команды продолжат свои выступления в текущем регулярном чемпионате НХЛ.",
+        "en": "Both clubs will continue their campaigns as the NHL regular-season schedule progresses."
+      },
+      "telegramText": {
+        "ru": "«Нью-Йорк Айлендерс» обыграли «Вегас Голден Найтс» в выездном матче регулярного чемпионата НХЛ со счетом 3:2 в овертайме.\n\nВстреча прошла на стадионе «Ти-Мобайл Арена» в Парадайсе. Российский голкипер ньюйоркцев Илья Сорокин сыграл ключевую роль в обороне своей команды, отразив 36 бросков соперника.\n\nВ других матчах игрового дня «Питтсбург» обыграл «Сиэтл».",
+        "en": "The New York Islanders defeated the Vegas Golden Knights 3-2 in overtime in an NHL regular-season game at T-Mobile Arena in Paradise.\n\nGoaltender Ilya Sorokin turned in a strong performance for the visitors, stopping 36 shots to guide New York to the road victory. Elsewhere in league action, Pittsburgh defeated Seattle."
+      },
+      "imageQuery": "Ilya Sorokin",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "New York Islanders defeat Vegas Golden Knights in overtime as Sorokin saves 36 shots",
+      "source": {
+        "name": "Чемпионат",
+        "url": "https://www.championat.com/hockey/news-6746388-vegas-golden-najts-nyu-jork-ajlenders-rezultat-matcha-17-dekabrya-2026-schet-3-4-b-nhl-2026-2027.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/hockey/news-6746388-vegas-golden-najts-nyu-jork-ajlenders-rezultat-matcha-17-dekabrya-2026-schet-3-4-b-nhl-2026-2027.html",
+          "confirms": true
+        },
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/hockey/nhl/news/vegas-aylenders-schet-i-rezultat-matcha-regulyarnogo-chempionata-nhl-19-dekabrya-2026-2487901/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-19T05:47:01.000Z",
+      "updatedAt": "2026-12-19T05:47:01.000Z",
+      "collectedAt": "2026-12-19T06:12:29.965Z",
+      "sitePublishedAt": "2026-12-19T06:12:29.965Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-19T06:12:29.965Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/ZiL-111G_in_Ilya_Sorokin%27s_Oldtimer-Gallery%2C_21_March_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "title": "ZiL-111G in Ilya Sorokin's Oldtimer-Gallery, 21 March 2010",
+        "creator": "Alexander Plushev",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12074513",
+        "provider": "Wikimedia",
+        "query": "Ilya Sorokin"
+      },
+      "imageSearchedAt": "2026-12-19T06:16:46.299Z"
+    },
+    {
+      "id": "agent-3cf0c812645ce1caf0f4",
+      "category": "sport",
+      "country": "US",
+      "title": {
+        "ru": "«Каролина» обыграла «Колорадо» в овертайме матча регулярного чемпионата НХЛ",
+        "en": "Carolina Hurricanes defeat Colorado Avalanche 4-3 in overtime"
+      },
+      "body": {
+        "ru": "В матче регулярного чемпионата НХЛ «Каролина Харрикейнз» на выезде победила «Колорадо Эвеланш» со счетом 4:3 в овертайме.",
+        "en": "The Carolina Hurricanes earned a 4-3 overtime road victory against the Colorado Avalanche in the NHL regular season."
+      },
+      "content": {
+        "ru": [
+          "Встреча регулярного чемпионата Национальной хоккейной лиги между «Колорадо Эвеланш» и «Каролиной Харрикейнз» завершилась победой гостевой команды со счетом 4:3 по итогам овертайма.",
+          "Как сообщает издание «Чемпионат», заметный вклад в победный результат внесли российские хоккеисты «Харрикейнз».",
+          "Вратарь Петр Кочетков отразил 32 броска по своим воротам, а нападающий Андрей Свечников отметился результативной передачей."
+        ],
+        "en": [
+          "The regular season National Hockey League contest between the host Colorado Avalanche and the Carolina Hurricanes concluded with a 4-3 victory for the visitors in overtime.",
+          "According to sports outlet Championat, key contributions came from Carolina's Russian players during the match.",
+          "Goaltender Pyotr Kochetkov made 32 saves to protect the Hurricanes' net, while forward Andrei Svechnikov added an assist to help secure the win."
+        ]
+      },
+      "importance": {
+        "ru": "Надежная игра голкипера и результативное действие нападающего помогли клубу из Роли набрать очки в гостевом матче против «Колорадо».",
+        "en": "A 32-save performance from their netminder and a key assist allowed Carolina to secure two points in a tight road game."
+      },
+      "next": {
+        "ru": "Обе команды продолжат регулярный чемпионат НХЛ согласно утвержденному расписанию сезона.",
+        "en": "Both teams move forward with their upcoming fixtures in the NHL regular season schedule."
+      },
+      "telegramText": {
+        "ru": "«Каролина» обыграла «Колорадо» в матче регулярного чемпионата НХЛ со счетом 4:3 в овертайме.\n\nПобеду гостям помогли одержать российские хоккеисты: вратарь Петр Кочетков отразил 32 броска по воротам, а форвард Андрей Свечников отметился результативной передачей.",
+        "en": "The Carolina Hurricanes defeated the Colorado Avalanche 4-3 in overtime during an NHL regular season road game.\n\nGoaltender Pyotr Kochetkov made 32 saves, and forward Andrei Svechnikov registered an assist to help Carolina secure the win."
+      },
+      "imageQuery": "Pyotr Kochetkov",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Carolina Hurricanes edge Colorado Avalanche in overtime",
+      "source": {
+        "name": "Спорт-Экспресс",
+        "url": "https://www.sport-express.ru/hockey/nhl/news/karolina-kolorado-schet-3-4-b-rezultat-matcha-regulyarnogo-chempionata-nhl-19-dekabrya-2026-2487893/",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/hockey/nhl/news/karolina-kolorado-schet-3-4-b-rezultat-matcha-regulyarnogo-chempionata-nhl-19-dekabrya-2026-2487893/",
+          "confirms": true
+        },
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/hockey/news-6746362-kolorado-evelansh-karolina-harrikejnz-rezultat-matcha-19-dekabrya-2026-schet-3-4-ot-regulyarnyj-chempionat-nhl-2026-2027.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-19T05:06:43.000Z",
+      "updatedAt": "2026-12-19T05:06:43.000Z",
+      "collectedAt": "2026-12-19T06:12:29.965Z",
+      "sitePublishedAt": "2026-12-19T06:12:29.965Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-19T06:12:29.965Z"
+      },
+      "imageSearchedAt": "2026-12-19T06:20:07.183Z",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Canes-Kraken_2023-10-19_bjorkstrand_skjei_10_19-3_%2853273225754%29.jpg/1920px-Canes-Kraken_2023-10-19_bjorkstrand_skjei_10_19-3_%2853273225754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Canes-Kraken 2023-10-19 bjorkstrand skjei 10 19-3 (53273225754)",
+        "creator": "Jenn G from Seattle, WA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canes-Kraken_2023-10-19_bjorkstrand_skjei_10_19-3_(53273225754).jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Pyotr Kochetkov"
+      },
+      "imageAttempts": 1
+    },
+    {
+      "id": "agent-37c42c21f6ceff83d2aa",
+      "category": "sport",
+      "country": "US",
+      "title": {
+        "ru": "Евгений Малкин пропустил матч «Питтсбурга» против «Сиэтла» из-за травмы",
+        "en": "Evgeni Malkin misses Pittsburgh's game against Seattle with upper-body injury"
+      },
+      "body": {
+        "ru": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин не принял участия в матче регулярного чемпионата НХЛ против «Сиэтл Кракен».",
+        "en": "Pittsburgh Penguins forward Evgeni Malkin sat out the NHL regular-season game against the Seattle Kraken due to an upper-body injury."
+      },
+      "content": {
+        "ru": [
+          "Форвард клуба «Питтсбург Пингвинз» Евгений Малкин остался вне заявки на матч регулярного чемпионата НХЛ против «Сиэтл Кракен». По данным спортивных изданий, причиной стало повреждение верхней части тела.",
+          "Встреча между командами завершилась победой «Питтсбурга» со счетом 5:4 в овертайме, которую клуб оформил уже без участия российского нападающего.",
+          "Информация о характере травмы и сроках восстановления хоккеиста не детализируется."
+        ],
+        "en": [
+          "Russian forward Evgeni Malkin was sidelined for Pittsburgh's regular-season matchup against the Seattle Kraken. Reports from Russian sports outlets indicated that an upper-body injury kept him off the roster.",
+          "Despite playing without Malkin, the Penguins managed to secure a 5-4 victory in overtime against the Kraken.",
+          "Further medical specifics and the exact nature of the injury have not been disclosed."
+        ]
+      },
+      "importance": {
+        "ru": "Отсутствие опытного нападающего временно меняет конфигурацию атакующих звеньев «Питтсбурга» в регулярном чемпионате НХЛ.",
+        "en": "The loss of a key forward forces Pittsburgh to adjust its forward lines during the ongoing NHL regular season."
+      },
+      "next": {
+        "ru": "Ожидается дальнейшая информация от медицинского штаба клуба относительно сроков возвращения Евгения Малкина на лед.",
+        "en": "The Penguins have not yet announced a timeline for Malkin's return to the lineup."
+      },
+      "telegramText": {
+        "ru": "Нападающий «Питтсбург Пингвинз» Евгений Малкин пропустил матч регулярного чемпионата НХЛ против «Сиэтл Кракен». \n\nПричиной отсутствия российского форварда стало повреждение верхней части тела. Сама игра завершилась победой «Питтсбурга» в овертайме со счетом 5:4. Сроки восстановления хоккеиста клуб пока не называет.",
+        "en": "Pittsburgh Penguins forward Evgeni Malkin missed the NHL regular-season clash against the Seattle Kraken due to an upper-body injury. Pittsburgh managed to win the game 5-4 in overtime without the Russian forward. Further details on the timeline for his return have not yet been provided."
+      },
+      "imageQuery": "Evgeni Malkin",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Evgeni Malkin misses game against Seattle Kraken due to upper-body injury",
+      "source": {
+        "name": "Спорт-Экспресс",
+        "url": "https://www.sport-express.ru/hockey/nhl/news/malkin-propustil-match-s-sietlom-iz-za-povrezhdeniya-verhney-chasti-tela-2487896/",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/hockey/nhl/news/malkin-propustil-match-s-sietlom-iz-za-povrezhdeniya-verhney-chasti-tela-2487896/",
+          "confirms": true
+        },
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/hockey/news-6746354-pittsburg-opublikoval-podrobnosti-travmy-evgeniya-malkina.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-19T04:55:05.000Z",
+      "updatedAt": "2026-12-19T04:55:05.000Z",
+      "collectedAt": "2026-12-19T06:12:29.965Z",
+      "sitePublishedAt": "2026-12-19T06:12:29.965Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-19T06:12:29.965Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Evgeni_Malkin_2018-12-19_1.jpg/1920px-Evgeni_Malkin_2018-12-19_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Evgeni Malkin 2018-12-19 1",
+        "creator": "Michael Miller",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evgeni_Malkin_2018-12-19_1.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Evgeni Malkin"
+      },
+      "imageSearchedAt": "2026-12-19T06:20:06.982Z"
+    },
     {
       "id": "feed-e4f1a17f4b4625337289",
       "category": "technology",
@@ -25,7 +281,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-19T01:15:06.983983+00:00",
+      "collectedAt": "2026-12-19T06:12:29.039148+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +294,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T01:15:07.312641+00:00",
+      "sitePublishedAt": "2026-12-19T06:12:29.294088+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T01:15:07.312641+00:00"
+          "checkedAt": "2026-12-19T06:12:29.294088+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T01:15:07.312641+00:00",
-          "evidenceSha256": "66a4486ec3504a077653224ba1b907e3f6b9c9a6f515776dacbb7a18a8c688b2"
+          "checkedAt": "2026-12-19T06:12:29.294088+00:00",
+          "evidenceSha256": "d0bb36978d656aa992c1ce3fac5167524413100deb633127a2a5347ae025483b"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -76,7 +332,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-19T01:15:06.984041+00:00",
+      "collectedAt": "2026-12-19T06:12:29.039215+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -89,18 +345,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T01:15:07.312641+00:00",
+      "sitePublishedAt": "2026-12-19T06:12:29.294088+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T01:15:07.312641+00:00"
+          "checkedAt": "2026-12-19T06:12:29.294088+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T01:15:07.312641+00:00",
-          "evidenceSha256": "dd69ad57212c5558f305530180931f05e5a12eb892b791ed3256ac2b1d4b48eb"
+          "checkedAt": "2026-12-19T06:12:29.294088+00:00",
+          "evidenceSha256": "f1185e2fb004d82d93370330f4bedf826301145de9d00f9847691a88262c7952"
         }
       ],
       "verificationScope": "release-announcement-only"
