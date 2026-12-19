@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-19T20:14:29.405833+00:00",
+  "builtAt": "2026-12-19T23:01:22.540377+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-19T20:14:29.405713+00:00",
+      "collectedAt": "2026-12-19T23:01:22.540248+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
+      "sitePublishedAt": "2026-12-19T23:01:22.540377+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
-          "evidenceSha256": "bbafaadaaef56f3c15ca1fe4b8229d46c8b762c5cca30cb3336daae30f620c91"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00",
+          "evidenceSha256": "ae4b33d9afea9b27e0f4dab2547758bd58b074a66e0dece130fd2c492a6930dd"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -335,7 +335,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-19T20:14:29.052640+00:00",
+      "collectedAt": "2026-12-19T23:01:22.278650+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -348,18 +348,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
+      "sitePublishedAt": "2026-12-19T23:01:22.540377+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
-          "evidenceSha256": "35cb0c3c3144369af93837680824ca95683016f807657636cee0db22aa4371c7"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00",
+          "evidenceSha256": "9acd4e4dd0660f44e38f9f069f3efeea46de4cd61c1654db38294a83c7756bb2"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -386,7 +386,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-19T20:14:29.052691+00:00",
+      "collectedAt": "2026-12-19T23:01:22.278693+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -399,18 +399,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T20:14:29.405833+00:00",
+      "sitePublishedAt": "2026-12-19T23:01:22.540377+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T20:14:29.405833+00:00",
-          "evidenceSha256": "1e7ccf0a0864ad0442afac2dd187fa9d7b4715c426385edef4692a8c6fdaa7f6"
+          "checkedAt": "2026-12-19T23:01:22.540377+00:00",
+          "evidenceSha256": "e5623229b0f3636943b0b669638576171db706c9333efef57c52d644edfb4a09"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -499,7 +499,7 @@
         "query": "Pablo Hernandez de"
       },
       "imageSearchedAt": "2026-12-17T00:56:57.583Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-391b910545288542d9cd",
@@ -590,7 +590,7 @@
         "query": "Google headquarters building"
       },
       "imageSearchedAt": "2026-12-17T00:56:25.429Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-348fdf9a46ec5fe16684",
@@ -676,7 +676,7 @@
         "query": "Apple Vision Pro headset"
       },
       "imageSearchedAt": "2026-12-17T00:56:48.771Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-9c9abbfd68df88ebe406",
