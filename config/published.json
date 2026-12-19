@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-19T11:57:42.964781+00:00",
+  "builtAt": "2026-12-19T16:58:45.646472+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-19T11:57:42.964612+00:00",
+      "collectedAt": "2026-12-19T16:58:45.646307+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
+      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
-          "evidenceSha256": "7919ad0a3bb76d322503a7a951270ff91dcf1874898353c3041a6ab7a24e34ce"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
+          "evidenceSha256": "eb4d742f8c4acb45bbbf7eba8d4a628463c2dfdaa11fe39e0de332136929f025"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -335,7 +335,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-19T11:57:42.563058+00:00",
+      "collectedAt": "2026-12-19T16:58:45.402813+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -348,18 +348,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
+      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
-          "evidenceSha256": "036ef1850b3f4d24368d2605a49d7d6f033e8ae4cf300bc1a3e87f11a2f42292"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
+          "evidenceSha256": "c271e1e58370cfb282dd42524c2713f2df0ba02f5244e142add92878072b62e9"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -386,7 +386,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-19T11:57:42.563120+00:00",
+      "collectedAt": "2026-12-19T16:58:45.402872+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -399,18 +399,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
+      "sitePublishedAt": "2026-12-19T16:58:45.646472+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
-          "evidenceSha256": "b8da659f120f93de4343a794ba0b1ad01b9b4e5ef4b46ffb2f652801c24dcbeb"
+          "checkedAt": "2026-12-19T16:58:45.646472+00:00",
+          "evidenceSha256": "25e81ba09ca762570b31a24c01f4af5e25ac6cf45f24027f72f1e371d08e39b4"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -950,7 +950,7 @@
         "query": "Skinner Street Newport"
       },
       "imageSearchedAt": "2026-12-16T18:57:16.695Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-e7beef18f5703cc7345f",
