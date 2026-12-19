@@ -1,8 +1,59 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-19T06:20:07.183Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-19T11:57:42.964781+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
+    {
+      "id": "feed-38ebb17387b95dc0ad96",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Visual Studio Code: опубликован выпуск 1.151.1",
+        "en": "Visual Studio Code: release 1.151.1 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Visual Studio Code опубликовано объявление о выпуске 1.151.1. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Visual Studio Code repository published a release announcement for 1.151.1. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Visual Studio Code — official releases",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
+        "language": "en"
+      },
+      "originalTitle": "1.151.1",
+      "publishedAt": "2026-12-19T06:35:07Z",
+      "updatedAt": "2026-12-19T06:35:07Z",
+      "collectedAt": "2026-12-19T11:57:42.964612+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
+          "evidenceSha256": "7919ad0a3bb76d322503a7a951270ff91dcf1874898353c3041a6ab7a24e34ce"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
     {
       "id": "agent-5efc1d489e8474849612",
       "category": "sport",
@@ -86,7 +137,8 @@
         "provider": "Wikimedia",
         "query": "Ilya Sorokin"
       },
-      "imageSearchedAt": "2026-12-19T06:16:46.299Z"
+      "imageSearchedAt": "2026-12-19T06:16:46.299Z",
+      "archive": false
     },
     {
       "id": "agent-3cf0c812645ce1caf0f4",
@@ -172,7 +224,8 @@
         "provider": "Wikimedia Commons",
         "query": "Pyotr Kochetkov"
       },
-      "imageAttempts": 1
+      "imageAttempts": 1,
+      "archive": false
     },
     {
       "id": "agent-37c42c21f6ceff83d2aa",
@@ -257,7 +310,8 @@
         "provider": "Wikimedia Commons",
         "query": "Evgeni Malkin"
       },
-      "imageSearchedAt": "2026-12-19T06:20:06.982Z"
+      "imageSearchedAt": "2026-12-19T06:20:06.982Z",
+      "archive": false
     },
     {
       "id": "feed-e4f1a17f4b4625337289",
@@ -281,7 +335,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-19T06:12:29.039148+00:00",
+      "collectedAt": "2026-12-19T11:57:42.563058+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -294,18 +348,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T06:12:29.294088+00:00",
+      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T06:12:29.294088+00:00"
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T06:12:29.294088+00:00",
-          "evidenceSha256": "d0bb36978d656aa992c1ce3fac5167524413100deb633127a2a5347ae025483b"
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
+          "evidenceSha256": "036ef1850b3f4d24368d2605a49d7d6f033e8ae4cf300bc1a3e87f11a2f42292"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -332,7 +386,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-19T06:12:29.039215+00:00",
+      "collectedAt": "2026-12-19T11:57:42.563120+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -345,18 +399,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-19T06:12:29.294088+00:00",
+      "sitePublishedAt": "2026-12-19T11:57:42.964781+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-19T06:12:29.294088+00:00"
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-19T06:12:29.294088+00:00",
-          "evidenceSha256": "f1185e2fb004d82d93370330f4bedf826301145de9d00f9847691a88262c7952"
+          "checkedAt": "2026-12-19T11:57:42.964781+00:00",
+          "evidenceSha256": "b8da659f120f93de4343a794ba0b1ad01b9b4e5ef4b46ffb2f652801c24dcbeb"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -4911,11 +4965,6 @@
     {
       "id": "feed-3b85c0b37d61001115f0",
       "title": "1.146.0",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-79e3d50eb075ae8a9e55",
-      "title": "1.145.3",
       "error": "Old entry not eligible for fresh automatic publication"
     }
   ]
