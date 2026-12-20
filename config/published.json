@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-20T08:02:00.103730+00:00",
+  "builtAt": "2026-12-20T14:29:49.854527+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-20T08:02:00.103588+00:00",
+      "collectedAt": "2026-12-20T14:29:49.854412+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-20T08:02:00.103730+00:00",
+      "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00",
-          "evidenceSha256": "993578ed40e0f3c6ca3cddc0d5989db122230f1d45dff98084fa6dfbf01703ee"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00",
+          "evidenceSha256": "284702175fbfc3d1b49719f6c05e041b572e475f462ea9e9ab45b9d3606a33c7"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -335,7 +335,7 @@
       "originalTitle": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
       "publishedAt": "2026-12-17T17:28:51Z",
       "updatedAt": "2026-12-17T17:28:51Z",
-      "collectedAt": "2026-12-20T08:01:59.819123+00:00",
+      "collectedAt": "2026-12-20T14:29:49.481145+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -348,18 +348,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-20T08:02:00.103730+00:00",
+      "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00",
-          "evidenceSha256": "974f5df5566fde7e30b4ccef5b47e3e005260d4b5f638d9e7ee7170c76757643"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00",
+          "evidenceSha256": "27768b35cbabd6155131d43150999de5168e0ffaf19012ad238ca6a8e3a521fa"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -386,7 +386,7 @@
       "originalTitle": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
       "publishedAt": "2026-12-17T15:17:57Z",
       "updatedAt": "2026-12-17T15:17:57Z",
-      "collectedAt": "2026-12-20T08:01:59.819176+00:00",
+      "collectedAt": "2026-12-20T14:29:49.481196+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -399,18 +399,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-20T08:02:00.103730+00:00",
+      "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-20T08:02:00.103730+00:00",
-          "evidenceSha256": "accb507aeb81980c005669deca04ca80019ee9df80af9166558ba2779a2bbf4e"
+          "checkedAt": "2026-12-20T14:29:49.854527+00:00",
+          "evidenceSha256": "323f2bddb53ec4075cd54eb8279930a8057757b7f321b6312ee94ee71715eeba"
         }
       ],
       "verificationScope": "release-announcement-only"
