@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-20T14:29:49.854527+00:00",
+  "builtAt": "2026-12-20T19:18:15.375755+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-20T14:29:49.854412+00:00",
+      "collectedAt": "2026-12-20T19:18:15.375611+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
+      "sitePublishedAt": "2026-12-20T19:18:15.375755+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-20T14:29:49.854527+00:00"
+          "checkedAt": "2026-12-20T19:18:15.375755+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-20T14:29:49.854527+00:00",
-          "evidenceSha256": "284702175fbfc3d1b49719f6c05e041b572e475f462ea9e9ab45b9d3606a33c7"
+          "checkedAt": "2026-12-20T19:18:15.375755+00:00",
+          "evidenceSha256": "8fd8707e192144094bb3535f4994670402b571b18ef93911973a808effa95d76"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -347,7 +347,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
       "autoChecks": [
         {
@@ -398,7 +398,7 @@
         "en": "Read the original release notes before upgrading."
       },
       "publicationMode": "test",
-      "archive": false,
+      "archive": true,
       "sitePublishedAt": "2026-12-20T14:29:49.854527+00:00",
       "autoChecks": [
         {
@@ -4902,6 +4902,16 @@
     }
   ],
   "held": [
+    {
+      "id": "feed-e4f1a17f4b4625337289",
+      "title": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
+    {
+      "id": "feed-848ae32963dcd7707771",
+      "title": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+      "error": "Old entry not eligible for fresh automatic publication"
+    },
     {
       "id": "feed-46382fd9f353641d33cf",
       "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
