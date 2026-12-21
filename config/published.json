@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-20T23:29:16.467831+00:00",
+  "builtAt": "2026-12-21T05:30:16.775720+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -25,7 +25,7 @@
       "originalTitle": "1.151.1",
       "publishedAt": "2026-12-19T06:35:07Z",
       "updatedAt": "2026-12-19T06:35:07Z",
-      "collectedAt": "2026-12-20T23:29:16.467618+00:00",
+      "collectedAt": "2026-12-21T05:30:16.775567+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +38,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-20T23:29:16.467831+00:00",
+      "sitePublishedAt": "2026-12-21T05:30:16.775720+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-20T23:29:16.467831+00:00"
+          "checkedAt": "2026-12-21T05:30:16.775720+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-20T23:29:16.467831+00:00",
-          "evidenceSha256": "d3f6c79d849f5eba5e43036e02f37210b528a69be0c9df9f6f9ae01f6a0a0ac8"
+          "checkedAt": "2026-12-21T05:30:16.775720+00:00",
+          "evidenceSha256": "04149d64969d5876f5ac7696177f0c34f563ab2978f0179c95648f55d30b6aad"
         }
       ],
       "verificationScope": "release-announcement-only"
