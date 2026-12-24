@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-24T06:23:59.320Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-24T13:46:18.470813+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-7cc77f415a59978638dd",
@@ -84,7 +84,8 @@
         "provider": "Wikimedia",
         "query": "Rostov-on-Don street"
       },
-      "imageSearchedAt": "2026-12-24T06:23:59.320Z"
+      "imageSearchedAt": "2026-12-24T06:23:59.320Z",
+      "archive": false
     },
     {
       "id": "agent-02bdb00ed893ed7a8d9c",
@@ -174,7 +175,8 @@
         "provider": "Wikimedia",
         "query": "Clint Eastwood"
       },
-      "imageSearchedAt": "2026-12-24T06:16:58.896Z"
+      "imageSearchedAt": "2026-12-24T06:16:58.896Z",
+      "archive": false
     },
     {
       "id": "agent-65de2e2eca19eade5ed0",
@@ -259,7 +261,8 @@
         "provider": "Wikimedia",
         "query": "Snowplow"
       },
-      "imageSearchedAt": "2026-12-24T06:21:44.057Z"
+      "imageSearchedAt": "2026-12-24T06:21:44.057Z",
+      "archive": false
     },
     {
       "id": "feed-38ebb17387b95dc0ad96",
