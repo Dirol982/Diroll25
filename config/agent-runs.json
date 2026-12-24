@@ -1,6 +1,273 @@
 [
   {
     "mode": "feeds",
+    "startedAt": "2026-12-24T06:12:39.080Z",
+    "published": [
+      {
+        "id": "agent-02bdb00ed893ed7a8d9c",
+        "title": "Actor and Director Clint Eastwood Dies at 96",
+        "outlets": [
+          "bbc.co.uk",
+          "nytimes.com",
+          "theguardian.com"
+        ]
+      },
+      {
+        "id": "agent-65de2e2eca19eade5ed0",
+        "title": "Severe Winter Storms Disrupt Holiday Travel Across the United States",
+        "outlets": [
+          "bbc.co.uk",
+          "nytimes.com"
+        ]
+      },
+      {
+        "id": "agent-7cc77f415a59978638dd",
+        "title": "One Dead, Six Injured in Overnight Drone Attack on Russia's Rostov Region",
+        "outlets": [
+          "rbc.ru",
+          "interfax.ru"
+        ]
+      }
+    ],
+    "held": [],
+    "rejected": [],
+    "errors": [],
+    "usage": {
+      "input_tokens": 10439,
+      "output_tokens": 6110
+    },
+    "feeds": [
+      {
+        "feed": "BBC News / technology",
+        "ok": true,
+        "items": 21
+      },
+      {
+        "feed": "The Guardian / technology",
+        "ok": true,
+        "items": 32
+      },
+      {
+        "feed": "The New York Times / technology",
+        "ok": true,
+        "items": 32
+      },
+      {
+        "feed": "Ars Technica / technology",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The Verge / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "NPR / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Хабр / technology",
+        "ok": true,
+        "items": 40
+      },
+      {
+        "feed": "3DNews / technology",
+        "ok": true,
+        "items": 61
+      },
+      {
+        "feed": "iXBT / technology",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "BBC News / science",
+        "ok": true,
+        "items": 42
+      },
+      {
+        "feed": "The Guardian / science",
+        "ok": true,
+        "items": 27
+      },
+      {
+        "feed": "The New York Times / science",
+        "ok": true,
+        "items": 22
+      },
+      {
+        "feed": "NPR / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "ScienceDaily / science",
+        "ok": true,
+        "items": 60
+      },
+      {
+        "feed": "N + 1 / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Naked Science / science",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "BBC News / economy",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "The Guardian / economy",
+        "ok": true,
+        "items": 38
+      },
+      {
+        "feed": "The New York Times / economy",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "NPR / economy",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "CNBC / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Коммерсантъ / economy",
+        "ok": true,
+        "items": 24
+      },
+      {
+        "feed": "РБК / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Интерфакс / economy",
+        "ok": true,
+        "items": 25
+      },
+      {
+        "feed": "BBC News / culture",
+        "ok": true,
+        "items": 22
+      },
+      {
+        "feed": "The Guardian / culture",
+        "ok": true,
+        "items": 75
+      },
+      {
+        "feed": "The New York Times / culture",
+        "ok": true,
+        "items": 59
+      },
+      {
+        "feed": "NPR / culture",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Коммерсантъ / culture",
+        "ok": true,
+        "items": 16
+      },
+      {
+        "feed": "BBC Sport / sport",
+        "ok": true,
+        "items": 66
+      },
+      {
+        "feed": "The Guardian / sport",
+        "ok": true,
+        "items": 48
+      },
+      {
+        "feed": "The New York Times / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "ESPN / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "Чемпионат / sport",
+        "ok": true,
+        "items": 31
+      },
+      {
+        "feed": "Sports.ru / sport",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Спорт-Экспресс / sport",
+        "ok": true,
+        "items": 511
+      },
+      {
+        "feed": "The Guardian / travel",
+        "ok": true,
+        "items": 22
+      },
+      {
+        "feed": "The New York Times / travel",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "Skift / travel",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Лента.ру / travel",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "РИА Новости / travel",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Лента.ру / culture",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / economy",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / science",
+        "ok": true,
+        "items": 200
+      }
+    ],
+    "candidates": 234,
+    "finishedAt": "2026-12-24T06:23:59.325Z",
+    "imagesBackfilled": 0,
+    "status": "ok",
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "skippedModels": []
+  },
+  {
+    "mode": "feeds",
     "startedAt": "2026-12-24T00:17:02.479Z",
     "published": [],
     "held": [],
@@ -7523,74 +7790,6 @@
     "skippedModels": [],
     "diagnostics": {
       "modelErrors": {}
-    }
-  },
-  {
-    "startedAt": "2026-10-29T12:02:22.753Z",
-    "published": [],
-    "held": [],
-    "rejected": [],
-    "errors": [
-      {
-        "topic": "technology",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      {
-        "topic": "science",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      {
-        "topic": "economy",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      {
-        "topic": "culture",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      {
-        "topic": "sport",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      {
-        "topic": "travel",
-        "stage": "search",
-        "error": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      }
-    ],
-    "usage": {
-      "input_tokens": 0,
-      "output_tokens": 0
-    },
-    "finishedAt": "2026-10-29T12:07:07.372Z",
-    "status": "failed",
-    "provider": "gemini",
-    "skippedModels": [
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "gemini-2.5-flash",
-      "gemini-3.5-flash-lite",
-      "gemini-3.1-flash-lite",
-      "gemini-2.5-flash-lite"
-    ],
-    "diagnostics": {
-      "modelErrors": {
-        "gemini-3.8-flash": "Gemini 429 (gemini-3.8-flash): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-3.7-flash": "Gemini 429 (gemini-3.7-flash): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-3.6-flash": "Gemini 429 (gemini-3.6-flash): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-3.5-flash": "Gemini 429 (gemini-3.5-flash): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-2.5-flash": "Gemini 404 (gemini-2.5-flash): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/get-started).",
-        "gemini-3.5-flash-lite": "Gemini 429 (gemini-3.5-flash-lite): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-3.1-flash-lite": "Gemini 429 (gemini-3.1-flash-lite): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-        "gemini-2.5-flash-lite": "Gemini 404 (gemini-2.5-flash-lite): This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/g"
-      },
-      "probe": "The operation was aborted due to timeout"
     }
   }
 ]

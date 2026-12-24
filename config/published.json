@@ -1,8 +1,266 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-24T00:17:01.421537+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-24T06:23:59.320Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-7cc77f415a59978638dd",
+      "category": "economy",
+      "country": "RU",
+      "title": {
+        "ru": "В Ростовской области из-за атаки беспилотников погиб один человек и шестеро ранены",
+        "en": "One Dead, Six Injured in Overnight Drone Attack on Russia's Rostov Region"
+      },
+      "body": {
+        "ru": "В результате ночной атаки беспилотных летательных аппаратов на Ростовскую область погиб один человек, еще шестеро получили ранения.",
+        "en": "A nighttime drone strike on Russia's Rostov region left one person dead and six others injured, regional authorities reported."
+      },
+      "content": {
+        "ru": [
+          "О последствиях ночного налета сообщил глава региона Слюсарь, передает РБК. По его информации, удары привели к человеческим жертвам: один человек погиб на месте, еще шестеро пострадали.",
+          "По данным агентства «Интерфакс», в административном центре региона зафиксированы разрушения городской инфраструктуры. Повреждения получили жилые дома, а также здание торгового центра."
+        ],
+        "en": [
+          "According to regional head Slyusar, cited by RBC, the overnight drone attack led to civilian casualties, killing one person and injuring six others.",
+          "Interfax reported that the strikes caused physical damage in the regional capital, where residential buildings and a shopping center building were impacted."
+        ]
+      },
+      "importance": {
+        "ru": "Ночные удары беспилотников продолжают наносить ущерб гражданским объектам и жилому фонду, приводя к ранениям и гибели мирных жителей.",
+        "en": "The strike underscores the ongoing impact of drone raids on border-adjacent regions, resulting in civilian casualties and structural damage to residential and commercial properties."
+      },
+      "next": {
+        "ru": "В пострадавших районах регионального центра продолжается ликвидация последствий атаки и оценка масштабов повреждений жилых строений и коммерческой недвижимости.",
+        "en": "Local services are assessing the extent of the damage inflicted on residential properties and the shopping center in the regional capital."
+      },
+      "telegramText": {
+        "ru": "В результате ночной атаки беспилотных летательных аппаратов на Ростовскую область погиб один человек, еще шестеро получили ранения. Об этом сообщил руководитель региона Слюсарь, передает РБК. По данным агентства «Интерфакс», в административном центре региона зафиксированы повреждения жилых домов, а также здания торгового центра.",
+        "en": "One person was killed and six others were injured in an overnight drone attack on Russia's Rostov region, according to regional official Slyusar as reported by RBC. News agency Interfax noted that the strike resulted in damage to residential buildings and the premises of a shopping center in the regional capital."
+      },
+      "imageQuery": "Rostov-on-Don street",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "One Dead and Several Injured in Overnight Strike on Russia's Rostov Region",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b2ca01cfdd3800b76a5accc",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b2ca01cfdd3800b76a5accc",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1138619",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T04:32:00.000Z",
+      "updatedAt": "2026-12-24T04:32:00.000Z",
+      "collectedAt": "2026-12-24T06:12:39.080Z",
+      "sitePublishedAt": "2026-12-24T06:12:39.080Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-24T06:12:39.080Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flood_in_Rostov-on-Don_street_31.05.2015.jpg",
+        "title": "File:Flood in Rostov-on-Don street 31.05.2015.jpg",
+        "creator": "Alexander Roumega",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=73055950",
+        "provider": "Wikimedia",
+        "query": "Rostov-on-Don street"
+      },
+      "imageSearchedAt": "2026-12-24T06:23:59.320Z"
+    },
+    {
+      "id": "agent-02bdb00ed893ed7a8d9c",
+      "category": "culture",
+      "country": "US",
+      "title": {
+        "ru": "Умер актер и режиссер Клинт Иствуд",
+        "en": "Actor and Director Clint Eastwood Dies at 96"
+      },
+      "body": {
+        "ru": "Американский актер и четырехкратный лауреат премии «Оскар» Клинт Иствуд скончался в возрасте 96 лет на своем ранчо в Калифорнии.",
+        "en": "Clint Eastwood, the four-time Academy Award-winning filmmaker and iconic screen actor, has died at the age of 96 at his California ranch."
+      },
+      "content": {
+        "ru": [
+          "По данным The Guardian, кинематографист умер во вторник на своем ранчо в городе Кармел-бай-зе-Си, штат Калифорния. Карьера Иствуда в кино и на телевидении продолжалась восемь десятилетий: начав в середине 1950-х годов со съемок в качестве статиста, он добился популярности благодаря сериалу «Сыромятная плеть», а затем получил мировую известность в трилогии Серджо Леоне о «Человеке без имени».",
+          "В 1970-х годах актер закрепил свой статус исполнителя ролей суровых героев-одиночек в полицейской серии фильмов «Грязный Гарри». Параллельно Иствуд активно развивал режиссерскую деятельность, сняв за свою жизнь 45 фильмов и возродив интерес зрителей к вестерну. Среди его наиболее известных режиссерских работ — картины «Непрощенный» (1992) и «Малышка на миллион» (2004), принесшие ему четыре статуэтки премии «Оскар», а также фильмы «Бродяга высокогорных равнин», «Флаги наших отцов» и «Письма с Иводзимы». Свою последнюю судебную драму, «Присяжный номер два», он выпустил в 2024 году, будучи в возрасте старше 90 лет.",
+          "Помимо кинокарьеры, Иствуд с 1986 по 1988 год занимал пост мэра города Кармел-бай-зе-Си. В политике он поддерживал как республиканцев, так и демократов, позиционируя себя как либертарианца. Соболезнования в связи с кончиной кинематографиста выражают коллеги по отрасли, в том числе актер Арнольд Шварценеггер, как передает BBC News."
+        ],
+        "en": [
+          "Eastwood passed away on Tuesday at his ranch in Carmel-by-the-Sea, California, The Guardian reported. His career in the entertainment industry spanned eight decades, beginning in the mid-1950s as a bit-part player and television performer on the western series 'Rawhide' before he achieved global stardom in Sergio Leone's 'Man With No Name' trilogy.",
+          "Throughout the 1970s, Eastwood reinforced his image as a rugged, taciturn antihero in the 'Dirty Harry' franchise. As a filmmaker, he directed 45 motion pictures and played a pivotal role in reviving the western genre. His directorial achievements included 'Unforgiven' (1992) and 'Million Dollar Baby' (2004), both of which earned him four Oscars, alongside titles such as 'High Plains Drifter', 'Flags of Our Fathers', and 'Letters From Iwo Jima'. In 2024, in his 90s, he directed the critically acclaimed courtroom drama 'Juror #2'.",
+          "Outside of Hollywood, Eastwood served as mayor of Carmel-by-the-Sea from 1986 to 1988. He described himself politically as a libertarian and endorsed figures from both the Republican and Democratic parties. Tributes across the film industry have followed the announcement of his death, led by colleagues including Arnold Schwarzenegger, according to BBC News."
+        ]
+      },
+      "importance": {
+        "ru": "Иствуд оставался одной из главных фигур американского кино на протяжении восьми десятилетий, переосмыслив жанр вестерна и перейдя от амплуа немногословного героя боевиков к режиссуре признанных драматических произведений.",
+        "en": "Eastwood was a titan of American moviemaking for over half a century, transforming the western and action genres as an actor before becoming an acclaimed and prolific Oscar-winning director."
+      },
+      "next": {
+        "ru": "Представители киноиндустрии и общественные деятели США продолжают публиковать отклики и соболезнования в память о достижениях кинематографиста.",
+        "en": "Tributes from Hollywood figures and public officials continue to arrive as the industry reflects on Eastwood's decades-long cinematic and civic legacy."
+      },
+      "telegramText": {
+        "ru": "В Калифорнии в возрасте 96 лет скончался актер и режиссер Клинт Иствуд. Как сообщает The Guardian, он умер во вторник на своем ранчо в Кармел-бай-зе-Си.\n\nКарьера Иствуда продолжалась восемь десятилетий. Мировую известность ему принесли трилогия Серджо Леоне о «Человеке без имени» и серия фильмов «Грязный Гарри». Как режиссер Иствуд снял 45 фильмов и получил четыре премии «Оскар» за ленты «Непрощенный» и «Малышка на миллион». Свою последнюю картину, драму «Присяжный номер два», кинематографист выпустил в 2024 году. С 1986 по 1988 год он также занимал должность мэра Кармел-бай-зе-Си.",
+        "en": "Acclaimed actor and Oscar-winning director Clint Eastwood has died at the age of 96 at his ranch in Carmel-by-the-Sea, California, The Guardian reports.\n\nEastwood's career spanned eight decades, starting with 1950s roles and the TV series 'Rawhide' before leading to international fame in Sergio Leone's westerns and the 'Dirty Harry' films. He directed 45 features, winning four Academy Awards for 'Unforgiven' and 'Million Dollar Baby', and released his acclaimed film 'Juror #2' in 2024. From 1986 to 1988, he also served as the mayor of Carmel-by-the-Sea."
+      },
+      "imageQuery": "Clint Eastwood",
+      "status": "published",
+      "demo": false,
+      "priority": 5,
+      "originalTitle": "Hollywood Icon Clint Eastwood Dies at Age 96",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html",
+          "confirms": true
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-23T14:09:23.000Z",
+      "updatedAt": "2026-12-23T14:09:23.000Z",
+      "collectedAt": "2026-12-24T06:12:39.080Z",
+      "sitePublishedAt": "2026-12-24T06:12:39.080Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-24T06:12:39.080Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Clint_Eastwood_in_Berlin_in_2007_%28475003437%29.jpg",
+        "title": "Clint Eastwood in Berlin in 2007 (475003437)",
+        "creator": "Siebbi from Germany",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=88888545",
+        "provider": "Wikimedia",
+        "query": "Clint Eastwood"
+      },
+      "imageSearchedAt": "2026-12-24T06:16:58.896Z"
+    },
+    {
+      "id": "agent-65de2e2eca19eade5ed0",
+      "category": "travel",
+      "country": "US",
+      "title": {
+        "ru": "Мощные зимние штормы нарушили праздничные поездки по всей территории США",
+        "en": "Severe Winter Storms Disrupt Holiday Travel Across the United States"
+      },
+      "body": {
+        "ru": "Накануне Рождества на Соединенные Штаты обрушилась суровая зимняя непогода, осложнившая поездки в самый загруженный сезон года.",
+        "en": "Severe winter storms are sweeping across the United States ahead of Christmas, threatening transportation during one of the busiest travel periods of the year."
+      },
+      "content": {
+        "ru": [
+          "По информации BBC News, на значительной части центральных штатов США объявлены предупреждения о метелях. Одновременно с этим южным районам страны грозят внезапные наводнения и торнадо.",
+          "Мощные штормовые фронты принесли на текущей неделе проливные дожди и обильные снегопады. Удары стихии пришлись непосредственно на дни пикового пассажиропотока перед рождественскими праздниками.",
+          "Как сообщает The New York Times, неблагоприятные погодные условия стали не единственным фактором напряжения для пассажиров. Сочетание штормов, резко выросших цен на поездки и рисков так называемой «тридемии» вынуждает американцев менять планы в наиболее напряженную неделю года."
+        ],
+        "en": [
+          "According to BBC News, blizzard warnings have taken effect across broad sections of the central United States, while southern regions face the threat of flash floods and tornadoes.",
+          "Powerful storms are moving through much of the country this week, generating heavy rain and substantial snowfall ahead of Christmas Day. The turbulent weather has struck on what is traditionally the peak period for holiday travel.",
+          "The severe weather comes alongside other hurdles for travelers. The New York Times reports that storms, steep travel expenses, and anxieties over a \"tripledemic\" are compounding difficulties, forcing Americans to make tough choices during the intense travel week."
+        ]
+      },
+      "importance": {
+        "ru": "Опасные погодные явления охватили сразу несколько ключевых регионов США, парализуя транспортную инфраструктуру в момент максимальной нагрузки на авиалинии и автомагистрали.",
+        "en": "The combination of winter blizzards and severe southern storms presents substantial safety and logistical hazards across key transit corridors during the country's peak holiday window."
+      },
+      "next": {
+        "ru": "Экстренные и метеорологические службы продолжают мониторинг перемещения атмосферных фронтов, пока миллионы путешественников пытаются добраться до мест назначения к праздникам.",
+        "en": "Transportation networks and meteorologists are monitoring storm systems as travelers navigate delays, hazardous road conditions, and severe weather warnings in the days leading up to Christmas."
+      },
+      "telegramText": {
+        "ru": "Мощные зимние штормы нарушили транспортное сообщение в США в пик предрождественских поездок. По данным BBC News, предупреждения о метелях действуют на значительной части центра страны, а югу угрожают торнадо и внезапные паводки. Сильные снегопады и дожди совпали с самым загруженным периодом на дорогах и в аэропортах. The New York Times отмечает, что кроме удара стихии поездки осложняются высокими расходами и сезонной заболеваемостью, вынуждая путешественников принимать непростые решения.",
+        "en": "Severe winter storms are causing major disruptions across the United States ahead of Christmas. According to BBC News, blizzard warnings cover large portions of the central US, while southern areas face threats of flash floods and tornadoes. Heavy rain and snow have hit during the week's busiest travel days. The New York Times reports that weather hazards, elevated travel costs, and health concerns surrounding a tripledemic are complicating plans and forcing difficult choices for travelers."
+      },
+      "imageQuery": "Snowplow airport runway",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Severe Weather and Winter Storms Disrupt Holiday Travel Across the US",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-23T12:54:11.000Z",
+      "updatedAt": "2026-12-23T12:54:11.000Z",
+      "collectedAt": "2026-12-24T06:12:39.080Z",
+      "sitePublishedAt": "2026-12-24T06:12:39.080Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-24T06:12:39.080Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Boston_snowplow.jpg",
+        "title": "Boston snowplow",
+        "creator": "Marisa DeMeglio from NYC, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=690352",
+        "provider": "Wikimedia",
+        "query": "Snowplow"
+      },
+      "imageSearchedAt": "2026-12-24T06:21:44.057Z"
+    },
     {
       "id": "feed-38ebb17387b95dc0ad96",
       "category": "technology",
