@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-25T00:23:55.706Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-25T05:54:31.135164+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-8d35f4da0716a088948c",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia",
         "query": "International Space Station"
       },
-      "imageSearchedAt": "2026-12-25T00:19:35.434Z"
+      "imageSearchedAt": "2026-12-25T00:19:35.434Z",
+      "archive": false
     },
     {
       "id": "agent-b7f51a0ae53a44132149",
@@ -173,7 +174,8 @@
         "provider": "Wikimedia",
         "query": "Donald Trump"
       },
-      "imageSearchedAt": "2026-12-25T00:19:25.523Z"
+      "imageSearchedAt": "2026-12-25T00:19:25.523Z",
+      "archive": false
     },
     {
       "id": "agent-b687a5f010f8c9dd7001",
@@ -260,7 +262,8 @@
         "provider": "Wikimedia",
         "query": "doctor using computer"
       },
-      "imageSearchedAt": "2026-12-25T00:23:55.706Z"
+      "imageSearchedAt": "2026-12-25T00:23:55.706Z",
+      "archive": false
     },
     {
       "id": "agent-7cc77f415a59978638dd",
