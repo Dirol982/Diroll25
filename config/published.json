@@ -1,8 +1,93 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-26T05:47:09.145585+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-26T13:26:19.224Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-0e991118d03c461ff8fa",
+      "category": "culture",
+      "country": "MV",
+      "title": {
+        "ru": "Власти Мальдив начали проверку из-за введенного запрета на празднование Рождества",
+        "en": "Maldives Launches Review Following Directive on Christmas Celebrations"
+      },
+      "body": {
+        "ru": "Руководство Мальдивской Республики инициировало внутреннее расследование обстоятельств выпуска запрета на празднование Рождества.",
+        "en": "Authorities in the Maldives have initiated an internal review into the circumstances surrounding the issuance of a ban on Christmas celebrations."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает РБК, мальдивские власти признали наличие нарушений при подготовке и публикации директивы, ограничивающей рождественские празднования на территории островного государства.",
+          "В связи с этим начата внутренняя проверка. Официальные лица заявили о намерении в дальнейшем согласовывать подобные предписания с другими государственными ведомствами.",
+          "При этом об отмене введенного запрета на проведение праздничных мероприятий власти не объявили."
+        ],
+        "en": [
+          "According to RBC, government authorities acknowledged procedural irregularities in the implementation of the directive restricting Christmas festivities across the resort nation.",
+          "Following the incident, officials announced an internal investigation. The authorities also committed to coordinating any future directives with other government agencies.",
+          "However, officials have not announced the cancellation of the ban itself."
+        ]
+      },
+      "importance": {
+        "ru": "Решение касается регуляторных процессов в государстве, являющемся одним из ключевых международных курортных направлений.",
+        "en": "The controversy highlights administrative coordination issues within a major international tourism destination."
+      },
+      "next": {
+        "ru": "Власти намерены скорректировать порядок межведомственного согласования будущих директив, однако решение об отмене действующего запрета на данный момент не принято.",
+        "en": "The government intends to establish inter-agency coordination for future official directives, while the current ban remains unrevoked."
+      },
+      "telegramText": {
+        "ru": "Власти Мальдив начали внутреннюю проверку обстоятельств выпуска запрета на празднование Рождества, сообщает РБК. В руководстве признали процедурные нарушения при введении ограничений и пообещали согласовывать последующие директивы с другими государственными структурами. Вместе с тем официального решения об отмене самого запрета на проведение праздничных мероприятий объявлено не было.",
+        "en": "Authorities in the Maldives have launched an internal inquiry into the issuance of a ban on Christmas celebrations, according to RBC. Officials acknowledged procedural irregularities regarding the directive and pledged to coordinate future measures with other government bodies. However, authorities have not announced any decision to repeal or lift the ban itself."
+      },
+      "imageQuery": "Male Maldives",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Maldives Authorities Address Public Backlash Over Ban on Christmas Celebrations",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/politics/26/12/2026/6b2fab2ce58cd0d3f9610d90",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/politics/26/12/2026/6b2fab2ce58cd0d3f9610d90",
+          "confirms": true
+        },
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/25/na-populyarnom-kurorte-zapretili-prazdnovat-rozhdestvo/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-25T18:16:00.000Z",
+      "updatedAt": "2026-12-25T18:16:00.000Z",
+      "collectedAt": "2026-12-26T12:55:59.189Z",
+      "sitePublishedAt": "2026-12-26T12:55:59.189Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-26T12:55:59.189Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Male_Maldives_2017_%28238774303%29.jpeg",
+        "title": "Male Maldives 2017",
+        "creator": "Shahee Ilyas",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=75019655",
+        "provider": "Wikimedia",
+        "query": "Male Maldives"
+      },
+      "imageSearchedAt": "2026-12-26T13:26:19.224Z"
+    },
     {
       "id": "agent-8d35f4da0716a088948c",
       "category": "science",
@@ -524,7 +609,7 @@
         "query": "Snowplow"
       },
       "imageSearchedAt": "2026-12-24T06:21:44.057Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "feed-38ebb17387b95dc0ad96",
