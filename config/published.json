@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-26T18:17:33.148Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-26T21:45:21.568472+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-1032d98a723ce642b382",
@@ -77,7 +77,8 @@
         "checkedAt": "2026-12-26T18:03:11.101Z"
       },
       "imageSearchedAt": "2026-12-26T18:17:33.006Z",
-      "imageAttempts": 1
+      "imageAttempts": 1,
+      "archive": false
     },
     {
       "id": "agent-f368a2382d2f38aa67b6",
@@ -153,7 +154,8 @@
         "checkedAt": "2026-12-26T18:03:11.101Z"
       },
       "imageSearchedAt": "2026-12-26T18:17:33.147Z",
-      "imageAttempts": 1
+      "imageAttempts": 1,
+      "archive": false
     },
     {
       "id": "agent-38e8e2205fb0205e6f03",
@@ -238,7 +240,8 @@
         "provider": "Wikimedia Commons",
         "query": "Harry Potter book"
       },
-      "imageSearchedAt": "2026-12-26T18:11:33.994Z"
+      "imageSearchedAt": "2026-12-26T18:11:33.994Z",
+      "archive": false
     },
     {
       "id": "agent-0e991118d03c461ff8fa",
