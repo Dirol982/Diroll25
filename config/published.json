@@ -1,8 +1,245 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-26T13:26:19.224Z",
+  "builtAt": "2026-12-26T18:17:33.148Z",
   "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-1032d98a723ce642b382",
+      "category": "sport",
+      "country": "RU",
+      "title": {
+        "ru": "Московский «Спартак» обыграл «Локомотив» со счетом 4:0 в матче КХЛ",
+        "en": "Spartak Moscow Shuts Out Lokomotiv Yaroslavl 4-0 in KHL Match"
+      },
+      "body": {
+        "ru": "Столичный «Спартак» одержал сухую победу над ярославским «Локомотивом» в матче регулярного чемпионата КХЛ со счетом 4:0.",
+        "en": "Spartak Moscow claimed a 4-0 shutout victory over Lokomotiv Yaroslavl in a Kontinental Hockey League regular season game."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает «Интерфакс», встреча регулярного чемпионата Континентальной хоккейной лиги завершилась победой московской команды с разницей в четыре шайбы.",
+          "По информации РБК, этот выигрыш стал для «Спартака» первым случаем в истории лиги, когда клубу удалось победить «Локомотив» всухую.",
+          "Ворота московского клуба защищал голкипер Иван Федотов. Для него этот матч стал третьей сухой игрой в текущем сезоне."
+        ],
+        "en": [
+          "The Moscow-based team defeated Lokomotiv Yaroslavl by four goals to nil during a KHL regular season contest, Interfax reported.",
+          "According to RBC, the 4-0 result represents the first time in KHL history that Spartak has achieved a shutout win over Lokomotiv.",
+          "Goaltender Ivan Fedotov kept a clean sheet for the winning side, marking his third shutout of the current season."
+        ]
+      },
+      "importance": {
+        "ru": "Победа со счетом 4:0 стала для «Спартака» исторической: московский клуб ранее никогда не обыгрывал ярославцев без пропущенных шайб в матчах КХЛ.",
+        "en": "The result is a historic first in KHL matchups between the two clubs, as Spartak had never previously kept Lokomotiv scoreless in the league."
+      },
+      "next": {
+        "ru": "Оба клуба продолжат выступления в регулярном чемпионате КХЛ в рамках текущего турнирного календаря.",
+        "en": "Both teams are scheduled to continue their campaigns in the ongoing KHL regular season."
+      },
+      "telegramText": {
+        "ru": "Московский «Спартак» одержал победу над ярославским «Локомотивом» со счетом 4:0 в матче регулярного чемпионата Континентальной хоккейной лиги. Как сообщает РБК, столичная команда впервые в истории КХЛ сумела обыграть ярославцев с сухим счетом. Голкипер москвичей Иван Федотов провел третий матч на ноль в текущем сезоне.",
+        "en": "Spartak Moscow secured a 4-0 victory over Lokomotiv Yaroslavl in a Kontinental Hockey League regular season game. According to RBC, this is the first time in KHL history that Spartak has defeated Lokomotiv with a shutout. Goaltender Ivan Fedotov stopped all shots, marking his third shutout performance of the current season."
+      },
+      "imageQuery": "Ivan Fedotov ice hockey",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Spartak Moscow Defeats Lokomotiv Yaroslavl in KHL Shutout",
+      "source": {
+        "name": "Интерфакс",
+        "url": "https://www.sport-interfax.ru/1139114",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.sport-interfax.ru/1139114",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/sport/26/12/2026/6b2fdb8fbd1287b6fcafacf0",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-26T15:48:52.000Z",
+      "updatedAt": "2026-12-26T15:48:52.000Z",
+      "collectedAt": "2026-12-26T18:03:11.101Z",
+      "sitePublishedAt": "2026-12-26T18:03:11.101Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-26T18:03:11.101Z"
+      },
+      "imageSearchedAt": "2026-12-26T18:17:33.006Z",
+      "imageAttempts": 1
+    },
+    {
+      "id": "agent-f368a2382d2f38aa67b6",
+      "category": "culture",
+      "country": "RU",
+      "title": {
+        "ru": "Солист группы «Непара» Александр Шоуа попал в реанимацию",
+        "en": "Nepara Lead Singer Aleksandr Shoua Admitted to Intensive Care"
+      },
+      "body": {
+        "ru": "Солиста поп-группы «Непара» Александра Шоуа доставили в отделение реанимации после ночного выступления.",
+        "en": "Aleksandr Shoua, the lead vocalist of the Russian pop group Nepara, has been hospitalized in intensive care after falling ill following a performance."
+      },
+      "content": {
+        "ru": [
+          "Музыканту стало плохо ночью после выступления на корпоративе, сообщает РБК. Госпитализация артиста совпала с днем его рождения, уточнило издание «Лента.ру».",
+          "Супруга исполнителя Наталья предположила, что причиной резкого ухудшения состояния здоровья могло послужить сильное переутомление.",
+          "Вскоре после госпитализации родственники сообщили об улучшении ситуации. По словам брата артиста, Александру Шоуа уже стало лучше."
+        ],
+        "en": [
+          "The musician fell ill overnight after performing at a private event, according to RBC. The news outlet Lenta.ru reported that the medical emergency occurred on Shoua's birthday.",
+          "The singer's wife, Natalya, suggested that severe fatigue and overwork may have triggered the sudden deterioration in his health.",
+          "The artist's family later reported positive developments. Shoua's brother stated that the singer's condition has improved and that he is already feeling better."
+        ]
+      },
+      "importance": {
+        "ru": "Александр Шоуа — бессменный солист популярной российской поп-группы «Непара», ведущий активную концертную деятельность.",
+        "en": "Aleksandr Shoua is the frontman and central figure of Nepara, a long-running and well-known act on the Russian pop music scene."
+      },
+      "next": {
+        "ru": "Как заявил брат певца, 27 декабря Александра Шоуа планируют перевести из реанимации в стандартную больничную палату.",
+        "en": "According to the singer's brother, Shoua is scheduled to be transferred from intensive care to a standard hospital ward on December 27."
+      },
+      "telegramText": {
+        "ru": "Солист группы «Непара» Александр Шоуа попал в реанимацию. Музыканту стало плохо ночью после выступления на корпоративном вечере, совпавшем с днем его рождения. Супруга исполнителя предположила, что причиной могло послужить переутомление. По словам брата артиста, музыканту уже стало лучше, и 27 декабря его планируют перевести в обычную палату.",
+        "en": "Nepara lead singer Aleksandr Shoua has been admitted to intensive care. The artist fell ill overnight following a private performance on his birthday. His wife suggested that extreme fatigue may have caused his condition to deteriorate. According to the musician's brother, Shoua is already feeling better and is scheduled to be moved to a regular hospital ward on December 27."
+      },
+      "imageQuery": "Aleksandr Shoua",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Nepara Lead Singer Aleksandr Shoua Hospitalized in Intensive Care",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/society/26/12/2026/6b2ff91a09067a154783e57b",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/society/26/12/2026/6b2ff91a09067a154783e57b",
+          "confirms": true
+        },
+        {
+          "publisher": "Лента.ру",
+          "url": "https://lenta.ru/news/2026/12/26/solist-nepary-shoua-popal-v-reanimatsiyu-v-den-rozhdeniya/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-26T15:12:33.000Z",
+      "updatedAt": "2026-12-26T15:12:33.000Z",
+      "collectedAt": "2026-12-26T18:03:11.101Z",
+      "sitePublishedAt": "2026-12-26T18:03:11.101Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-26T18:03:11.101Z"
+      },
+      "imageSearchedAt": "2026-12-26T18:17:33.147Z",
+      "imageAttempts": 1
+    },
+    {
+      "id": "agent-38e8e2205fb0205e6f03",
+      "category": "culture",
+      "country": "US",
+      "title": {
+        "ru": "Телеканал HBO выпустил сериал-адаптацию «Гарри Поттера»",
+        "en": "HBO Debuts Eight-Episode ‘Harry Potter’ Series on Christmas Day"
+      },
+      "body": {
+        "ru": "Телесеть HBO представила восьмисерийную адаптацию книги «Гарри Поттер и философский камень», премьера которой состоялась в Рождество.",
+        "en": "HBO has released a new television adaptation of “Harry Potter and the Philosopher’s Stone,” drawing millions of viewers on Christmas Day."
+      },
+      "content": {
+        "ru": [
+          "По данным BBC News, в Великобритании премьерный эпизод сериала в день выхода посмотрели онлайн 2,7 миллиона человек. Релиз состоялся на фоне общего снижения показателей традиционных телеканалов в праздничный день. При этом традиционное рождественское послание британского монарха собрало у экранов не менее 5 миллионов зрителей на нескольких вещательных каналах.",
+          "Новый проект состоит из восьми серий и позиционируется как возвращение к истокам для давних поклонников, а также как знакомство с историей для новой аудитории. Как отмечает The New York Times, авторы стилизуют повествование под эстетику 1990-х годов и делают ключевую ставку на ностальгию поколения миллениалов.",
+          "Несмотря на внимание аудитории к премьере, перспектива очередной адаптации оригинальных книг вызвала и скептические оценки. Часть зрителей выражает усталость от постоянного возвращения франшизы к ранее экранизированному материалу."
+        ],
+        "en": [
+          "According to BBC News, 2.7 million viewers in the United Kingdom streamed the debut of the new HBO production on Christmas Day. The streaming numbers arrived as traditional television viewing declined over the holiday, though the King's Christmas message remained the central broadcast event, watched by at least 5 million people across multiple UK channels.",
+          "The eight-episode season adapts the first book of the fantasy series. The New York Times reported that the show relies heavily on 1990s period details to cultivate nostalgia among millennial viewers, intending to offer a welcoming return for longtime followers while introducing the property to new audiences.",
+          "The premiere arrives alongside mixed sentiment regarding the franchise. While the debut was surrounded by significant anticipation, some observers and viewers have pointed to franchise fatigue, viewing yet another adaptation of the original literary material as repetitive."
+        ]
+      },
+      "importance": {
+        "ru": "Старт масштабного перезапуска показывает попытку стриминговых сервисов использовать проверенную интеллектуальную собственность и ностальгию зрителей в условиях спада интереса к традиционному телевещанию.",
+        "en": "The rollout tests whether major streaming platforms can successfully revitalize blockbuster franchises through generational nostalgia at a time when conventional television ratings continue to slide."
+      },
+      "next": {
+        "ru": "Дальнейший выход серий сезона продемонстрирует, сможет ли шоу сохранить стартовые показатели аудитории на фоне критики и усталости зрителей от франшизы.",
+        "en": "The release of subsequent episodes will show whether the production maintains strong audience retention once holiday viewing patterns recede."
+      },
+      "telegramText": {
+        "ru": "HBO представил восьмисерийную телеадаптацию книги «Гарри Поттер и философский камень». В Великобритании премьеру в день Рождества посмотрели онлайн 2,7 млн зрителей, сообщает BBC News. Для сравнения, рождественское обращение монарха собрало не менее 5 млн зрителей на телеканалах. Проект опирается на ностальгию по 1990-м годам в надежде вернуть старых и привлечь новых фанатов, однако The New York Times отмечает, что часть аудитории уже испытывает усталость от франшизы.",
+        "en": "HBO premiered its new eight-episode adaptation of “Harry Potter and the Philosopher’s Stone” on Christmas Day. In the UK, 2.7 million fans streamed the premiere, according to BBC News, while the King’s Christmas message reached at least 5 million viewers across traditional channels. The New York Times reported that HBO is heavily targeting millennial nostalgia with 1990s period aesthetics, even as some audiences express fatigue over repeated franchise reboots."
+      },
+      "imageQuery": "Harry Potter book",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "HBO Premieres New Harry Potter TV Series Adaptation",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-26T14:37:34.000Z",
+      "updatedAt": "2026-12-26T14:37:34.000Z",
+      "collectedAt": "2026-12-26T18:03:11.101Z",
+      "sitePublishedAt": "2026-12-26T18:03:11.101Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-26T18:03:11.101Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Scholastic_Harry_Potter_Book_7_1st_ed._packing_box_side_1.JPG/1920px-Scholastic_Harry_Potter_Book_7_1st_ed._packing_box_side_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Scholastic Harry Potter Book 7 1st ed. packing box side 1",
+        "creator": "BrokenSphere",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scholastic_Harry_Potter_Book_7_1st_ed._packing_box_side_1.JPG",
+        "provider": "Wikimedia Commons",
+        "query": "Harry Potter book"
+      },
+      "imageSearchedAt": "2026-12-26T18:11:33.994Z"
+    },
     {
       "id": "agent-0e991118d03c461ff8fa",
       "category": "culture",
@@ -86,7 +323,8 @@
         "provider": "Wikimedia",
         "query": "Male Maldives"
       },
-      "imageSearchedAt": "2026-12-26T13:26:19.224Z"
+      "imageSearchedAt": "2026-12-26T13:26:19.224Z",
+      "archive": false
     },
     {
       "id": "agent-8d35f4da0716a088948c",
@@ -523,7 +761,7 @@
         "query": "Clint Eastwood"
       },
       "imageSearchedAt": "2026-12-24T06:16:58.896Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-65de2e2eca19eade5ed0",
@@ -5513,7 +5751,7 @@
     {
       "id": "feed-09e3d9a27d73a23a5e57",
       "title": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
-      "error": "Release page does not corroborate feed date"
+      "error": "Old entry not eligible for fresh automatic publication"
     },
     {
       "id": "feed-e4f1a17f4b4625337289",
