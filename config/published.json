@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-27T16:06:46.097745+00:00",
+  "builtAt": "2026-12-27T20:39:14.884654+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -501,7 +501,7 @@
         "query": "Donald Trump"
       },
       "imageSearchedAt": "2026-12-25T00:19:25.523Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-b687a5f010f8c9dd7001",
@@ -589,7 +589,7 @@
         "query": "doctor using computer"
       },
       "imageSearchedAt": "2026-12-25T00:23:55.706Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-7cc77f415a59978638dd",
