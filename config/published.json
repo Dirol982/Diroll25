@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-27T01:28:27.219423+00:00",
+  "builtAt": "2026-12-27T08:46:01.254347+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -673,7 +673,7 @@
         "query": "Rostov-on-Don street"
       },
       "imageSearchedAt": "2026-12-24T06:23:59.320Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-02bdb00ed893ed7a8d9c",
