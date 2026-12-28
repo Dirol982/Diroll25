@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-27T20:39:14.884654+00:00",
+  "builtAt": "2026-12-28T01:01:49.511518+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -413,7 +413,7 @@
         "query": "International Space Station"
       },
       "imageSearchedAt": "2026-12-25T00:19:35.434Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-b7f51a0ae53a44132149",
