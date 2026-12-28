@@ -1,8 +1,263 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-28T08:02:58.131255+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-28T19:01:42.223Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-836c40f3bdc8d1b1df6e",
+      "category": "economy",
+      "country": "RU",
+      "title": {
+        "ru": "В России введена уголовная ответственность за незаконный майнинг криптовалют",
+        "en": "Russia Introduces Criminal Penalties for Illegal Crypto Mining"
+      },
+      "body": {
+        "ru": "Президент России Владимир Путин подписал закон, устанавливающий уголовное наказание за нелегальную добычу цифровой валюты и незаконную работу операторов майнинговой инфраструктуры.",
+        "en": "Russian President Vladimir Putin has signed a law establishing criminal liability for unauthorized digital currency mining and illegal operations by mining infrastructure providers."
+      },
+      "content": {
+        "ru": [
+          "Президент РФ Владимир Путин подписал закон, предусматривающий уголовную ответственность за незаконный майнинг цифровой валюты, а также за неправомерную деятельность операторов соответствующей инфраструктуры, передает «Интерфакс».",
+          "Согласно нормам закона, к ответственности будут привлекать лиц, занимающихся добычей криптовалюты без включения в соответствующий реестр.",
+          "Как уточняет РБК, для нарушителей предусмотрены санкции в виде денежного штрафа, обязательных либо принудительных работ, а также лишения свободы на срок до пяти лет."
+        ],
+        "en": [
+          "Russian President Vladimir Putin has signed a law introducing criminal penalties for illegal cryptocurrency mining and the unauthorized activity of mining infrastructure operators, Interfax reported.",
+          "The newly enacted measures target operations carried out by entities and individuals who are not included in the relevant state register.",
+          "According to RBC, engaging in digital currency mining without official registration is punishable by fines, compulsory or forced labor, or imprisonment for up to five years."
+        ]
+      },
+      "importance": {
+        "ru": "Нововведение закрепляет жесткие меры ответственности за ведение майнинговой деятельности вне рамок правового поля, приравнивая добычу цифровых валют без регистрации к уголовным правонарушениям.",
+        "en": "The measure establishes severe legal consequences, including substantial prison sentences, for crypto miners and infrastructure operators working outside the authorized government registry."
+      },
+      "next": {
+        "ru": "Остается открытым вопрос правоприменительной практики и того, каким образом надзорные органы будут выявлять и документировать случаи работы незарегистрированных майнеров и операторов инфраструктуры.",
+        "en": "It remains to be seen how regulatory and law enforcement bodies will identify and prosecute unregistered miners and illicit infrastructure facilities in practice."
+      },
+      "telegramText": {
+        "ru": "Владимир Путин подписал закон об уголовной ответственности за незаконный майнинг криптовалют и нелегальную деятельность операторов профильной инфраструктуры. За добычу цифровой валюты без включения в специальный реестр нарушителям грозят штрафы, обязательные или принудительные работы, либо лишение свободы на срок до пяти лет.",
+        "en": "Russian President Vladimir Putin has signed a law establishing criminal liability for illegal cryptocurrency mining and unauthorized mining infrastructure operations. Anyone engaging in digital currency mining without being listed in the official register now faces penalties ranging from fines and compulsory or forced labor to up to five years in prison."
+      },
+      "imageQuery": "Moscow Kremlin",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Russian President Signs Law Introducing Criminal Penalties for Illegal Crypto Mining",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/society/28/12/2026/6b32a16d66cc72786d253590",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/society/28/12/2026/6b32a16d66cc72786d253590",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/russia/1139478",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T17:53:00.000Z",
+      "updatedAt": "2026-12-28T17:53:00.000Z",
+      "collectedAt": "2026-12-28T18:58:08.958Z",
+      "sitePublishedAt": "2026-12-28T18:58:08.958Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-28T18:58:08.958Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Moscow_Kremlin_and_Bolshoy_Kamenny_Bridge_late_evening_01.JPG",
+        "title": "Moscow Kremlin and Bolshoy Kamenny Bridge late evening 01",
+        "creator": "Andrey Korzun",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=41858845",
+        "provider": "Wikimedia",
+        "query": "Moscow Kremlin"
+      },
+      "imageSearchedAt": "2026-12-28T19:01:41.395Z"
+    },
+    {
+      "id": "agent-d40be522f271b78c418c",
+      "category": "economy",
+      "country": "TR",
+      "title": {
+        "ru": "«Росатом» начал физический пуск первого энергоблока АЭС «Аккую» в Турции",
+        "en": "Rosatom Begins Physical Launch of Akkuyu Nuclear Power Plant Unit 1"
+      },
+      "body": {
+        "ru": "Госкорпорация «Росатом» приступила к физическому пуску первого энергоблока на строящейся в Турции атомной электростанции «Аккую».",
+        "en": "Russian state nuclear corporation Rosatom has initiated the physical launch of Unit 1 at the Akkuyu Nuclear Power Plant under construction in Turkey."
+      },
+      "content": {
+        "ru": [
+          "О начале ключевого этапа на первом блоке станции сообщили российские издания со ссылкой на отраслевой портал «Атомная энергия 2.0».",
+          "Физический пуск означает переход реакторной установки от завершающих строительно-монтажных работ непосредственно к пусковым операциям.",
+          "Сооружение АЭС «Аккую» на территории Турции представляет собой один из крупнейших зарубежных строительных проектов российской атомной отрасли."
+        ],
+        "en": [
+          "The start of the physical launch at the first power unit was reported by Russian news outlets, citing the specialized portal Atomic Energy 2.0.",
+          "The physical launch phase marks the transition of the reactor facility from construction and installation to direct commissioning operations.",
+          "The Akkuyu plant is a major international project undertaken by Rosatom on the territory of Turkey."
+        ]
+      },
+      "importance": {
+        "ru": "Начало пусковых операций на первом энергоблоке знаменует важнейший рубеж в проекте АЭС «Аккую» и приближает станцию к этапу генерации электроэнергии.",
+        "en": "The start of physical startup procedures on Unit 1 represents a major milestone in the realization of Turkey's Akkuyu project, moving it closer to commercial power generation."
+      },
+      "next": {
+        "ru": "После выполнения программы физического пуска и необходимых проверок энергоблок перейдет к этапу энергетического пуска и дальнейшему вводу в строй.",
+        "en": "Following the completion of physical launch tests, the unit will be prepared for subsequent energy startup procedures and integration."
+      },
+      "telegramText": {
+        "ru": "«Росатом» начал физический пуск первого энергоблока АЭС «Аккую» в Турции. Об этом сообщают российские СМИ со ссылкой на профильный портал «Атомная энергия 2.0». Данный этап переводит объект в фазу непосредственных пусковых операций и является одним из важнейших шагов в реализации масштабного зарубежного проекта госкорпорации.",
+        "en": "Rosatom has begun the physical launch of Unit 1 at the Akkuyu Nuclear Power Plant in Turkey, according to reports citing industry portal Atomic Energy 2.0. The milestone signals the transition from construction to commissioning operations on the first power unit of the facility."
+      },
+      "imageQuery": "Akkuyu Nuclear Power Plant",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Rosatom Initiates Physical Launch of Akkuyu Nuclear Power Plant Unit 1 in Turkey",
+      "source": {
+        "name": "iXBT",
+        "url": "https://www.ixbt.com/news/2026/12/28/atomnaia-stroika-planetarnogo-masstaba-rosatom-nacal-pusk-aes-akkuiu.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "iXBT",
+          "url": "https://www.ixbt.com/news/2026/12/28/atomnaia-stroika-planetarnogo-masstaba-rosatom-nacal-pusk-aes-akkuiu.html",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b32995263f4a936331a6ecf",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T16:42:00.000Z",
+      "updatedAt": "2026-12-28T16:42:00.000Z",
+      "collectedAt": "2026-12-28T18:58:08.958Z",
+      "sitePublishedAt": "2026-12-28T18:58:08.958Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-28T18:58:08.958Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Akkuyu_Nuclear_Power_Plant.jpg/1920px-Akkuyu_Nuclear_Power_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Akkuyu Nuclear Power Plant",
+        "creator": "Rosatom Digital Press Office/АО «Аккую Нуклеар»",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akkuyu_Nuclear_Power_Plant.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Akkuyu Nuclear Power Plant"
+      },
+      "imageSearchedAt": "2026-12-28T19:01:17.483Z"
+    },
+    {
+      "id": "agent-5a66dd8cff3acf38d412",
+      "category": "economy",
+      "country": "CU",
+      "title": {
+        "ru": "США продлили запрет на полеты над Кубой из-за военной активности",
+        "en": "U.S. Extends Commercial Flight Ban Over Cuba Following Military Strikes"
+      },
+      "body": {
+        "ru": "Власти США продлили запрет на пролет коммерческих рейсов через воздушное пространство Кубы до вторника. Ограничения после американских ударов привели к сбоям в авиасообщении по всему Карибскому региону.",
+        "en": "U.S. authorities have extended a ban on commercial flights through Cuban airspace until Tuesday. The measure follows American strikes on the island and has disrupted flights throughout the Caribbean."
+      },
+      "content": {
+        "ru": [
+          "Американское профильное ведомство продлило запрет для коммерческих авиакомпаний США на использование воздушного пространства Кубы до вторника, сообщает The New York Times. В качестве причины регулятор указал риски для безопасности полетов, обусловленные «продолжающейся военной активностью».",
+          "Ограничения последовали за ударами США по Кубе, которые нарушили привычные маршруты перевозчиков во всем Карибском бассейне. По данным издания Skift, туристический поток на остров после этих событий полностью остановился.",
+          "Куба занимает ключевое географическое положение для авиации Карибского бассейна. Из-за блокировки транзитных коридоров с трудностями столкнулись даже те авиакомпании, которые не выполняют прямые рейсы в Гавану."
+        ],
+        "en": [
+          "The U.S. regulatory agency prolonged its restriction prohibiting American commercial aircraft from entering Cuban airspace until Tuesday, according to The New York Times. Officials pointed to safety risks \"associated with ongoing military activity\" as the justification for the extended ban.",
+          "The airspace restrictions follow U.S. military strikes on Cuba, which have disrupted flight schedules across the entire Caribbean region, Skift reported. The outlet noted that tourism travel to Cuba has collapsed following the strikes.",
+          "Despite the halt in tourism, Cuba remains an essential transit geography for aviation in the Caribbean. Consequently, the airspace shutdown affects regional carriers even if their routes do not include destinations such as Havana."
+        ]
+      },
+      "importance": {
+        "ru": "Куба служит важнейшим перекрестком для воздушных трасс в Карибском море. Блокировка ее неба вынуждает авиаперевозчиков менять региональную сетку полетов даже при отсутствии рейсов на сам остров.",
+        "en": "Cuba occupies a critical geographic position for air routes across the Caribbean, meaning airspace closures create widespread transit bottlenecks that affect regional flights regardless of their destination."
+      },
+      "next": {
+        "ru": "Текущий запрет на использование кубинского воздушного пространства коммерческими авиакомпаниями США действует до вторника; дальнейшее расписание полетов в регионе зависит от пересмотра оценок безопасности.",
+        "en": "The restriction on U.S. commercial carriers transiting Cuban airspace is scheduled to remain in effect through Tuesday, with regional airlines monitoring whether operations can resume safely."
+      },
+      "telegramText": {
+        "ru": "США продлили запрет на полеты американских коммерческих рейсов через воздушное пространство Кубы до вторника. Как сообщает The New York Times, причиной стали риски, связанные с военной активностью. Американские удары нарушили сообщение во всем Карибском бассейне и привели к коллапсу туризма на острове. Skift отмечает, что Куба является узловым пунктом для региональной авиации, поэтому ограничения затронули даже компании, не летающие в Гавану.",
+        "en": "The U.S. extended its ban on commercial flights transiting Cuban airspace until Tuesday, citing safety risks linked to ongoing military activity, The New York Times reports. The measure follows U.S. strikes on Cuba, which Skift reports have collapsed the island's tourism sector and disrupted regional aviation. Cuba remains central to Caribbean transit routes, meaning the restrictions are impacting airlines even if they do not operate flights to Havana."
+      },
+      "imageQuery": "commercial airliner in flight",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Aviation Disruptions and Flight Restrictions Spread Following US Strikes on Cuba",
+      "source": {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html",
+          "confirms": true
+        },
+        {
+          "publisher": "Skift",
+          "url": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T13:40:40.000Z",
+      "updatedAt": "2026-12-28T13:40:40.000Z",
+      "collectedAt": "2026-12-28T18:58:08.958Z",
+      "sitePublishedAt": "2026-12-28T18:58:08.958Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-28T18:58:08.958Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg/1920px-Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Stargazer and Pegasus F43 in flight over Atlantic (KSC-20161212-PH LAL01 0009)",
+        "creator": "NASA/Lori Losey",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_(KSC-20161212-PH_LAL01_0009).jpg",
+        "provider": "Wikimedia Commons",
+        "query": "commercial airliner in flight"
+      },
+      "imageSearchedAt": "2026-12-28T18:59:27.158Z"
+    },
     {
       "id": "agent-1032d98a723ce642b382",
       "category": "sport",
@@ -76,9 +331,19 @@
         "notes": "Reported by several outlets in their own feeds",
         "checkedAt": "2026-12-26T18:03:11.101Z"
       },
-      "imageSearchedAt": "2026-12-26T18:17:33.006Z",
-      "imageAttempts": 1,
-      "archive": false
+      "imageSearchedAt": "2026-12-28T19:01:41.803Z",
+      "imageAttempts": 2,
+      "archive": false,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Couturier_fedotov_10_17_%2854077093624%29.jpg/1920px-Couturier_fedotov_10_17_%2854077093624%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Couturier fedotov 10 17 (54077093624)",
+        "creator": "Jenn G from Seattle, WA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couturier_fedotov_10_17_(54077093624).jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Ivan Fedotov ice hockey"
+      }
     },
     {
       "id": "agent-f368a2382d2f38aa67b6",
@@ -153,9 +418,19 @@
         "notes": "Reported by several outlets in their own feeds",
         "checkedAt": "2026-12-26T18:03:11.101Z"
       },
-      "imageSearchedAt": "2026-12-26T18:17:33.147Z",
-      "imageAttempts": 1,
-      "archive": false
+      "imageSearchedAt": "2026-12-28T19:01:42.223Z",
+      "imageAttempts": 2,
+      "archive": false,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nepara_2022.jpg/1920px-Nepara_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Nepara 2022",
+        "creator": "sdvigov",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepara_2022.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Aleksandr Shoua"
+      }
     },
     {
       "id": "agent-38e8e2205fb0205e6f03",
@@ -327,7 +602,7 @@
         "query": "Male Maldives"
       },
       "imageSearchedAt": "2026-12-26T13:26:19.224Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-8d35f4da0716a088948c",
