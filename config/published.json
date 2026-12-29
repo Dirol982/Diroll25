@@ -1,8 +1,283 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-29T10:51:57.783117+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-29T18:53:34.865Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-a8defdf51689e3b99926",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Хакер похитил исходный код двух моделей искусственного интеллекта Gemini у Google",
+        "en": "Google Reports Code Stolen from Two Gemini AI Models in Holiday Cyberattack"
+      },
+      "body": {
+        "ru": "Корпорация Google заявила о кибератаке, в результате которой злоумышленник получил копии программного кода двух флагманских моделей искусственного интеллекта Gemini.",
+        "en": "Google announced that an attacker breached a testing environment and stole copies of code from two of its flagship Gemini artificial intelligence models."
+      },
+      "content": {
+        "ru": [
+          "Как сообщили в компании, инцидент произошел 24 и 25 декабря 2026 года. Злоумышленник проник в изолированную облачную тестовую среду, где размещались системы на базе искусственного интеллекта Gemini.",
+          "Для несанкционированного доступа хакер воспользовался уязвимостью, связанной с учетными данными сотрудника Google. В результате кибератаки были украдены копии программного кода двух широко доступных моделей — Gemini 4 Hydrogen и Gemini 4 Carbon.",
+          "По данным газеты The New York Times, это первый случай, когда крупный разработчик систем искусственного интеллекта официально подтвердил кражу собственного проприетарного кода внешним злоумышленником."
+        ],
+        "en": [
+          "According to the Alphabet-owned company, the intrusion occurred over the holiday period on December 24 and December 25, 2026. An unauthorized actor accessed an isolated cloud testing environment hosting the systems.",
+          "Google stated that the hacker leveraged an employee credential to access the environment and exfiltrate copies of code for two widely available models: Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "As noted by The New York Times, this marks the first time a major artificial intelligence developer has officially confirmed the theft of its proprietary code by an outsider."
+        ]
+      },
+      "importance": {
+        "ru": "Инцидент стал первым публично подтвержденным фактом хищения закрытого исходного кода передовых языковых моделей у технологического гиганта.",
+        "en": "The breach marks the first public confirmation by a leading artificial intelligence company that external hackers have successfully stolen proprietary model code."
+      },
+      "next": {
+        "ru": "Компании предстоит оценить последствия инцидента безопасности и определить, каким образом украденные копии кода могут быть использованы третьими лицами.",
+        "en": "It remains to be seen what steps Google and industry regulators will take in response to the credential compromise and the unauthorized possession of the proprietary model code."
+      },
+      "telegramText": {
+        "ru": "Google подтвердила факт кибератаки, приведшей к краже программного кода двух моделей искусственного интеллекта линейки Gemini. \n\nВзлом произошел 24 и 25 декабря 2026 года. Злоумышленник использовал учетные данные сотрудника, чтобы проникнуть в облачную тестовую среду и скопировать код систем Gemini 4 Hydrogen и Gemini 4 Carbon. \n\nПо оценке The New York Times, это первый случай, когда ведущий разработчик в сфере ИИ официально признал утечку закрытого программного кода в результате действий постороннего хакера.",
+        "en": "Google has announced that a hacker stole copies of code behind two of its Gemini AI models during a cyberattack on Christmas Eve and Christmas Day 2026.\n\nThe intruder used an employee credential to breach an isolated cloud testing environment, targeting Gemini 4 Hydrogen and Gemini 4 Carbon. \n\nAccording to The New York Times, this is the first time a major AI developer has publicly confirmed that an outsider stole its proprietary code."
+      },
+      "imageQuery": "Google headquarters building",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Cyberattackers Steal Code from Google's Gemini AI Models",
+      "source": {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+          "confirms": true
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "confirms": true
+        },
+        {
+          "publisher": "3DNews",
+          "url": "https://3dnews.ru/1153238/haker-pohitil-u-google-kod-flagmanskih-iimodeley-gemini-4-hydrogen-i-gemini-4-carbon",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/digital/1139657",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T16:02:00.000Z",
+      "updatedAt": "2026-12-29T16:02:00.000Z",
+      "collectedAt": "2026-12-29T18:48:17.462Z",
+      "sitePublishedAt": "2026-12-29T18:48:17.462Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 4,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-29T18:48:17.462Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Google_Headquarters_in_Ireland_Building_Sign.jpg",
+        "title": "Google Headquarters in Ireland Building Sign",
+        "creator": "Outreach Pete",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=79798162",
+        "provider": "Wikimedia",
+        "query": "Google headquarters building"
+      },
+      "imageSearchedAt": "2026-12-29T18:52:44.630Z"
+    },
+    {
+      "id": "agent-79aa85d72d762e38df18",
+      "category": "economy",
+      "country": "CU",
+      "title": {
+        "ru": "Удары США по Кубе вызвали сбои в авиасообщении, угрозу судоходству и созыв Совбеза ООН",
+        "en": "US Strikes on Cuba Disrupt Flights and Threaten Shipping Routes as UN Debates Escalation"
+      },
+      "body": {
+        "ru": "Американские удары по Кубе привели к отмене авиарейсов, рискам удорожания морских поставок энергоносителей и экстренному заседанию Совета Безопасности ООН.",
+        "en": "Recent US military strikes on Cuba have grounded commercial passenger flights, created risks for key energy shipping corridors, and triggered a heated emergency meeting of the UN Security Council."
+      },
+      "content": {
+        "ru": [
+          "Во вторник Совет Безопасности ООН провел экстренное заседание в связи с ударами США по Кубе. Постоянный представитель США Майкл Уолтц заявил, что Вашингтон неоднократно предупреждал кубинское руководство о недопустимости разработки наступательных ракетных систем и дронов. Постпред Кубы Эрнесто Соберон Гусман в ответ сообщил, что кубинские вооруженные силы находятся в полной боевой готовности для защиты страны. Представители Великобритании, Франции, Дании и Греции призвали к мирному диалогу, а генеральный секретарь ООН Антониу Гутерриш подчеркнул необходимость остановить дальнейшую эскалацию.",
+          "Дипломатические представители России и Китая осудили американскую военную акцию. Постпред РФ Василий Небензя заявил, что Вашингтон прибег к силе после провала попыток экономического давления, а постпред КНР Фу Цун указал на дестабилизацию обстановки действиями США против Венесуэлы, Ирана и Кубы в 2026 году. В то же время кубинский лидер Мигель Диас-Канель в телефонном разговоре выразил благодарность президенту России Владимиру Путину за оказанную поддержку.",
+          "Военная операция незамедлительно сказалась на транспортном сообщении. После введения запрета со стороны Федерального управления гражданской авиации США (FAA) авиакомпания American Airlines, на которую приходится наибольший объем пассажироперевозок между США и островом, заморозила рейсы на Кубу как минимум до 2 января.",
+          "Кроме того, события вокруг Кубы создают угрозу для морской логистики. По оценкам аналитиков, о которых сообщает The New York Times, рост напряженности в кубинских водах, где проходит существенная доля американских поставок нефти и газа, способен привести к удорожанию фрахта и страхования судов. Отдельное внимание привлек финансовый аспект: по информации NPR, незадолго до ударов на платформе Polymarket были открыты новые счета, сделавшие точные ставки на атаку и выведшие прибыль, что вызвало подозрения в инсайдерской торговле."
+        ],
+        "en": [
+          "The UN Security Council convened an emergency meeting on Tuesday to address the US strikes on Cuba. US Permanent Representative Michael Waltz told the council that Washington had repeatedly warned Cuban officials against developing offensive missile and drone capabilities. In response, Cuban Ambassador Ernesto Soberon Guzman declared that the nation's armed forces are in full combat readiness to defend the country. Envoys from Britain, France, Denmark, and Greece urged a peaceful resolution, while UN Secretary-General Antonio Guterres stressed the immediate need to prevent the situation from worsening.",
+          "Representatives from Russia and China voiced sharp opposition to Washington's actions. Russian envoy Vasily Nebenzya argued that the US turned to military force after failing to achieve regime change through economic pressure, while China's Fu Cong criticized US military interventions in 2026 involving Venezuela, Iran, and Cuba. Cuban President Miguel Diaz-Canel also spoke by phone with Russian President Vladimir Putin, expressing gratitude for Moscow's support.",
+          "The military action prompted immediate operational fallout for commercial aviation. Following a flight ban imposed by the Federal Aviation Administration (FAA), American Airlines, which operates more flights between the US and Cuba than any other US airline, paused all services to the island until at least Jan. 2.",
+          "The conflict also poses economic risks for maritime trade. Analysts cited by The New York Times noted that escalating tensions in the waterways surrounding Cuba, which carry a significant portion of US oil and gas shipments, could push up freight and maritime insurance costs. Meanwhile, NPR reported that bets placed on the prediction market platform Polymarket just hours before the strikes by newly created accounts have drawn scrutiny over potential insider trading."
+        ]
+      },
+      "importance": {
+        "ru": "Обострение конфликта непосредственно угрожает ключевым морским маршрутам экспорта американских энергоносителей и парализует пассажирские перевозки между двумя государствами.",
+        "en": "The military escalation threatens crucial maritime export corridors for American oil and gas and immediately halts primary commercial air links between the United States and Cuba."
+      },
+      "next": {
+        "ru": "Авиасообщение American Airlines приостановлено по меньшей мере до 2 января, а дипломатические дискуссии в ООН пока не привели к началу прямых переговоров между Вашингтоном и Гаваной.",
+        "en": "American Airlines flights remain suspended through at least Jan. 2, while the UN Security Council remains deeply divided over how to defuse the standoff."
+      },
+      "telegramText": {
+        "ru": "Удары США по Кубе привели к экстренному заседанию Совбеза ООН и перебоям в транспорте. В ООН Вашингтон заявил об угрозе кубинских ракет и дронов, а Гавана объявила о полной боеготовности армии. Представители Британии, Франции и генсек ООН призвали стороны к миру.\n\nПосле запрета FAA авиакомпания American Airlines отменила рейсы на Кубу минимум до 2 января. По данным The New York Times, напряженность вокруг острова создает риски роста страховых и фрахтовых ставок на морские перевозки нефти и газа США. Кроме того, NPR сообщает о подозрениях в инсайдерской торговле из-за ставок на удар на платформе Polymarket.",
+        "en": "US strikes on Cuba have triggered an emergency UN Security Council session and disrupted regional transport. Washington cited Cuban drone and missile programs, while Havana placed its military on full combat alert. European envoys and the UN Secretary-General called for peaceful resolution.\n\nFollowing an FAA ban, American Airlines halted flights to Cuba until at least Jan. 2. Analysts told The New York Times that tensions in nearby waters could lift freight and insurance costs for US oil and gas shipments. Meanwhile, NPR reported suspicious Polymarket bets placed shortly before the strikes."
+      },
+      "imageQuery": "United Nations Security Council",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "International Tensions and Travel Disruptions Escalate Following US Strikes on Cuba",
+      "source": {
+        "name": "Интерфакс",
+        "url": "https://www.interfax.ru/world/1139656",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/world/1139656",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+          "confirms": true
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "confirms": true
+        },
+        {
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "updatedAt": "2026-12-29T10:00:00.000Z",
+      "collectedAt": "2026-12-29T18:48:17.462Z",
+      "sitePublishedAt": "2026-12-29T18:48:17.462Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 4,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-29T18:48:17.462Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/United_Nations_Security_Council.jpg/1920px-United_Nations_Security_Council.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "United Nations Security Council",
+        "creator": "Patrick Gruban",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "United Nations Security Council"
+      },
+      "imageSearchedAt": "2026-12-29T18:53:07.942Z"
+    },
+    {
+      "id": "agent-5bbedd7247b96f14705f",
+      "category": "culture",
+      "country": null,
+      "title": {
+        "ru": "Сериал по «Гарри Поттеру» установил рекорд просмотров на телеканале HBO",
+        "en": "Harry Potter Series Breaks HBO Viewership Record With 46.8 Million Viewers"
+      },
+      "body": {
+        "ru": "Премьера сериала о Гарри Поттере привлекла 46,8 млн зрителей по всему миру, установив исторический рекорд телеканала HBO.",
+        "en": "The premiere of the Harry Potter television series drew 46.8 million viewers globally, setting a new all-time record for HBO."
+      },
+      "content": {
+        "ru": [
+          "По данным компании Skydance, стартовый этап показа сериала охватил мировую аудиторию в 46,8 млн человек. Шоу превзошло предыдущий рекорд канала почти на 20 млн зрителей. До этого лидером HBO являлся спин-офф «Игры престолов» — сериал «Дом дракона».",
+          "Как сообщает Bloomberg, рекордная отметка была зафиксирована во время рождественских праздников при демонстрации премьерного эпизода по мотивам книги «Гарри Поттер и философский камень»."
+        ],
+        "en": [
+          "According to Skydance, the new series reached a worldwide audience of 46.8 million viewers. The figure broke HBO's previous viewership record by nearly 20 million viewers, eclipsing the milestone formerly held by the Game of Thrones spin-off House of the Dragon.",
+          "Bloomberg reported that the record performance was achieved over the Christmas holiday period during the release of the debut episode adapting Harry Potter and the Philosopher's Stone."
+        ]
+      },
+      "importance": {
+        "ru": "Стартовые показатели закрепили за проектом статус самого масштабного дебюта в истории HBO, значительно опередив показатели ведущих франшиз телесети прошлых лет.",
+        "en": "The milestone establishes the adaptation as the most-watched debut in HBO history, vastly outperforming previous flagship releases from the network."
+      },
+      "next": {
+        "ru": "Показатели дальнейшей зрительской динамики станут известны по мере выхода следующих эпизодов сериала.",
+        "en": "Audience tracking for subsequent episodes will show whether the production maintains this level of global viewership."
+      },
+      "telegramText": {
+        "ru": "Сериал по «Гарри Поттеру» установил исторический рекорд HBO. Стартовый эпизод адаптации «Гарри Поттер и философский камень» в период рождественских праздников посмотрели 46,8 млн человек по всему миру, сообщает Bloomberg. По информации Skydance, премьера превзошла предыдущий рекорд телеканала, удерживавшийся сериалом «Дом дракона», почти на 20 млн зрителей.",
+        "en": "The Harry Potter television series has set an all-time viewership record for HBO. According to Skydance, the show reached 46.8 million global viewers, surpassing the network's previous record held by House of the Dragon by nearly 20 million. Bloomberg reported that the milestone was recorded over the Christmas holidays with the debut episode of Harry Potter and the Philosopher's Stone."
+      },
+      "imageQuery": "HBO headquarters building",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Harry Potter Series Sets Global Streaming Viewership Records",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9226104",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T05:55:47.000Z",
+      "updatedAt": "2026-12-29T05:55:47.000Z",
+      "collectedAt": "2026-12-29T18:48:17.462Z",
+      "sitePublishedAt": "2026-12-29T18:48:17.462Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-29T18:48:17.462Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/HBOS_building_and_Coliseum_-_geograph.org.uk_-_24554.jpg",
+        "title": "HBOS building and Coliseum - geograph.org.uk - 24554",
+        "creator": "Mark Anderson",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=9124941",
+        "provider": "Wikimedia",
+        "query": "HBO headquarters building"
+      },
+      "imageSearchedAt": "2026-12-29T18:53:34.865Z"
+    },
     {
       "id": "agent-836c40f3bdc8d1b1df6e",
       "category": "economy",
@@ -336,7 +611,7 @@
       },
       "imageSearchedAt": "2026-12-28T19:01:41.803Z",
       "imageAttempts": 2,
-      "archive": false,
+      "archive": true,
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Couturier_fedotov_10_17_%2854077093624%29.jpg/1920px-Couturier_fedotov_10_17_%2854077093624%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "title": "Couturier fedotov 10 17 (54077093624)",
@@ -423,7 +698,7 @@
       },
       "imageSearchedAt": "2026-12-28T19:01:42.223Z",
       "imageAttempts": 2,
-      "archive": false,
+      "archive": true,
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nepara_2022.jpg/1920px-Nepara_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "title": "Nepara 2022",
@@ -519,7 +794,7 @@
         "query": "Harry Potter book"
       },
       "imageSearchedAt": "2026-12-26T18:11:33.994Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-0e991118d03c461ff8fa",
