@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-28T19:01:42.223Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-29T02:23:08.500489+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-836c40f3bdc8d1b1df6e",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia",
         "query": "Moscow Kremlin"
       },
-      "imageSearchedAt": "2026-12-28T19:01:41.395Z"
+      "imageSearchedAt": "2026-12-28T19:01:41.395Z",
+      "archive": false
     },
     {
       "id": "agent-d40be522f271b78c418c",
@@ -171,7 +172,8 @@
         "provider": "Wikimedia Commons",
         "query": "Akkuyu Nuclear Power Plant"
       },
-      "imageSearchedAt": "2026-12-28T19:01:17.483Z"
+      "imageSearchedAt": "2026-12-28T19:01:17.483Z",
+      "archive": false
     },
     {
       "id": "agent-5a66dd8cff3acf38d412",
@@ -256,7 +258,8 @@
         "provider": "Wikimedia Commons",
         "query": "commercial airliner in flight"
       },
-      "imageSearchedAt": "2026-12-28T18:59:27.158Z"
+      "imageSearchedAt": "2026-12-28T18:59:27.158Z",
+      "archive": false
     },
     {
       "id": "agent-1032d98a723ce642b382",
