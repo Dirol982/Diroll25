@@ -1,6 +1,273 @@
 [
   {
     "mode": "feeds",
+    "startedAt": "2026-12-30T00:34:55.378Z",
+    "published": [
+      {
+        "id": "agent-1e753c59111cefed5683",
+        "title": "Meta AI Chief Predicts Technology Will Replace Humans in Leaked Audio",
+        "outlets": [
+          "theverge.com",
+          "nytimes.com",
+          "rbc.ru"
+        ]
+      },
+      {
+        "id": "agent-ce64479b15388b2d014b",
+        "title": "Astronauts Complete Third Spacewalk to Restore ISS Cooling System",
+        "outlets": [
+          "theguardian.com",
+          "npr.org"
+        ]
+      },
+      {
+        "id": "agent-3a5a72f02597f09bd764",
+        "title": "Two US Air National Guard F-16 Fighter Jets Collide at Tucson Airport",
+        "outlets": [
+          "rbc.ru",
+          "interfax.ru"
+        ]
+      }
+    ],
+    "held": [],
+    "rejected": [],
+    "errors": [],
+    "usage": {
+      "input_tokens": 9127,
+      "output_tokens": 5188
+    },
+    "feeds": [
+      {
+        "feed": "BBC News / technology",
+        "ok": true,
+        "items": 21
+      },
+      {
+        "feed": "The Guardian / technology",
+        "ok": true,
+        "items": 36
+      },
+      {
+        "feed": "The New York Times / technology",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "Ars Technica / technology",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "The Verge / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "NPR / technology",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Хабр / technology",
+        "ok": true,
+        "items": 40
+      },
+      {
+        "feed": "3DNews / technology",
+        "ok": true,
+        "items": 61
+      },
+      {
+        "feed": "iXBT / technology",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "BBC News / science",
+        "ok": true,
+        "items": 41
+      },
+      {
+        "feed": "The Guardian / science",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / science",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "NPR / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "ScienceDaily / science",
+        "ok": true,
+        "items": 60
+      },
+      {
+        "feed": "N + 1 / science",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Naked Science / science",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "BBC News / economy",
+        "ok": true,
+        "items": 50
+      },
+      {
+        "feed": "The Guardian / economy",
+        "ok": true,
+        "items": 19
+      },
+      {
+        "feed": "The New York Times / economy",
+        "ok": true,
+        "items": 47
+      },
+      {
+        "feed": "NPR / economy",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "CNBC / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Коммерсантъ / economy",
+        "ok": true,
+        "items": 23
+      },
+      {
+        "feed": "РБК / economy",
+        "ok": true,
+        "items": 30
+      },
+      {
+        "feed": "Интерфакс / economy",
+        "ok": true,
+        "items": 25
+      },
+      {
+        "feed": "BBC News / culture",
+        "ok": true,
+        "items": 19
+      },
+      {
+        "feed": "The Guardian / culture",
+        "ok": true,
+        "items": 26
+      },
+      {
+        "feed": "The New York Times / culture",
+        "ok": true,
+        "items": 62
+      },
+      {
+        "feed": "NPR / culture",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Коммерсантъ / culture",
+        "ok": true,
+        "items": 9
+      },
+      {
+        "feed": "BBC Sport / sport",
+        "ok": true,
+        "items": 74
+      },
+      {
+        "feed": "The Guardian / sport",
+        "ok": true,
+        "items": 28
+      },
+      {
+        "feed": "The New York Times / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "ESPN / sport",
+        "ok": true,
+        "items": 0
+      },
+      {
+        "feed": "Чемпионат / sport",
+        "ok": true,
+        "items": 31
+      },
+      {
+        "feed": "Sports.ru / sport",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Спорт-Экспресс / sport",
+        "ok": true,
+        "items": 427
+      },
+      {
+        "feed": "The Guardian / travel",
+        "ok": true,
+        "items": 35
+      },
+      {
+        "feed": "The New York Times / travel",
+        "ok": true,
+        "items": 20
+      },
+      {
+        "feed": "Skift / travel",
+        "ok": true,
+        "items": 10
+      },
+      {
+        "feed": "Лента.ру / travel",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "РИА Новости / travel",
+        "ok": false,
+        "error": "HTTP 404"
+      },
+      {
+        "feed": "Лента.ру / culture",
+        "ok": true,
+        "items": 198
+      },
+      {
+        "feed": "Лента.ру / economy",
+        "ok": true,
+        "items": 200
+      },
+      {
+        "feed": "Лента.ру / science",
+        "ok": true,
+        "items": 200
+      }
+    ],
+    "candidates": 216,
+    "finishedAt": "2026-12-30T00:41:08.943Z",
+    "imagesBackfilled": 0,
+    "status": "ok",
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "skippedModels": []
+  },
+  {
+    "mode": "feeds",
     "startedAt": "2026-12-29T18:48:17.462Z",
     "published": [
       {
@@ -7592,257 +7859,6 @@
     ],
     "candidates": 238,
     "finishedAt": "2026-11-05T18:43:56.524Z",
-    "imagesBackfilled": 0,
-    "status": "failed",
-    "provider": "gemini",
-    "model": "gemini-3.8-flash",
-    "skippedModels": [],
-    "diagnostics": {
-      "modelErrors": {
-        "gemini-3.8-flash": "Gemini 503 (gemini-3.8-flash): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-      }
-    }
-  },
-  {
-    "mode": "feeds",
-    "startedAt": "2026-11-04T06:11:49.577Z",
-    "published": [],
-    "held": [],
-    "rejected": [],
-    "errors": [
-      {
-        "stage": "cluster",
-        "error": "Gemini 503 (gemini-3.8-flash): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-      }
-    ],
-    "usage": {
-      "input_tokens": 0,
-      "output_tokens": 0
-    },
-    "feeds": [
-      {
-        "feed": "BBC News / technology",
-        "ok": true,
-        "items": 21
-      },
-      {
-        "feed": "The Guardian / technology",
-        "ok": true,
-        "items": 36
-      },
-      {
-        "feed": "The New York Times / technology",
-        "ok": true,
-        "items": 30
-      },
-      {
-        "feed": "Ars Technica / technology",
-        "ok": true,
-        "items": 20
-      },
-      {
-        "feed": "The Verge / technology",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "NPR / technology",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "Хабр / technology",
-        "ok": true,
-        "items": 40
-      },
-      {
-        "feed": "3DNews / technology",
-        "ok": true,
-        "items": 64
-      },
-      {
-        "feed": "iXBT / technology",
-        "ok": true,
-        "items": 50
-      },
-      {
-        "feed": "BBC News / science",
-        "ok": true,
-        "items": 40
-      },
-      {
-        "feed": "The Guardian / science",
-        "ok": true,
-        "items": 28
-      },
-      {
-        "feed": "The New York Times / science",
-        "ok": true,
-        "items": 32
-      },
-      {
-        "feed": "NPR / science",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "ScienceDaily / science",
-        "ok": true,
-        "items": 60
-      },
-      {
-        "feed": "N + 1 / science",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "Naked Science / science",
-        "ok": true,
-        "items": 20
-      },
-      {
-        "feed": "BBC News / economy",
-        "ok": true,
-        "items": 44
-      },
-      {
-        "feed": "The Guardian / economy",
-        "ok": true,
-        "items": 20
-      },
-      {
-        "feed": "The New York Times / economy",
-        "ok": true,
-        "items": 50
-      },
-      {
-        "feed": "NPR / economy",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "CNBC / economy",
-        "ok": true,
-        "items": 30
-      },
-      {
-        "feed": "Коммерсантъ / economy",
-        "ok": true,
-        "items": 12
-      },
-      {
-        "feed": "РБК / economy",
-        "ok": true,
-        "items": 30
-      },
-      {
-        "feed": "Интерфакс / economy",
-        "ok": true,
-        "items": 25
-      },
-      {
-        "feed": "BBC News / culture",
-        "ok": true,
-        "items": 35
-      },
-      {
-        "feed": "The Guardian / culture",
-        "ok": true,
-        "items": 26
-      },
-      {
-        "feed": "The New York Times / culture",
-        "ok": true,
-        "items": 61
-      },
-      {
-        "feed": "NPR / culture",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "Коммерсантъ / culture",
-        "ok": true,
-        "items": 8
-      },
-      {
-        "feed": "BBC Sport / sport",
-        "ok": true,
-        "items": 69
-      },
-      {
-        "feed": "The Guardian / sport",
-        "ok": true,
-        "items": 26
-      },
-      {
-        "feed": "The New York Times / sport",
-        "ok": true,
-        "items": 0
-      },
-      {
-        "feed": "ESPN / sport",
-        "ok": true,
-        "items": 0
-      },
-      {
-        "feed": "Чемпионат / sport",
-        "ok": true,
-        "items": 31
-      },
-      {
-        "feed": "Sports.ru / sport",
-        "ok": true,
-        "items": 20
-      },
-      {
-        "feed": "Спорт-Экспресс / sport",
-        "ok": true,
-        "items": 602
-      },
-      {
-        "feed": "The Guardian / travel",
-        "ok": true,
-        "items": 35
-      },
-      {
-        "feed": "The New York Times / travel",
-        "ok": true,
-        "items": 20
-      },
-      {
-        "feed": "Skift / travel",
-        "ok": true,
-        "items": 10
-      },
-      {
-        "feed": "Лента.ру / travel",
-        "ok": true,
-        "items": 200
-      },
-      {
-        "feed": "РИА Новости / travel",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "feed": "Лента.ру / culture",
-        "ok": true,
-        "items": 200
-      },
-      {
-        "feed": "Лента.ру / economy",
-        "ok": true,
-        "items": 200
-      },
-      {
-        "feed": "Лента.ру / science",
-        "ok": true,
-        "items": 200
-      }
-    ],
-    "candidates": 230,
-    "finishedAt": "2026-11-04T06:12:49.027Z",
     "imagesBackfilled": 0,
     "status": "failed",
     "provider": "gemini",

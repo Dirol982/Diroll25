@@ -1,8 +1,268 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-29T18:53:34.865Z",
+  "builtAt": "2026-12-30T00:41:08.938Z",
   "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-3a5a72f02597f09bd764",
+      "category": "economy",
+      "country": "US",
+      "title": {
+        "ru": "В аэропорту Тусона столкнулись и загорелись два истребителя F-16 Нацгвардии США",
+        "en": "Two US Air National Guard F-16 Fighter Jets Collide at Tucson Airport"
+      },
+      "body": {
+        "ru": "В международном аэропорту города Тусон в штате Аризона произошло столкновение двух истребителей F-16 Национальной гвардии США.",
+        "en": "Two U.S. Air National Guard F-16 fighter jets collided and caught fire at Tucson International Airport in Arizona."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает РБК, два боевых самолета F-16 ВВС Национальной гвардии США столкнулись в процессе руления на территории международного аэропорта Тусона.",
+          "По информации телеканала Fox News, которую приводит «Интерфакс», инцидент случился на взлетно-посадочной полосе, после чего истребители загорелись.",
+          "Оба воздушных судна находились в ведении Национальной гвардии США."
+        ],
+        "en": [
+          "According to RBC, two Air National Guard F-16 aircraft collided while taxiing at Tucson International Airport in Arizona.",
+          "Fox News, cited by Interfax, reported that the collision took place directly on the runway and resulted in a fire involving the aircraft.",
+          "Both fighter jets belong to the U.S. Air National Guard."
+        ]
+      },
+      "importance": {
+        "ru": "Авиационные происшествия с участием военной техники на территории совместных или гражданских аэродромов создают прямые риски для инфраструктуры и работы воздушной гавани.",
+        "en": "Ground collisions involving military aircraft at shared-use airports pose serious logistical and safety risks to ground operations and airport infrastructure."
+      },
+      "next": {
+        "ru": "Официальным службам предстоит выяснить обстоятельства и причины столкновения бортов на взлетно-посадочной полосе.",
+        "en": "Authorities are expected to assess the cause of the runway collision and evaluate the extent of the damage to the aircraft."
+      },
+      "telegramText": {
+        "ru": "Два истребителя F-16 Национальной гвардии США столкнулись в международном аэропорту города Тусон в штате Аризона.\n\nПо данным СМИ, авария случилась во время руления на взлетно-посадочной полосе. Сообщается, что после столкновения истребители загорелись. Детали инцидента устанавливаются.",
+        "en": "Two U.S. Air National Guard F-16 fighter jets collided and caught fire at Tucson International Airport in Arizona. Media reports indicate that the incident occurred on the runway during taxiing operations. Further details regarding the incident remain to be disclosed."
+      },
+      "imageQuery": "F-16 fighter jet",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Two F-16 Fighter Jets Collide and Catch Fire at Tucson Airport in Arizona",
+      "source": {
+        "name": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b3435bbb4fdd831c4ae1225",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b3435bbb4fdd831c4ae1225",
+          "confirms": true
+        },
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.interfax.ru/world/1139693",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T23:05:00.000Z",
+      "updatedAt": "2026-12-29T23:05:00.000Z",
+      "collectedAt": "2026-12-30T00:34:55.378Z",
+      "sitePublishedAt": "2026-12-30T00:34:55.378Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-30T00:34:55.378Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Taiwan_F-16_Debate_-_Flickr_-_Al_Jazeera_English_%283%29.jpg",
+        "title": "Taiwan F-16 Debate - Flickr - Al Jazeera English (3)",
+        "creator": "Al Jazeera English",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=17455083",
+        "provider": "Wikimedia",
+        "query": "F-16 fighter jet"
+      },
+      "imageSearchedAt": "2026-12-30T00:41:08.937Z"
+    },
+    {
+      "id": "agent-1e753c59111cefed5683",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "Руководитель ИИ-направления Meta предсказал вытеснение людей искусственным интеллектом",
+        "en": "Meta AI Chief Predicts Technology Will Replace Humans in Leaked Audio"
+      },
+      "body": {
+        "ru": "Глава направления искусственного интеллекта корпорации Meta Александр Ванг заявил на закрытой встрече, что разрабатываемые технологии превзойдут человеческие возможности и заменят людей.",
+        "en": "Alexandr Wang, the 29-year-old head of artificial intelligence at Meta, told startup founders that AI will surpass human capabilities and eliminate the need for human labor."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает газета The New York Times со ссылкой на оказавшуюся в ее распоряжении аудиозапись, 29-летний топ-менеджер Meta Александр Ванг выступил перед основателями стартапов на закрытом мероприятии. В своей речи он использовал резкие и оскорбительные выражения в адрес человечества, заявив, что искусственный интеллект, создаваемый его компанией и конкурентами, неизбежно превзойдет людей.",
+          "По данным The Verge, Ванг охарактеризовал людей как «глупых» и неполноценных по сравнению с будущими системами. Он спрогнозировал наступление эпохи, в которой людям больше не придется работать, поскольку технологии полностью вытеснят человеческий труд.",
+          "Как отмечает РБК, руководитель подразделения Meta также подчеркнул, что алгоритмы научатся создавать бизнес и зарабатывать деньги значительно эффективнее человека. Ванг добавил, что в ближайшие годы бурное развитие искусственного интеллекта сделает таких предпринимателей, как он сам, попросту ненужными."
+        ],
+        "en": [
+          "Alexandr Wang, the 29-year-old AI chief at Meta, made derogatory remarks about humans during a private gathering of startup founders earlier this year, according to an audio recording obtained by The New York Times. Wang asserted that artificial intelligence under development at Meta and rival firms would inevitably outpace human performance.",
+          "According to The Verge, Wang used disparaging language to describe human intellect and projected a future society where people no longer work because AI systems will supplant them entirely.",
+          "Russian outlet RBC noted that Wang also told attendees that artificial intelligence will surpass humans at building businesses and generating revenue. The executive stated that technological advances in the coming years will render entrepreneurs like himself obsolete."
+        ]
+      },
+      "importance": {
+        "ru": "Высказывания одного из ключевых руководителей Meta демонстрируют радикальные взгляды лидеров технологической индустрии на будущее занятости и неизбежность полной автоматизации предпринимательской деятельности.",
+        "en": "The remarks from a top executive at Meta underscore the extreme expectations held by some tech leaders regarding the speed of automation and the eventual obsolescence of human-led enterprise."
+      },
+      "next": {
+        "ru": "Официальных комментариев относительно обнародованной аудиозаписи и реакции руководства корпорации Meta на заявления Ванга в материалах изданий на текущий момент не приводится.",
+        "en": "The published reports do not include formal responses from Meta or Alexandr Wang regarding the leaked recording and its fallout."
+      },
+      "telegramText": {
+        "ru": "Глава ИИ-направления Meta Александр Ванг заявил на закрытой встрече с основателями стартапов, что искусственный интеллект неизбежно вытеснит людей. Как сообщает The New York Times со ссылкой на попавшую к журналистам аудиозапись, 29-летний топ-менеджер назвал человечество неполноценным и предсказал мир, где людям не придется работать. По данным РБК, Ванг также отметил, что алгоритмы будут лучше людей строить бизнес и зарабатывать деньги, из-за чего предприниматели в ближайшие годы станут не нужны.",
+        "en": "Alexandr Wang, the 29-year-old AI chief at Meta, told startup founders that artificial intelligence will inevitably replace humans, according to a recording obtained by The New York Times. Speaking at a private event, Wang used derogatory language to describe human intelligence and predicted a post-AI world where people do not work. According to reports by The Verge and RBC, Wang also stated that AI will outperform humans at launching businesses and making money, rendering entrepreneurs obsolete in the coming years."
+      },
+      "imageQuery": "Alexandr Wang",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Meta's AI Chief Faces Backlash Over Derogatory Remarks About Humans and AI Future",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "confirms": true
+        },
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/technology_and_media/30/12/2026/6b342ea02148a4ecfc3c04a6",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T22:05:56.000Z",
+      "updatedAt": "2026-12-29T22:05:56.000Z",
+      "collectedAt": "2026-12-30T00:34:55.378Z",
+      "sitePublishedAt": "2026-12-30T00:34:55.378Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-30T00:34:55.378Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Nick_Fajt%2C_Roham_Gharegozlou%2C_Amjad_Masad%2C_Alexandr_Wang%2C_Alicia_Boler_Davis%2C_Anne_Dwane_-_The_Grove_2022.jpg",
+        "title": "Nick Fajt, Roham Gharegozlou, Amjad Masad, Alexandr Wang, Alicia Boler Davis, Anne Dwane - The Grove 2022",
+        "creator": "Village Global",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=168721169",
+        "provider": "Wikimedia",
+        "query": "Alexandr Wang"
+      },
+      "imageSearchedAt": "2026-12-30T00:39:26.332Z"
+    },
+    {
+      "id": "agent-ce64479b15388b2d014b",
+      "category": "science",
+      "country": null,
+      "title": {
+        "ru": "Астронавты завершили третий выход в открытый космос для ремонта системы охлаждения МКС",
+        "en": "Astronauts Complete Third Spacewalk to Restore ISS Cooling System"
+      },
+      "body": {
+        "ru": "Астронавт NASA Анил Менон и астронавт Канадского космического агентства Джошуа Кутрик успешно завершили работы в открытом космосе, восстановив работу контура охлаждения МКС.",
+        "en": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk have finished a third spacewalk to restore an external cooling loop on the International Space Station."
+      },
+      "content": {
+        "ru": [
+          "Внекорабельная деятельность продолжалась 6 часов 27 минут. По данным NPR и заявлению NASA, это был уже третий выход в открытый космос за последнюю неделю, направленный на устранение неполадок в системе охлаждения станции, зафиксированных на прошлой неделе.",
+          "В ходе операции Менон и Кутрик подключили четыре жидкостные линии, завершив установку запасного насосного модуля, сообщает The Guardian со ссылкой на космическое агентство США.",
+          "Успешные действия экипажа позволили полностью вернуть в строй один из двух внешних контуров охлаждения Международной космической станции."
+        ],
+        "en": [
+          "The spacewalk lasted six hours and 27 minutes and marked the third outing in the past week dedicated to repairing the cooling system, which experienced a failure last week, according to NPR and a NASA statement.",
+          "During their time outside the complex, Menon and Kutryk connected four fluid lines to complete the installation of a spare pump module, The Guardian reported, citing the US space agency.",
+          "The joint mission by NASA and the Canadian Space Agency successfully returned one of the space station's two external cooling loops to full functionality."
+        ]
+      },
+      "importance": {
+        "ru": "Устранение неисправности и монтаж запасного насоса обеспечили полноценную работу одного из двух ключевых внешних контуров охлаждения орбитального комплекса.",
+        "en": "The successful repair resolves a recent system failure, returning one of the orbital station's two vital external cooling loops to full operation."
+      },
+      "next": {
+        "ru": "Серия из трех запланированных выходов в открытый космос официально завершена, а функциональность поврежденного контура восстановлена.",
+        "en": "With the spare pump module fully installed and connected, the repair series is complete and the cooling loop has been restored to normal performance."
+      },
+      "telegramText": {
+        "ru": "Астронавты Анил Менон (NASA) и Джошуа Кутрик (CSA) провели 6 часов 27 минут в открытом космосе, завершив ремонт системы охлаждения МКС. Это был третий выход за последнюю неделю, вызванный сбоем в одном из двух внешних охлаждающих контуров станции. В ходе работ специалисты подключили четыре жидкостные линии к запасному насосному модулю, полностью вернув контур в рабочее состояние.",
+        "en": "Astronauts Anil Menon and Joshua Kutryk have completed a six-hour, 27-minute spacewalk outside the International Space Station. The excursion was their third over the past week to resolve a cooling system failure that occurred last week. The duo connected four fluid lines to finish installing a spare pump module, fully restoring functionality to one of the station's two external cooling loops."
+      },
+      "imageQuery": "International Space Station spacewalk",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Spacewalking Astronauts Successfully Repair International Space Station Cooling System",
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "confirms": true
+        },
+        {
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-29T20:40:14.000Z",
+      "updatedAt": "2026-12-29T20:40:14.000Z",
+      "collectedAt": "2026-12-30T00:34:55.378Z",
+      "sitePublishedAt": "2026-12-30T00:34:55.378Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-30T00:34:55.378Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Seiko_Spacewalk.JPG",
+        "title": "Seiko Spacewalk",
+        "creator": "Ferengi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=8484558",
+        "provider": "Wikimedia",
+        "query": "International Space Station spacewalk"
+      },
+      "imageSearchedAt": "2026-12-30T00:40:41.263Z"
+    },
     {
       "id": "agent-a8defdf51689e3b99926",
       "category": "technology",
@@ -96,7 +356,8 @@
         "provider": "Wikimedia",
         "query": "Google headquarters building"
       },
-      "imageSearchedAt": "2026-12-29T18:52:44.630Z"
+      "imageSearchedAt": "2026-12-29T18:52:44.630Z",
+      "archive": false
     },
     {
       "id": "agent-79aa85d72d762e38df18",
@@ -193,7 +454,8 @@
         "provider": "Wikimedia Commons",
         "query": "United Nations Security Council"
       },
-      "imageSearchedAt": "2026-12-29T18:53:07.942Z"
+      "imageSearchedAt": "2026-12-29T18:53:07.942Z",
+      "archive": false
     },
     {
       "id": "agent-5bbedd7247b96f14705f",
@@ -276,7 +538,8 @@
         "provider": "Wikimedia",
         "query": "HBO headquarters building"
       },
-      "imageSearchedAt": "2026-12-29T18:53:34.865Z"
+      "imageSearchedAt": "2026-12-29T18:53:34.865Z",
+      "archive": false
     },
     {
       "id": "agent-836c40f3bdc8d1b1df6e",
