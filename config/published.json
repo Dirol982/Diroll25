@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-30T00:41:08.938Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2026-12-30T07:53:00.160878+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-3a5a72f02597f09bd764",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia",
         "query": "F-16 fighter jet"
       },
-      "imageSearchedAt": "2026-12-30T00:41:08.937Z"
+      "imageSearchedAt": "2026-12-30T00:41:08.937Z",
+      "archive": false
     },
     {
       "id": "agent-1e753c59111cefed5683",
@@ -176,7 +177,8 @@
         "provider": "Wikimedia",
         "query": "Alexandr Wang"
       },
-      "imageSearchedAt": "2026-12-30T00:39:26.332Z"
+      "imageSearchedAt": "2026-12-30T00:39:26.332Z",
+      "archive": false
     },
     {
       "id": "agent-ce64479b15388b2d014b",
@@ -261,7 +263,8 @@
         "provider": "Wikimedia",
         "query": "International Space Station spacewalk"
       },
-      "imageSearchedAt": "2026-12-30T00:40:41.263Z"
+      "imageSearchedAt": "2026-12-30T00:40:41.263Z",
+      "archive": false
     },
     {
       "id": "agent-a8defdf51689e3b99926",
