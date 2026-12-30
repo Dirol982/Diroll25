@@ -1,8 +1,59 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-30T07:53:00.160878+00:00",
+  "builtAt": "2026-12-30T16:30:13.870660+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
+    {
+      "id": "feed-9a8a310b71027acb45e2",
+      "category": "technology",
+      "country": null,
+      "title": {
+        "ru": "Node.js: опубликован выпуск v27.0.0-alpha.0.6.0",
+        "en": "Node.js: release v27.0.0-alpha.0.6.0 published"
+      },
+      "body": {
+        "ru": "В официальном репозитории Node.js опубликовано объявление о выпуске v27.0.0-alpha.0.6.0. Подробности и список изменений доступны по ссылке на первоисточник.",
+        "en": "The official Node.js repository published a release announcement for v27.0.0-alpha.0.6.0. Details and changes are available at the original source."
+      },
+      "status": "published",
+      "demo": false,
+      "source": {
+        "name": "Node.js — official releases",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+        "language": "en"
+      },
+      "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+      "publishedAt": "2026-12-30T13:59:28Z",
+      "updatedAt": "2026-12-30T13:59:28Z",
+      "collectedAt": "2026-12-30T16:30:13.328868+00:00",
+      "translationStatus": "bilingual-template",
+      "factsReviewed": false,
+      "importance": {
+        "ru": "Пользователи продукта могут проверить список изменений и совместимость. Мы не делаем выводов о безопасности или качестве выпуска.",
+        "en": "Users can review the changes and compatibility. We make no claims about release security or quality."
+      },
+      "next": {
+        "ru": "Изучите примечания к выпуску в первоисточнике перед обновлением.",
+        "en": "Read the original release notes before upgrading."
+      },
+      "publicationMode": "test",
+      "archive": false,
+      "sitePublishedAt": "2026-12-30T16:30:13.870660+00:00",
+      "autoChecks": [
+        {
+          "id": "feed",
+          "status": "passed",
+          "checkedAt": "2026-12-30T16:30:13.870660+00:00"
+        },
+        {
+          "id": "release-page",
+          "status": "passed",
+          "checkedAt": "2026-12-30T16:30:13.870660+00:00",
+          "evidenceSha256": "061246d61266b3d77cd0e90018374d7145b5dc8e78052ceb8827eb8f75ed4f79"
+        }
+      ],
+      "verificationScope": "release-announcement-only"
+    },
     {
       "id": "agent-3a5a72f02597f09bd764",
       "category": "economy",
@@ -6603,11 +6654,6 @@
     {
       "id": "feed-f4bbb83375a1b39fe562",
       "title": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
-      "error": "Old entry not eligible for fresh automatic publication"
-    },
-    {
-      "id": "feed-0f341b9a40a310019187",
-      "title": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
       "error": "Old entry not eligible for fresh automatic publication"
     },
     {
