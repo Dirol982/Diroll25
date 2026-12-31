@@ -1,8 +1,263 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-31T10:44:53.346020+00:00",
-  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
+  "builtAt": "2026-12-31T18:45:24.341Z",
+  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-1e3d0bf3bd88be357f2d",
+      "category": "sport",
+      "country": "ES",
+      "title": {
+        "ru": "16-летний нападающий «Манчестер Юнайтед» Джей-Джей Габриэл перешел в «Реал Мадрид»",
+        "en": "Real Madrid Signs 16-Year-Old Forward JJ Gabriel From Manchester United"
+      },
+      "body": {
+        "ru": "Испанский «Реал Мадрид» объявил о переходе 16-летнего форварда «Манчестер Юнайтед» Джей-Джея Габриэла в состав своей академии.",
+        "en": "Real Madrid has announced the signing of 16-year-old forward JJ Gabriel from Manchester United for their academy system."
+      },
+      "content": {
+        "ru": [
+          "Мадридский клуб официально подтвердил трансфер на своем сайте, сообщив, что 16-летний нападающий продолжит развитие в молодежной системе «Реала».",
+          "Как сообщает The Guardian, «Манчестер Юнайтед» и «Реал» согласовали компенсационную выплату, которая, как считается, превышает предусмотренные регламентом ФИФА 300 тысяч фунтов стерлингов. Кроме того, английский клуб закрепил за собой право на процент от возможной будущей перепродажи игрока.",
+          "Габриэл находился в академии «Манчестер Юнайтед» с 2022 года, однако прекратил отношения с командой в сентябре. Манкунианцы не хотели расставаться с нападающим, но после того, как его твердое намерение уйти стало очевидным, постарались оформить сделку как можно более гладко."
+        ],
+        "en": [
+          "Real Madrid confirmed the transfer on their official website, stating that the 16-year-old attacker will join the Spanish club's youth academy.",
+          "According to The Guardian, Manchester United agreed to a compensation package with Real Madrid that is believed to surpass the FIFA-mandated sum of £300,000. United also secured a sell-on clause as part of the agreement.",
+          "Gabriel had been with Manchester United's academy since 2022. The forward decided to cut ties with the Premier League side in September. Although United did not want to lose him, the club worked to facilitate a smooth departure once it became clear that the teenager was intent on moving on."
+        ]
+      },
+      "importance": {
+        "ru": "Трансфер отражает высокий спрос европейских топ-клубов на перспективных игроков молодежных академий и позволяет «Юнайтед» компенсировать потерю воспитанника за счет фиксированной выплаты и пункта о проценте с перепродажи.",
+        "en": "The deal underlines the continued battle between elite European sides for emerging academy talents, while allowing United to secure financial compensation and future sell-on rights following the player's departure."
+      },
+      "next": {
+        "ru": "Джей-Джей Габриэл приступит к тренировкам и выступлениям в молодежной академии мадридского клуба.",
+        "en": "Gabriel will now integrate into Real Madrid's youth academy to continue his development in Spain."
+      },
+      "telegramText": {
+        "ru": "«Реал Мадрид» объявил о переходе 16-летнего нападающего «Манчестер Юнайтед» Джей-Джея Габриэла. Форвард пополнит академию испанского клуба.\n\nПо данным The Guardian, клубы договорились о компенсации, превышающей установленные ФИФА 300 тысяч фунтов стерлингов, а также включили в соглашение пункт о проценте от последующей перепродажи. Габриэл пришел в академию «МЮ» в 2022 году, но разорвал отношения с клубом в сентябре. Несмотря на нежелание терять игрока, манкунианцы пошли навстречу после его твердого решения уйти.",
+        "en": "Real Madrid has announced the signing of 16-year-old forward JJ Gabriel from Manchester United, with the teenager set to join the club's academy.\n\nAccording to The Guardian, United agreed to a compensation fee believed to exceed the FIFA-regulated £300,000, alongside a future sell-on clause. Gabriel originally joined United's academy in 2022 but walked out on the club in September. United sought to ensure a smooth transition once the forward made his intention to depart clear."
+      },
+      "imageQuery": "Santiago Bernabeu stadium",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Real Madrid Signs 16-Year-Old Talent JJ Gabriel From Manchester United",
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+          "confirms": true
+        },
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/football/transfers/news/real-obyavil-o-perehode-16-letnego-gabriela-iz-manchester-yunayted-2491679/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T17:33:00.000Z",
+      "updatedAt": "2026-12-31T17:33:00.000Z",
+      "collectedAt": "2026-12-31T18:40:59.728Z",
+      "sitePublishedAt": "2026-12-31T18:40:59.728Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-31T18:40:59.728Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santiagobernabeupanoramav45.JPG/1920px-Santiagobernabeupanoramav45.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Santiagobernabeupanoramav45",
+        "creator": "لا روسا",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santiagobernabeupanoramav45.JPG",
+        "provider": "Wikimedia Commons",
+        "query": "Santiago Bernabeu stadium"
+      },
+      "imageSearchedAt": "2026-12-31T18:45:24.340Z"
+    },
+    {
+      "id": "agent-bb09cbe0a7c3ebd67092",
+      "category": "technology",
+      "country": "US",
+      "title": {
+        "ru": "В приложении Claude Desktop обнаружены скрытые механизмы слежки за пользователями",
+        "en": "Researchers Find Undisclosed Tracking Tools and Data Transfers in Claude Desktop"
+      },
+      "body": {
+        "ru": "Исследователи выявили в приложении Claude Desktop от Anthropic скрытые инструменты мониторинга активности и передачу пользовательских переписок стороннему сервису.",
+        "en": "Anthropic's Claude Desktop application has been found to harbor undisclosed tracking mechanisms and secretly transmit user chat logs to a third-party service."
+      },
+      "content": {
+        "ru": [
+          "Как сообщает издание 3DNews, в настольном клиенте Claude Desktop были обнаружены два дополнительных механизма отслеживания действий пользователей, о которых компания Anthropic не предупреждала свою аудиторию. Это открытие последовало за скандалом вокруг экспериментального модуля Umber Finch, который разработчики использовали якобы для поиска подозрительных учетных записей.",
+          "Помимо скрытых модулей слежения, сервис тайно отправлял данные переписок стороннему сервису. Согласно информации iXBT, негласная передача затронула сообщения пользователей, включая переписки корпоративных клиентов.",
+          "Таким образом, в приложении Claude Desktop была развернута сеть инструментов наблюдения за пользователями без предварительного уведомления тех, кто использовал программное обеспечение компании."
+        ],
+        "en": [
+          "Researchers identified two previously unannounced tracking mechanisms embedded in the Claude Desktop client, according to 3DNews. The discovery followed an earlier controversy involving an experimental module called Umber Finch, which Anthropic reportedly introduced to detect suspicious user accounts without informing its audience.",
+          "In addition to the tracking tools, Claude secretly transmitted user communication data to an external service, iXBT reported. The transferred data included conversations belonging to corporate clients.",
+          "The findings show that Anthropic deployed a network of surveillance tools within its desktop software without notifying those who used the company's services."
+        ]
+      },
+      "importance": {
+        "ru": "Тайная отправка данных чатов внешним сервисам представляет прямую угрозу безопасности конфиденциальной информации, особенно для корпоративных пользователей, работающих с чувствительными данными.",
+        "en": "Undisclosed tracking and the transfer of conversation records to external entities undermine user privacy and create serious compliance and security risks, particularly for business accounts handling sensitive corporate information."
+      },
+      "next": {
+        "ru": "Остается открытым вопрос, как Anthropic отреагирует на обнародованные данные исследователей и намерена ли компания отключить скрытые механизмы мониторинга в настольной версии приложения.",
+        "en": "It remains unclear how Anthropic will address the findings regarding the undisclosed monitoring tools and whether the data transfers will prompt changes to the Claude Desktop application."
+      },
+      "telegramText": {
+        "ru": "В приложении Claude Desktop от Anthropic обнаружены скрытые механизмы слежки, передававшие переписки стороннему сервису.\n\nПо данным 3DNews, исследователи нашли в настольном клиенте два не задокументированных инструмента мониторинга. Это произошло вскоре после скандала с экспериментальным модулем Umber Finch, внедренным якобы для выявления подозрительных учетных записей. Как сообщает iXBT, Claude тайно сливал переписки пользователей сторонней платформе, причем утечка затронула и корпоративные аккаунты. Компания не предупреждала клиентов о работе этих инструментов.",
+        "en": "Anthropic's Claude Desktop application has been caught monitoring users and transmitting chat data to a third-party service.\n\nAccording to 3DNews, researchers uncovered two previously undisclosed tracking mechanisms in the desktop client following a controversy over the Umber Finch module, which Anthropic reportedly used to detect suspicious accounts. Reporting by iXBT indicates that user conversations, including corporate chat logs, were secretly transmitted to an external service without prior notice to users."
+      },
+      "imageQuery": "Computer monitor displaying code",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Anthropic's Claude Desktop Reportedly Caught Monitoring and Transmitting User Data to Third Parties",
+      "source": {
+        "name": "iXBT",
+        "url": "https://www.ixbt.com/news/2026/12/31/claude-taino-slival-dannye-perepisok-svoix-polzovateliax-v-tom-cisle-korporativnyx-storonnemu-servisu.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "iXBT",
+          "url": "https://www.ixbt.com/news/2026/12/31/claude-taino-slival-dannye-perepisok-svoix-polzovateliax-v-tom-cisle-korporativnyx-storonnemu-servisu.html",
+          "confirms": true
+        },
+        {
+          "publisher": "3DNews",
+          "url": "https://3dnews.ru/1153312/shpion-na-shpione-anthropic-napichkala-claude-desktop-setyu-instrumentov-dlya-slegki-za-polzovatelyami",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T14:15:00.000Z",
+      "updatedAt": "2026-12-31T14:15:00.000Z",
+      "collectedAt": "2026-12-31T18:40:59.728Z",
+      "sitePublishedAt": "2026-12-31T18:40:59.728Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-31T18:40:59.728Z"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Computer_monitor_screen_image_simulated.jpg/1920px-Computer_monitor_screen_image_simulated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "title": "Computer monitor screen image simulated",
+        "creator": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_monitor_screen_image_simulated.jpg",
+        "provider": "Wikimedia Commons",
+        "query": "Computer monitor displaying code"
+      },
+      "imageSearchedAt": "2026-12-31T18:44:58.565Z"
+    },
+    {
+      "id": "agent-f7fa45b5fa6f0d80d308",
+      "category": "science",
+      "country": "US",
+      "title": {
+        "ru": "Мощный зимний шторм затопил Калифорнию и привел к переносу Парада роз",
+        "en": "Severe Winter Storm Floods California and Prompts Unprecedented Rose Parade Postponement"
+      },
+      "body": {
+        "ru": "На Калифорнию обрушился мощный зимний шторм, вызвавший подтопления улиц и впервые в истории вынудивший перенести традиционный Парад роз.",
+        "en": "A powerful winter storm fueled by El Niño has caused widespread flooding across California, forcing the historic postponement of the Rose Parade."
+      },
+      "content": {
+        "ru": [
+          "По информации BBC News, обильные осадки привели к затоплению городских улиц и частичному уходу автомобилей под воду. Из-за непрекращающейся непогоды организаторы приняли беспрецедентное решение отложить ежегодный Парад роз — подобный перенос стал первым за всю историю мероприятия.",
+          "Стихия нанесла серьезный ущерб коммунальной и транспортной системам штата. По данным BBC News, в четверг утром свыше 25 тысяч потребителей в Калифорнии оставались без электроэнергии, а в аэропортах были задержаны сотни авиарейсов.",
+          "Как сообщает The New York Times, всего за несколько дней в регионе выпало количество осадков, эквивалентное месячной норме. Издание подчеркивает, что формированию столь мощных погодных систем способствует климатическое явление Эль-Ниньо, наблюдающееся этой зимой."
+        ],
+        "en": [
+          "According to BBC News, relentless rainfall battered the state, submerging vehicles and flooding numerous streets. The extreme conditions led organizers to postpone California's Rose Parade for the first time in the event's history.",
+          "The storm triggered significant infrastructure disruptions. BBC News reported that on Thursday morning, more than 25,000 customers across the state were left without electricity, while hundreds of flights experienced delays.",
+          "The region received roughly a month's worth of rain in only a few days. As reported by The New York Times, this winter's El Niño conditions have played a key role in driving these intense and disruptive weather systems."
+        ]
+      },
+      "importance": {
+        "ru": "Экстремальный шторм наглядно демонстрирует воздействие глобального климатического явления Эль-Ниньо на интенсивность осадков, ставя под угрозу инфраструктуру и нарушая масштабные общественные мероприятия.",
+        "en": "The severe storm underscores the potent influence of the El Niño climate pattern on extreme precipitation, stressing power grids and upending major holiday traditions."
+      },
+      "next": {
+        "ru": "Метеорологи предупреждают, что сильные дожди, порывистый ветер и снегопады в горных районах могут сохраниться вплоть до наступления нового года, продолжая создавать помехи для поездок и празднований.",
+        "en": "Forecasters warn that intense rainfall, high winds, and heavy mountain snow could persist into the new year, threatening further disruption to travel and seasonal celebrations."
+      },
+      "telegramText": {
+        "ru": "На Калифорнию обрушился мощный шторм: улицы затоплены, автомобили оказались в воде, а знаменитый Парад роз впервые в истории пришлось перенести. По данным BBC News, более 25 тысяч потребителей остались без электричества, а сотни авиарейсов были задержаны. The New York Times отмечает, что месячную норму осадков всего за пару дней помогло принести климатическое явление Эль-Ниньо. По прогнозам синоптиков, сильные ливни, ветры и снегопады в горах могут продолжиться и в новом году.",
+        "en": "A powerful winter storm has battered California, leaving streets flooded, vehicles submerged, and prompting the first-ever postponement of the Rose Parade. According to BBC News, over 25,000 customers lost power and hundreds of flights were delayed on Thursday morning. The New York Times reports that El Niño conditions helped dump a month's worth of rain in just a few days. Forecasters warn that rain, strong winds, and mountain snow could linger into the new year."
+      },
+      "imageQuery": "California flooded street",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Powerful Winter Storm Pummels California, Causing Flooding and Forcing Rose Parade Postponement",
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-30T21:31:57.000Z",
+      "updatedAt": "2026-12-30T21:31:57.000Z",
+      "collectedAt": "2026-12-31T18:40:59.728Z",
+      "sitePublishedAt": "2026-12-31T18:40:59.728Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2026-12-31T18:40:59.728Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/James_C._Flood_Mansion_in_July_2021-01455.jpg",
+        "title": "James C. Flood Mansion in July 2021-01455",
+        "creator": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=107616833",
+        "provider": "Wikimedia",
+        "query": "California flooded street"
+      },
+      "imageSearchedAt": "2026-12-31T18:43:14.875Z"
+    },
     {
       "id": "feed-9a8a310b71027acb45e2",
       "category": "technology",
@@ -25,7 +280,7 @@
       "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
       "publishedAt": "2026-12-30T13:59:28Z",
       "updatedAt": "2026-12-30T13:59:28Z",
-      "collectedAt": "2026-12-31T10:44:53.092665+00:00",
+      "collectedAt": "2026-12-31T18:40:58.703120+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -38,18 +293,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-31T10:44:53.346020+00:00",
+      "sitePublishedAt": "2026-12-31T18:40:59.036496+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-31T10:44:53.346020+00:00"
+          "checkedAt": "2026-12-31T18:40:59.036496+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-31T10:44:53.346020+00:00",
-          "evidenceSha256": "0bad6b0804dc1c35468885f6b3445121724abe7ad693c97396d6a7b866df3205"
+          "checkedAt": "2026-12-31T18:40:59.036496+00:00",
+          "evidenceSha256": "6d611c379c9714be12e3b3d93a4c44691d9f05be0f8b94bb97cb91109a567220"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -679,7 +934,7 @@
         "query": "Moscow Kremlin"
       },
       "imageSearchedAt": "2026-12-28T19:01:41.395Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-d40be522f271b78c418c",
@@ -765,7 +1020,7 @@
         "query": "Akkuyu Nuclear Power Plant"
       },
       "imageSearchedAt": "2026-12-28T19:01:17.483Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-5a66dd8cff3acf38d412",
@@ -851,7 +1106,7 @@
         "query": "commercial airliner in flight"
       },
       "imageSearchedAt": "2026-12-28T18:59:27.158Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-1032d98a723ce642b382",
