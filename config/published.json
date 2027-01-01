@@ -1,8 +1,273 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-31T18:45:24.341Z",
+  "builtAt": "2027-01-01T00:37:58.412Z",
   "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
   "articles": [
+    {
+      "id": "agent-94a8238e4126ed180593",
+      "category": "sport",
+      "country": null,
+      "title": {
+        "ru": "Финляндия обыграла Словакию в матче молодежного чемпионата мира по хоккею 2027 года",
+        "en": "Finland Defeats Slovakia 6-2 in 2027 World Junior Championship Group Stage"
+      },
+      "body": {
+        "ru": "Молодежная сборная Финляндии одержала победу над командой Словакии в матче группового этапа чемпионата мира 2027 года. Обе сборные гарантировали себе участие в плей-офф турнира.",
+        "en": "Finland's junior national team defeated Slovakia in the group stage of the 2027 World Junior Ice Hockey Championship. Both teams secured advancement to the tournament's playoffs."
+      },
+      "content": {
+        "ru": [
+          "Матч групповой стадии молодежного чемпионата мира по хоккею 2027 года между сборными Финляндии и Словакии завершился победой финской команды со счетом 6:2, сообщает издание «Спорт-Экспресс».",
+          "По информации издания «Чемпионат», по итогам этого противостояния обе национальные сборные обеспечили себе выход в раунд плей-офф.",
+          "Результат встречи подвел итог очному матчу соперников на групповом этапе соревнований перед началом игр на выбывание."
+        ],
+        "en": [
+          "The group-stage matchup at the 2027 World Junior Ice Hockey Championship ended in a 6-2 victory for Finland over Slovakia, according to Sport-Express.",
+          "Despite the scoreline, both national teams successfully qualified for the playoff stage of the tournament, Championat reported.",
+          "The game concluded the group-stage meeting between the two sides as they prepare to continue their campaigns in the knockout rounds."
+        ]
+      },
+      "importance": {
+        "ru": "Победа позволила сборной Финляндии набрать очки в групповом раунде, при этом обе команды продолжают борьбу за медали молодежного мирового первенства в следующей стадии.",
+        "en": "The victory earned Finland key group-stage points, while both squads secured their progression to the playoff phase to remain in contention for tournament medals."
+      },
+      "next": {
+        "ru": "Финляндия и Словакия продолжат выступление на турнире в матчах стадии плей-офф.",
+        "en": "Both Finland and Slovakia will advance to compete in the playoff round of the championship."
+      },
+      "telegramText": {
+        "ru": "Сборная Финляндии одержала победу над Словакией в матче группового этапа молодежного чемпионата мира по хоккею 2027 года. Встреча завершилась со счетом 6:2 в пользу финской команды, сообщает «Спорт-Экспресс». По данным «Чемпионата», обе сборные обеспечили себе выход в стадию плей-офф турнира.",
+        "en": "Finland defeated Slovakia 6-2 in a group-stage game at the 2027 World Junior Ice Hockey Championship, according to Sport-Express. Despite the defeat, both national teams have advanced to the tournament's playoff stage, Championat reported."
+      },
+      "imageQuery": "ice hockey arena",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Finland Defeats Slovakia in 2027 World Junior Ice Hockey Championship Group Stage",
+      "source": {
+        "name": "Чемпионат",
+        "url": "https://www.championat.com/hockey/news-6761886-finlyandiya-slovakiya-rezultat-matcha-1-yanvarya-2027-schyot-6-2-gruppovoj-etap-molodyozhnogo-chm-2027.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/hockey/news-6761886-finlyandiya-slovakiya-rezultat-matcha-1-yanvarya-2027-schyot-6-2-gruppovoj-etap-molodyozhnogo-chm-2027.html",
+          "confirms": true
+        },
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/hockey/world-u20/news/finlyandiya-u20-slovakiya-u20-schet-6-2-rezultat-matcha-molodezhnogo-chempionata-mira-1-yanvarya-2027-goda-2491713/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T23:04:00.000Z",
+      "updatedAt": "2026-12-31T23:04:00.000Z",
+      "collectedAt": "2027-01-01T00:27:56.839Z",
+      "sitePublishedAt": "2027-01-01T00:27:56.839Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 2,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2027-01-01T00:27:56.839Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ice_hockey_arena_Milano_Santa_Giulia.jpg",
+        "title": "Ice hockey arena Milano Santa Giulia",
+        "creator": "Marcuscalabresus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=181656454",
+        "provider": "Wikimedia",
+        "query": "ice hockey arena"
+      },
+      "imageSearchedAt": "2027-01-01T00:37:58.412Z"
+    },
+    {
+      "id": "agent-8ef622e320b024dcdb79",
+      "category": "economy",
+      "country": "US",
+      "title": {
+        "ru": "Дональд Трамп повысил пошлины на автомобили и автозапчасти из Канады до 35%",
+        "en": "Donald Trump Raises Tariffs on Canadian Vehicles and Auto Parts to 35%"
+      },
+      "body": {
+        "ru": "Власти США увеличили торговые пошлины на канадские легковые автомобили и ключевые автокомпоненты с 25% до 35%.",
+        "en": "The United States has increased tariffs on passenger vehicles and automotive parts imported from Canada from 25% to 35%."
+      },
+      "content": {
+        "ru": [
+          "Как сообщила газета The Guardian со ссылкой на Белый дом, президент США Дональд Трамп утвердил повышение пошлин на импорт канадских легковых автомобилей и комплектующих до 35%. Ранее действующая ставка составляла 25%. Установленный уровень оказался ниже звучавших ранее угроз удвоить сборы.",
+          "По данным издания, 35-процентная адвалорная пошлина вводится в отношении основных категорий автозапчастей. Решение американской администрации вновь обострило торговое противостояние между двумя странами.",
+          "Канадская сторона отреагировала на ужесточение торгового режима решительным протестом, о чем сообщает The New York Times. Текущие меры Вашингтона создают риски взаимной эскалации торговых ограничений, а американские отраслевые аналитики оценивают влияние тарифов на местный автопром, отмечает NPR."
+        ],
+        "en": [
+          "Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35%, up from the previous rate of 25%, according to a White House announcement reported by The Guardian. The measure stopped short of a previously threatened doubling of duties on Canadian automotive imports.",
+          "Under the new terms, Canadian core automobile parts face a 35% ad valorem tariff. The step reignited a trade dispute between the neighboring economies, even as vehicles qualifying under the US-Canada-Mexico Agreement face revised conditions.",
+          "The move provoked a defiant response from Canadian officials, The New York Times reported, raising concerns about a potential round of retaliatory measures. Meanwhile, U.S. analysts are evaluating the direct implications of the tariff increase for the domestic automotive industry, according to NPR."
+        ]
+      },
+      "importance": {
+        "ru": "Новое повышение пошлин затрагивает тесно интегрированные производственные цепочки автомобильного сектора США и Канады и рискует вызвать новый виток взаимных торговых ограничений.",
+        "en": "The tariff hike directly affects cross-border automotive supply chains between the U.S. and Canada and increases the likelihood of a damaging round of retaliatory trade measures."
+      },
+      "next": {
+        "ru": "Остается открытым вопрос о конкретных ответных шагах Канады, а также о том, как нововведение отразится на правилах трехстороннего соглашения США, Канады и Мексики.",
+        "en": "It remains to be seen what specific countermeasures Canada will implement and how the 35% duty will reshape terms under the existing North American trade framework."
+      },
+      "telegramText": {
+        "ru": "Дональд Трамп повысил пошлины на канадские легковые автомобили и ключевые автозапчасти с 25% до 35%, сообщает The Guardian со ссылкой на Белый дом. Решение не достигло ранее озвученной угрозы удвоить тарифы, однако вновь обострило торговый конфликт между государствами. По информации The New York Times, шаг Вашингтона вызвал жесткую реакцию канадских властей, что повышает риски взаимных торговых ограничений. Американские обозреватели, в свою очередь, оценивают последствия нового тарифа для автопрома США.",
+        "en": "Donald Trump has raised tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, The Guardian reports citing the White House. While falling short of a previously threatened doubling of duties, the decision has reignited trade tensions between Washington and Ottawa. According to The New York Times, Canada responded defiantly, raising the prospect of retaliatory measures, while U.S. observers assess the potential fallout for the domestic automotive sector."
+      },
+      "imageQuery": "White House",
+      "status": "published",
+      "demo": false,
+      "priority": 4,
+      "originalTitle": "Donald Trump Raises Tariffs on Canadian Vehicles and Auto Parts to 35%",
+      "source": {
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+          "confirms": true
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "confirms": true
+        },
+        {
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T22:50:49.000Z",
+      "updatedAt": "2026-12-31T22:50:49.000Z",
+      "collectedAt": "2027-01-01T00:27:56.839Z",
+      "sitePublishedAt": "2027-01-01T00:27:56.839Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2027-01-01T00:27:56.839Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/August_1991_coup_-_awaiting_the_counterattack_outside_the_White_House_Moscow_-_panoramio.jpg",
+        "title": "August 1991 coup - awaiting the counterattack outside the White House Moscow - panoramio",
+        "creator": "David Broad",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=52232654",
+        "provider": "Wikimedia",
+        "query": "White House"
+      },
+      "imageSearchedAt": "2027-01-01T00:31:09.139Z"
+    },
+    {
+      "id": "agent-21450e5a44132a8efd19",
+      "category": "sport",
+      "country": "US",
+      "title": {
+        "ru": "«Вашингтон» обыграл «Коламбус» со счетом 8:3, Овечкин набрал два очка",
+        "en": "Capitals Defeat Blue Jackets 8-3 as Ovechkin Narrows Gap to Gretzky's Record"
+      },
+      "body": {
+        "ru": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин отметился заброшенной шайбой и результативной передачей в гостевом матче против «Коламбус Блю Джекетс».",
+        "en": "Alex Ovechkin tallied a goal and an assist to help the Washington Capitals secure an 8-3 victory over the Columbus Blue Jackets."
+      },
+      "content": {
+        "ru": [
+          "Встреча регулярного чемпионата Национальной хоккейной лиги состоялась на льду стадиона «Нейшнвайд-Арена» в Коламбусе в ночь с 31 декабря на 1 января. Матч завершился победой гостей с разгромным счетом 8:3, команды забросили суммарно 11 шайб.",
+          "Российский форвард столичного клуба внес весомый вклад в успех команды, набрав два результативных балла по системе «гол плюс пас».",
+          "Как отмечает «Интерфакс», благодаря заброшенной в ворота «Коламбуса» шайбе Александр Овечкин сократил отставание от исторического снайперского рекорда Уэйна Гретцки в регулярных чемпионатах НХЛ всего до шести голов."
+        ],
+        "en": [
+          "The NHL regular season game took place at Nationwide Arena in Columbus overnight from December 31 to January 1, ending in a high-scoring 8-3 road victory for the Capitals, with 11 goals scored in total.",
+          "The Russian forward contributed significantly to the Capitals' offensive output by logging two points on a goal and an assist.",
+          "According to Interfax, the goal brought Ovechkin to within six goals of Wayne Gretzky's all-time NHL regular-season scoring record."
+        ]
+      },
+      "importance": {
+        "ru": "Очередная результативная игра приближает Александра Овечкина к статусу лучшего снайпера в истории НХЛ, сохраняя высокий интерес к каждому матчу с его участием.",
+        "en": "With another goal recorded, Ovechkin moves closer to eclipsing Wayne Gretzky's long-standing NHL record, one of the most prominent individual milestones in modern hockey."
+      },
+      "next": {
+        "ru": "«Вашингтону» предстоит продолжить выступления в регулярном чемпионате, где Овечкин попытается ликвидировать оставшееся отставание в шесть шайб от абсолютного рекорда лиги.",
+        "en": "The Capitals continue their regular-season campaign as Ovechkin seeks to erase the remaining six-goal deficit."
+      },
+      "telegramText": {
+        "ru": "«Вашингтон Кэпиталз» в гостях разгромил «Коламбус Блю Джекетс» со счетом 8:3 в результативном матче с 11 заброшенными шайбами. \n\nРоссийский нападающий столичной команды Александр Овечкин записал на свой счет гол и результативную передачу. \n\nПосле этой игры отставание Овечкина от абсолютного рекорда Уэйна Гретцки по числу голов в регулярных чемпионатах НХЛ сократилось до шести шайб, сообщает «Интерфакс».",
+        "en": "The Washington Capitals defeated the Columbus Blue Jackets 8-3 in an 11-goal contest at Nationwide Arena.\n\nWashington captain Alex Ovechkin posted two points on the night, scoring a goal and adding an assist.\n\nFollowing the performance, Ovechkin sits just six goals away from tying Wayne Gretzky's all-time NHL scoring record, according to Interfax."
+      },
+      "imageQuery": "Alex Ovechkin",
+      "status": "published",
+      "demo": false,
+      "priority": 3,
+      "originalTitle": "Alex Ovechkin Scores Goal and Assist as Capitals Defeat Columbus Blue Jackets",
+      "source": {
+        "name": "Интерфакс",
+        "url": "https://www.sport-interfax.ru/1140002",
+        "language": "en"
+      },
+      "sources": [
+        {
+          "publisher": "Интерфакс",
+          "url": "https://www.sport-interfax.ru/1140002",
+          "confirms": true
+        },
+        {
+          "publisher": "Чемпионат",
+          "url": "https://www.championat.com/hockey/news-6761854-kolambus-blyu-dzhekets-vashington-kepitalz-rezultat-matcha-1-yanvarya-2027-schyot-3-8-regulyarnyj-chempionat-nhl-aleksandr-ovechki.html",
+          "confirms": true
+        },
+        {
+          "publisher": "Спорт-Экспресс",
+          "url": "https://www.sport-express.ru/hockey/nhl/news/kolambus-vashington-schet-3-8-rezultat-matcha-molodezhnogo-chempionata-mira-31-dekabrya-2026-goda-2491704/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T21:37:00.000Z",
+      "updatedAt": "2026-12-31T21:37:00.000Z",
+      "collectedAt": "2027-01-01T00:27:56.839Z",
+      "sitePublishedAt": "2027-01-01T00:27:56.839Z",
+      "publicationMode": "agents",
+      "translationStatus": "ai-bilingual",
+      "factsReviewed": false,
+      "verification": {
+        "verdict": "cross-source",
+        "independentSources": 3,
+        "disputedFacts": [],
+        "problems": [],
+        "notes": "Reported by several outlets in their own feeds",
+        "checkedAt": "2027-01-01T00:27:56.839Z"
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Alex_Ovechkin_2018-12-19_2.jpg",
+        "title": "Alex Ovechkin 2018-12-19 2",
+        "creator": "Michael Miller",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=76195033",
+        "provider": "Wikimedia",
+        "query": "Alex Ovechkin"
+      },
+      "imageSearchedAt": "2027-01-01T00:34:03.358Z"
+    },
     {
       "id": "agent-1e3d0bf3bd88be357f2d",
       "category": "sport",
@@ -86,7 +351,8 @@
         "provider": "Wikimedia Commons",
         "query": "Santiago Bernabeu stadium"
       },
-      "imageSearchedAt": "2026-12-31T18:45:24.340Z"
+      "imageSearchedAt": "2026-12-31T18:45:24.340Z",
+      "archive": false
     },
     {
       "id": "agent-bb09cbe0a7c3ebd67092",
@@ -171,7 +437,8 @@
         "provider": "Wikimedia Commons",
         "query": "Computer monitor displaying code"
       },
-      "imageSearchedAt": "2026-12-31T18:44:58.565Z"
+      "imageSearchedAt": "2026-12-31T18:44:58.565Z",
+      "archive": false
     },
     {
       "id": "agent-f7fa45b5fa6f0d80d308",
@@ -256,7 +523,8 @@
         "provider": "Wikimedia",
         "query": "California flooded street"
       },
-      "imageSearchedAt": "2026-12-31T18:43:14.875Z"
+      "imageSearchedAt": "2026-12-31T18:43:14.875Z",
+      "archive": false
     },
     {
       "id": "feed-9a8a310b71027acb45e2",
@@ -280,7 +548,7 @@
       "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
       "publishedAt": "2026-12-30T13:59:28Z",
       "updatedAt": "2026-12-30T13:59:28Z",
-      "collectedAt": "2026-12-31T18:40:58.703120+00:00",
+      "collectedAt": "2027-01-01T00:27:56.057453+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -293,18 +561,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2026-12-31T18:40:59.036496+00:00",
+      "sitePublishedAt": "2027-01-01T00:27:56.336541+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2026-12-31T18:40:59.036496+00:00"
+          "checkedAt": "2027-01-01T00:27:56.336541+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2026-12-31T18:40:59.036496+00:00",
-          "evidenceSha256": "6d611c379c9714be12e3b3d93a4c44691d9f05be0f8b94bb97cb91109a567220"
+          "checkedAt": "2027-01-01T00:27:56.336541+00:00",
+          "evidenceSha256": "f3222cf60f2703d26bb7a5f085192443d78b5e30aabf9d2d7b1bd89edf3fc77b"
         }
       ],
       "verificationScope": "release-announcement-only"

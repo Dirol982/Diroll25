@@ -1,54 +1,5 @@
 [
   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-    "title": "Trump Announces Plan to Tighten Restrictions on Chinese Access to AI Chips",
-    "category": "technology",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1138804",
-    "title": "Trump Announces Plan to Tighten Restrictions on Chinese Access to AI Chips",
-    "category": "technology",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://3dnews.ru/1153098/remont-sistemi-ohlagdeniya-mks-v-otkritom-kosmose-ne-zadalsya-s-samogo-nachala-bistrosyomnie-soedineniya-snyat-ne-udalos",
-    "title": "Astronauts Encounter Issues with Connector During ISS Christmas Eve Spacewalk",
-    "category": "science",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-    "title": "Astronauts Encounter Issues with Connector During ISS Christmas Eve Spacewalk",
-    "category": "science",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "title": "Astronauts Encounter Issues with Connector During ISS Christmas Eve Spacewalk",
-    "category": "science",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-    "title": "Study Shows AI Chatbots Readily Abandon Safe Medical Guidance Under Pushback",
-    "category": "technology",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
-    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "title": "Study Shows AI Chatbots Readily Abandon Safe Medical Guidance Under Pushback",
-    "category": "technology",
-    "decision": "published",
-    "at": "2026-12-25T00:11:34.364Z"
-  },
-  {
     "url": "https://www.rbc.ru/politics/26/12/2026/6b2fab2ce58cd0d3f9610d90",
     "title": "Maldives Authorities Address Public Backlash Over Ban on Christmas Celebrations",
     "category": "culture",
@@ -376,5 +327,61 @@
     "category": "sport",
     "decision": "published",
     "at": "2026-12-31T18:40:59.728Z"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+    "title": "Donald Trump Raises Tariffs on Canadian Vehicles and Auto Parts to 35%",
+    "category": "economy",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "title": "Donald Trump Raises Tariffs on Canadian Vehicles and Auto Parts to 35%",
+    "category": "economy",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "title": "Donald Trump Raises Tariffs on Canadian Vehicles and Auto Parts to 35%",
+    "category": "economy",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.sport-interfax.ru/1140002",
+    "title": "Alex Ovechkin Scores Goal and Assist as Capitals Defeat Columbus Blue Jackets",
+    "category": "sport",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.championat.com/hockey/news-6761854-kolambus-blyu-dzhekets-vashington-kepitalz-rezultat-matcha-1-yanvarya-2027-schyot-3-8-regulyarnyj-chempionat-nhl-aleksandr-ovechki.html",
+    "title": "Alex Ovechkin Scores Goal and Assist as Capitals Defeat Columbus Blue Jackets",
+    "category": "sport",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.sport-express.ru/hockey/nhl/news/kolambus-vashington-schet-3-8-rezultat-matcha-molodezhnogo-chempionata-mira-31-dekabrya-2026-goda-2491704",
+    "title": "Alex Ovechkin Scores Goal and Assist as Capitals Defeat Columbus Blue Jackets",
+    "category": "sport",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.championat.com/hockey/news-6761886-finlyandiya-slovakiya-rezultat-matcha-1-yanvarya-2027-schyot-6-2-gruppovoj-etap-molodyozhnogo-chm-2027.html",
+    "title": "Finland Defeats Slovakia in 2027 World Junior Ice Hockey Championship Group Stage",
+    "category": "sport",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
+  },
+  {
+    "url": "https://www.sport-express.ru/hockey/world-u20/news/finlyandiya-u20-slovakiya-u20-schet-6-2-rezultat-matcha-molodezhnogo-chempionata-mira-1-yanvarya-2027-goda-2491713",
+    "title": "Finland Defeats Slovakia in 2027 World Junior Ice Hockey Championship Group Stage",
+    "category": "sport",
+    "decision": "published",
+    "at": "2027-01-01T00:27:56.839Z"
   }
 ]
