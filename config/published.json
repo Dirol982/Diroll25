@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2027-01-01T00:37:58.412Z",
-  "verification": "Agent pipeline: search, independent verification by a second agent with at least two independent sources, bilingual rewrite; plus deterministic first-party release checks",
+  "builtAt": "2027-01-01T08:11:27.116155+00:00",
+  "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
       "id": "agent-94a8238e4126ed180593",
@@ -86,7 +86,8 @@
         "provider": "Wikimedia",
         "query": "ice hockey arena"
       },
-      "imageSearchedAt": "2027-01-01T00:37:58.412Z"
+      "imageSearchedAt": "2027-01-01T00:37:58.412Z",
+      "archive": false
     },
     {
       "id": "agent-8ef622e320b024dcdb79",
@@ -176,7 +177,8 @@
         "provider": "Wikimedia",
         "query": "White House"
       },
-      "imageSearchedAt": "2027-01-01T00:31:09.139Z"
+      "imageSearchedAt": "2027-01-01T00:31:09.139Z",
+      "archive": false
     },
     {
       "id": "agent-21450e5a44132a8efd19",
@@ -266,7 +268,8 @@
         "provider": "Wikimedia",
         "query": "Alex Ovechkin"
       },
-      "imageSearchedAt": "2027-01-01T00:34:03.358Z"
+      "imageSearchedAt": "2027-01-01T00:34:03.358Z",
+      "archive": false
     },
     {
       "id": "agent-1e3d0bf3bd88be357f2d",
@@ -548,7 +551,7 @@
       "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
       "publishedAt": "2026-12-30T13:59:28Z",
       "updatedAt": "2026-12-30T13:59:28Z",
-      "collectedAt": "2027-01-01T00:27:56.057453+00:00",
+      "collectedAt": "2027-01-01T08:11:26.872990+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -561,18 +564,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2027-01-01T00:27:56.336541+00:00",
+      "sitePublishedAt": "2027-01-01T08:11:27.116155+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2027-01-01T00:27:56.336541+00:00"
+          "checkedAt": "2027-01-01T08:11:27.116155+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2027-01-01T00:27:56.336541+00:00",
-          "evidenceSha256": "f3222cf60f2703d26bb7a5f085192443d78b5e30aabf9d2d7b1bd89edf3fc77b"
+          "checkedAt": "2027-01-01T08:11:27.116155+00:00",
+          "evidenceSha256": "8f0c1fe4bc9c9be4600e3a778eedcd06c3053157bd137165d024855ad9e2621e"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -1116,7 +1119,7 @@
         "query": "HBO headquarters building"
       },
       "imageSearchedAt": "2026-12-29T18:53:34.865Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-836c40f3bdc8d1b1df6e",
