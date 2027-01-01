@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2027-01-01T16:38:52.951890+00:00",
+  "builtAt": "2027-01-01T22:42:22.372285+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -551,7 +551,7 @@
       "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
       "publishedAt": "2026-12-30T13:59:28Z",
       "updatedAt": "2026-12-30T13:59:28Z",
-      "collectedAt": "2027-01-01T16:38:52.605183+00:00",
+      "collectedAt": "2027-01-01T22:42:21.972662+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -564,18 +564,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2027-01-01T16:38:52.951890+00:00",
+      "sitePublishedAt": "2027-01-01T22:42:22.372285+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2027-01-01T16:38:52.951890+00:00"
+          "checkedAt": "2027-01-01T22:42:22.372285+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2027-01-01T16:38:52.951890+00:00",
-          "evidenceSha256": "59c68b57cf562834bbc6a6ed7de1556953067697a933717c46dd125711e24869"
+          "checkedAt": "2027-01-01T22:42:22.372285+00:00",
+          "evidenceSha256": "882f42261c07aad9580f14a3d051df11e595e589406e8082569f33436cf006c6"
         }
       ],
       "verificationScope": "release-announcement-only"
@@ -755,7 +755,7 @@
         "query": "Alexandr Wang"
       },
       "imageSearchedAt": "2026-12-30T00:39:26.332Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-ce64479b15388b2d014b",
@@ -841,7 +841,7 @@
         "query": "International Space Station spacewalk"
       },
       "imageSearchedAt": "2026-12-30T00:40:41.263Z",
-      "archive": false
+      "archive": true
     },
     {
       "id": "agent-a8defdf51689e3b99926",
