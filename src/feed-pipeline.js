@@ -7,7 +7,7 @@ import {runAgent, normalizeUrl, AgentRefusal} from './agents/claude.js';
 import {rewriteStory} from './agents/rewrite.js';
 import {buildArticle} from './pipeline.js';
 import {fetchFeeds} from './feeds.js';
-import {findImage} from './images.js';
+import {findImage, imageKeys, usedImageKeys} from './images.js';
 
 const clusterSchema = {
   type: 'object',
@@ -42,6 +42,7 @@ export async function runFeedPipeline({client, store, topics, feeds, now = new D
   const {items: all, report: feedReport} = await fetchFeeds(feeds.filter(f => sections.some(t => t.id === f.topic)), {fetcher, now});
   report.feeds = feedReport;
   const seen = await store.seen();
+  const excludedImages = usedImageKeys(await store.list());
   const seenUrls = new Set(seen.map(s => s.url));
   // The newest 40 headlines per section keep the grouping prompt small and fast.
   const fresh = all.filter(i => !seenUrls.has(normalizeUrl(i.url))).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
@@ -86,8 +87,11 @@ export async function runFeedPipeline({client, store, topics, feeds, now = new D
       const {article: copy, problems, usage} = await rewriteStory(client, {story, verification, topic});
       add(usage);
       const article = buildArticle({story, verification: {...verification, problems}, copy, topic, now, status: problems.length ? 'pending' : 'published'});
-      const image = await imageFinder(article.imageQuery);
-      if (image) article.image = image;
+      const image = await imageFinder(article.imageQuery, {excludeUrls: excludedImages});
+      if (image && imageKeys(image).every(key => !excludedImages.has(key))) {
+        article.image = image;
+        for (const key of imageKeys(image)) excludedImages.add(key);
+      }
       article.imageSearchedAt = new Date().toISOString();
       await store.save(article);
       await mark(problems.length ? 'held' : 'published');
