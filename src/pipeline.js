@@ -5,7 +5,7 @@ import {searchTopic} from './agents/search.js';
 import {verifyStory} from './agents/verify.js';
 import {rewriteStory} from './agents/rewrite.js';
 import {AgentRefusal, normalizeUrl} from './agents/claude.js';
-import {findImage} from './images.js';
+import {findImage, imageKeys, usedImageKeys} from './images.js';
 
 const words = s => new Set(String(s).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(w => w.length > 3));
 export function similar(a, b) {
@@ -61,6 +61,7 @@ export async function runPipeline({client, store, topics, now = new Date(), perT
   const report = {startedAt: now.toISOString(), published: [], held: [], rejected: [], errors: [], usage: {input_tokens: 0, output_tokens: 0}};
   const addUsage = u => { if (u) { report.usage.input_tokens += u.input_tokens; report.usage.output_tokens += u.output_tokens; } };
   const seen = await store.seen();
+  const excludedImages = usedImageKeys(await store.list());
   let processed = 0;
   for (const topic of topics.filter(t => t.search !== false)) {
     if (processed >= maxStories) break;
@@ -91,8 +92,11 @@ export async function runPipeline({client, store, topics, now = new Date(), perT
         addUsage(usage);
         const publish = autoPublish && verification.decision === 'publish' && !problems.length;
         const article = buildArticle({story, verification: {...verification, problems: [...verification.problems, ...problems]}, copy, topic, now, status: publish ? 'published' : 'pending'});
-        const image = await imageFinder(article.imageQuery);
-        if (image) article.image = image;
+        const image = await imageFinder(article.imageQuery, {excludeUrls: excludedImages});
+        if (image && imageKeys(image).every(key => !excludedImages.has(key))) {
+          article.image = image;
+          for (const key of imageKeys(image)) excludedImages.add(key);
+        }
         article.imageSearchedAt = new Date().toISOString();
         await store.save(article);
         await mark(publish ? 'published' : 'held');
