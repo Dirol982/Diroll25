@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2027-01-02T03:25:39.182841+00:00",
+  "builtAt": "2027-01-02T11:25:17.138078+00:00",
   "verification": "Two deterministic checks, not AI or independent journalistic fact-checking",
   "articles": [
     {
@@ -551,7 +551,7 @@
       "originalTitle": "2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
       "publishedAt": "2026-12-30T13:59:28Z",
       "updatedAt": "2026-12-30T13:59:28Z",
-      "collectedAt": "2027-01-02T03:25:38.788362+00:00",
+      "collectedAt": "2027-01-02T11:25:16.754675+00:00",
       "translationStatus": "bilingual-template",
       "factsReviewed": false,
       "importance": {
@@ -564,18 +564,18 @@
       },
       "publicationMode": "test",
       "archive": false,
-      "sitePublishedAt": "2027-01-02T03:25:39.182841+00:00",
+      "sitePublishedAt": "2027-01-02T11:25:17.138078+00:00",
       "autoChecks": [
         {
           "id": "feed",
           "status": "passed",
-          "checkedAt": "2027-01-02T03:25:39.182841+00:00"
+          "checkedAt": "2027-01-02T11:25:17.138078+00:00"
         },
         {
           "id": "release-page",
           "status": "passed",
-          "checkedAt": "2027-01-02T03:25:39.182841+00:00",
-          "evidenceSha256": "8263b7f44abb4ecf24c108737432ef4e7c705193afe977b1b4f7cdeb9d8812d0"
+          "checkedAt": "2027-01-02T11:25:17.138078+00:00",
+          "evidenceSha256": "b34b63d4b775ec6e615d92b1cefaa02879013c5a585bf013aedd9f45c7194095"
         }
       ],
       "verificationScope": "release-announcement-only"
