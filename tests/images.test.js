@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {allowedLicense, findImage, backfillImages} from '../src/images.js';
+import {allowedLicense, findImage, backfillImages, imageKeys} from '../src/images.js';
 
 const json = body => ({ok: true, json: async () => body});
 const commons = pages => json({query: {pages}});
@@ -53,4 +53,28 @@ test('a headline-length query falls back to the names in it', async () => {
   assert.ok(image);
   assert.equal(image.query, 'State Duma');
   assert.ok(queries.length > 2);
+});
+
+
+test('a photo already used by a story is skipped for another story', async () => {
+  const excluded = new Set(imageKeys({url: 'https://upload.wikimedia.org/thumb/old.jpg', sourceUrl: 'https://commons.wikimedia.org/wiki/File:old.jpg'}));
+  const fetcher = async url => String(url).includes('commons')
+    ? commons({a: page('old.jpg', 'CC BY-SA 4.0', 1600, 1000, 1), b: page('fresh.jpg', 'CC BY-SA 4.0', 1600, 1000, 2)})
+    : json({results: []});
+  const image = await findImage('hockey arena', {fetcher, excludeUrls: excluded});
+  assert.ok(image);
+  assert.equal(image.url, 'https://upload.wikimedia.org/thumb/fresh.jpg');
+});
+
+test('backfill does not assign one photo to multiple older stories', async () => {
+  const saved = [];
+  const articles = [
+    {id: 'first', publicationMode: 'agents', imageQuery: 'hockey arena', title: {en: 'Hockey news'}},
+    {id: 'second', publicationMode: 'agents', imageQuery: 'hockey arena', title: {en: 'Another hockey report'}},
+  ];
+  const fetcher = async url => String(url).includes('commons')
+    ? commons({a: page('first.jpg', 'CC BY-SA 4.0', 1600, 1000, 1), b: page('second.jpg', 'CC BY-SA 4.0', 1600, 1000, 2)})
+    : json({results: []});
+  assert.equal(await backfillImages(articles, async a => saved.push(a), {fetcher}), 2);
+  assert.notEqual(saved[0].image.url, saved[1].image.url);
 });
